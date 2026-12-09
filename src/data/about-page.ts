@@ -45,7 +45,7 @@ export const aboutPage: AboutPageContent = {
     primaryCta: { label: "Contact Sales", href: "/#contact" },
     secondaryCta: { label: "Explore Trainings", href: "/#exam-training" },
     image: {
-      src: "/images/discover.png",
+      src: "/images/discover.jpg",
       alt: "KOMBAN consultants leading a strategy discussion in a modern office",
     },
   },

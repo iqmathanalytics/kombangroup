@@ -56,9 +56,14 @@ next-env.d.ts
 .tmp-*
 *.docx
 urls_check.csv
-discover.png
-footer.png
-hero.png
+# Local export drops (repo root) and obsolete misnamed copies under public/.
+# Site uses correctly typed .jpg assets: hero.jpg, discover.jpg, footer.jpg.
+/discover.png
+/footer.png
+/hero.png
+public/images/discover.png
+public/images/footer.png
+public/images/hero.png
 Komban Images/
 Logos/
 Hyderabad Course Docs/

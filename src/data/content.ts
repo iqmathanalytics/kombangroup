@@ -266,7 +266,7 @@ export const content: SiteContent = {
       "Client-first approach",
     ],
     image: {
-      src: "/images/hero.png",
+      src: "/images/hero.jpg",
       alt: "KOMBAN Consulting professionals celebrating a successful collaboration in a branded office",
     },
     floatingStat: {
@@ -304,7 +304,7 @@ export const content: SiteContent = {
       "Quality & Environmental",
     ],
     image: {
-      src: "/images/discover.png",
+      src: "/images/discover.jpg",
       alt: "KOMBAN consultants leading a strategy discussion in a modern office",
     },
     imageCaption: "Advisory and capability, delivered as one",
@@ -1061,7 +1061,7 @@ export const content: SiteContent = {
       },
     ],
     image: {
-      src: "/images/footer.png",
+      src: "/images/footer.jpg",
       alt: "KOMBAN consultant presenting advisory and capability insights to a professional team",
     },
     imageCaption: "Ready when you are — India & UAE",
