@@ -2,35 +2,74 @@ This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-
 
 ## Getting Started
 
-First, run the development server:
-
 ```bash
+npm install
+cp .dev.vars.example .dev.vars
+cp .dev.vars.example .env.local   # Next.js local (`npm run dev`)
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Open [http://localhost:3000](http://localhost:3000).
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+## Contact email (Resend → BigRock)
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+Website enquiries (Contact form + KOMBI assistant) are emailed to **`support@kombangroup.com`** via [Resend](https://resend.com). Mail continues to be read in BigRock.
 
-## Learn More
+### One-time setup
 
-To learn more about Next.js, take a look at the following resources:
+1. Create a Resend account and API key.
+2. In Resend, verify domain **`kombangroup.com`** and add the DKIM / verification records in **Cloudflare DNS**.
+3. Keep existing BigRock **MX** / `mail` A records for receiving. Merge SPF into a **single** TXT so both BigRock receive and Resend send are allowed.
+4. Set the same env vars in **both** places (never commit the API key):
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+| Env file | Used by |
+|---|---|
+| `.env.local` | `npm run dev` / `next start` |
+| `.dev.vars` | `npm run preview` (Wrangler) |
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+```bash
+RESEND_API_KEY=re_...
+CONTACT_TO_EMAIL=support@kombangroup.com
+CONTACT_FROM_EMAIL=KOMBAN Consulting <noreply@kombangroup.com>
+```
 
-## Deploy on Vercel
+5. For production (`komban-consulting-v2`), set the same secrets:
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+```bash
+npx wrangler secret put RESEND_API_KEY
+npx wrangler secret put CONTACT_TO_EMAIL
+npx wrangler secret put CONTACT_FROM_EMAIL
+```
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+Then redeploy with `npm run deploy`.
+
+## Admin panel (training calendar)
+
+Edit Global Training Calendar batches at **`/admin`** without redeploying.
+
+### Setup
+
+1. KV namespaces are bound in `wrangler.jsonc` as `CALENDAR_KV`.
+2. Set admin secrets locally (`.env.local` and `.dev.vars`):
+
+```bash
+ADMIN_PASSWORD=your-shared-password
+ADMIN_SESSION_SECRET=long-random-string
+```
+
+3. Production secrets:
+
+```bash
+npx wrangler secret put ADMIN_PASSWORD
+npx wrangler secret put ADMIN_SESSION_SECRET
+```
+
+4. Open `/admin`, sign in, edit batches, save. The public `/training-calendar` page loads live data from KV via `/api/calendar`.
+
+### Deploy
+
+```bash
+npm run deploy
+```
+
+Worker: `komban-consulting-v2` (Cloudflare).

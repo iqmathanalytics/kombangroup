@@ -1,0 +1,35 @@
+{
+	"$schema": "node_modules/wrangler/config-schema.json",
+	"main": ".open-next/worker.js",
+	"name": "komban-consulting-v2",
+	"account_id": "14f7c9612a864ae3c115c19259c8c191",
+	"compatibility_date": "2026-10-10",
+	"compatibility_flags": [
+		"nodejs_compat",
+		"global_fetch_strictly_public"
+	],
+	"assets": {
+		"directory": ".open-next/assets",
+		"binding": "ASSETS"
+	},
+	"services": [
+		{
+			// Self-reference service binding, the service name must match the worker name
+			// see https://opennext.js.org/cloudflare/caching
+			"binding": "WORKER_SELF_REFERENCE",
+			"service": "komban-consulting-v2"
+		}
+	],
+	"images": {
+		// Enable image optimization
+		// see https://opennext.js.org/cloudflare/howtos/image
+		"binding": "IMAGES"
+	},
+	"kv_namespaces": [
+		{
+			"binding": "CALENDAR_KV",
+			"id": "2a734895c68c481ca2c45e38520f1905",
+			"preview_id": "211299858a1e4792a2dc13ac1a166bab"
+		}
+	]
+}

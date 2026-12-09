@@ -1,0 +1,16 @@
+NEXTJS_ENV=development
+
+# Resend — https://resend.com/api-keys
+# Cloudflare: copy to `.dev.vars` (wrangler preview / Worker secrets via `wrangler secret put`)
+# Local Next.js (`npm run dev`): also put the same keys in `.env.local`
+RESEND_API_KEY=re_xxxxxxxxxxxxxxxxxxxxxxxxxxxx
+
+# Deliver lead emails into the BigRock mailbox
+CONTACT_TO_EMAIL=support@kombangroup.com
+
+# Must be a verified Resend sender / domain (e.g. after DNS verify on kombangroup.com)
+CONTACT_FROM_EMAIL=KOMBAN Consulting <noreply@kombangroup.com>
+
+# Admin panel (/admin) — calendar editor
+ADMIN_PASSWORD=change-me
+ADMIN_SESSION_SECRET=generate-a-long-random-string
