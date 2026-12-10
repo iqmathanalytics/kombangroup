@@ -24,6 +24,7 @@ function isValidEmail(value: string) {
 function sourceLabel(source?: string) {
   if (source === "live-assistant") return "KOMBI Live Assistant";
   if (source === "course-register") return "Course registration";
+  if (source === "blog-enquiry") return "Blog enquiry";
   return "Contact form";
 }
 

@@ -950,6 +950,12 @@ export const content: SiteContent = {
           "Data and AI learning paths for teams building analytical and AI capability.",
         programs: [
           {
+            name: "Nextgen AI Engineering Program",
+            description:
+              "Nextgen AI Engineering is a hands-on 32-hour, 4-day programme for designing, building, integrating and deploying intelligent AI agents. Weekend and weekday batches cover agent architecture, RAG, multi-agent systems, business automation, security and deployment, with a KOMBAN Group Certificate of Completion.",
+            slug: "nextgen-ai-engineering",
+          },
+          {
             name: "Machine Learning",
             description:
               "Machine Learning\nMachine Learning introduces the fundamental concepts and techniques that enable computers to learn from data and make predictions or decisions. The course covers supervised and unsupervised learning, regression, classification, clustering, model evaluation, and data preprocessing. It provides a foundation for understanding how machine learning algorithms identify patterns, automate analytical tasks, and support data-driven decision-making across industries.",
@@ -978,12 +984,6 @@ export const content: SiteContent = {
             description:
               "Generative AI\nGenerative AI introduces the technologies and techniques used to generate new content, including text, images, code, audio, and other forms of media. The course covers generative AI fundamentals, large language models (LLMs), prompt engineering, transformer architectures, AI-powered applications, and responsible AI practices. It provides a foundation for understanding how generative AI can automate tasks, enhance creativity, improve productivity, and support intelligent business solutions.",
             slug: "generative-ai",
-          },
-          {
-            name: "Nextgen AI Engineering Program",
-            description:
-              "Nextgen AI Engineering is a hands-on 32-hour, 4-day programme for designing, building, integrating and deploying intelligent AI agents. Weekend and weekday batches cover agent architecture, RAG, multi-agent systems, business automation, security and deployment, with a KOMBAN Group Certificate of Completion.",
-            slug: "nextgen-ai-engineering",
           },
         ],
       },

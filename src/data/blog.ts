@@ -24,6 +24,8 @@ export type BlogPost = {
   title: string;
   excerpt: string;
   category: string;
+  /** Display name shown on article pages and cards. */
+  author: string;
   /** ISO date (YYYY-MM-DD). */
   publishedAt: string;
   lead: string;
@@ -40,6 +42,22 @@ export const blogIndex = {
   backLabel: "Thought Leadership",
   contentsLabel: "On this page",
   emptyMessage: "New articles will appear here.",
+  authorLabel: "Author",
+  enquiry: {
+    eyebrow: "Enquire",
+    title: "Talk to our team",
+    lead: "Share your details and we will help you choose the right training or consulting path.",
+    personaLabel: "Enquiring as",
+    modeLabel: "Preferred mode",
+    modes: ["Online", "Classroom", "Hybrid"],
+    programLabel: "Interested in",
+    programPlaceholder: "Select an option",
+    requirementsLabel: "Requirements",
+    submitLabel: "Submit enquiry",
+    submittingLabel: "Sending…",
+    privacyNote: "We use your details only to respond to this enquiry.",
+    talkLabel: "Prefer to talk?",
+  },
 };
 
 export const blogPosts: BlogPost[] = [
@@ -49,7 +67,8 @@ export const blogPosts: BlogPost[] = [
     excerpt:
       "A practical guide to preparing for the ITIL exam, understanding roles that commonly ask for ITIL, and getting ready for interviews in service desk, incident, problem and change roles.",
     category: "IT Service Management",
-    publishedAt: "2026-03-09",
+    author: "Komban Group",
+    publishedAt: "2026-12-09",
     featuredImage: {
       src: "/images/blog/itil-exam-career-preparation-featured.jpg",
       alt: "Preparing for the ITIL exam and ITIL-based career roles",
@@ -174,7 +193,8 @@ export const blogPosts: BlogPost[] = [
     excerpt:
       "Learn what ITIL Version 5 is, why it matters for modern IT service management, how AI fits into the framework, and how to attain ITIL Foundation (Version 5) certification.",
     category: "IT Service Management",
-    publishedAt: "2026-03-06",
+    author: "Komban Group",
+    publishedAt: "2026-12-06",
     featuredImage: {
       src: "/images/blog/itil-version-5-overview-featured.jpg",
       alt: "ITIL Version 5 overview — digital product and service management",
@@ -368,7 +388,12 @@ export const blogPosts: BlogPost[] = [
     excerpt:
       "Cybersecurity compliance has become a critical business requirement, helping organisations protect sensitive information, maintain customer trust, and meet legal obligations.",
     category: "Cybersecurity",
+    author: "Komban Group",
     publishedAt: "2026-11-05",
+    featuredImage: {
+      src: "/images/blog/cybersecurity-compliance-essential-regulations-featured.jpg",
+      alt: "Cybersecurity compliance and essential regulations across industries",
+    },
     lead: "In today's digital-first world, organizations face increasing cyber threats, data breaches, and regulatory scrutiny. Cybersecurity compliance has become a critical business requirement, helping organizations protect sensitive information, maintain customer trust, and meet legal obligations. Regardless of size or industry, businesses must implement robust cybersecurity measures to stay compliant and resilient against evolving cyber risks.",
     sections: [
       {
