@@ -17,52 +17,59 @@ type BlogArticleProps = {
 export function BlogArticle({ post }: BlogArticleProps) {
   return (
     <article className="bg-white">
-      <header className="border-b border-line bg-ivory">
-        <Container className="py-10 md:py-14">
-          <Link
-            href="/blog"
-            className="inline-flex items-center gap-2 text-sm font-medium text-ink/60 transition-colors duration-200 hover:text-gold-dark focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-gold"
-          >
-            <ArrowLeft className="h-4 w-4" aria-hidden />
-            {blogIndex.backLabel}
-          </Link>
-          <p className="mt-8 text-[11px] font-medium uppercase tracking-[0.16em] text-gold sm:text-xs sm:tracking-[0.18em]">
-            {post.category}
-          </p>
-          <h1 className="mt-3 max-w-3xl font-heading text-3xl font-bold text-ink sm:text-4xl lg:text-[2.75rem] lg:leading-tight">
-            {post.title}
-          </h1>
-          <p className="mt-4 flex flex-wrap items-center gap-x-3 gap-y-1 text-sm text-ink/50">
-            <span>
-              {blogIndex.authorLabel}{" "}
-              <span className="font-medium text-ink/70">{post.author}</span>
-            </span>
-            <span aria-hidden className="hidden h-3 w-px bg-line sm:block" />
-            <time dateTime={post.publishedAt}>
-              {formatBlogDate(post.publishedAt)}
-            </time>
-          </p>
-          <div aria-hidden className="mt-6 h-0.5 w-12 bg-gold-gradient" />
-          {post.featuredImage ? (
-            <div className="relative mt-7 max-w-2xl overflow-hidden rounded-[8px] border border-line bg-white">
-              <div className="relative aspect-[16/10]">
-                <Image
-                  src={post.featuredImage.src}
-                  alt={post.featuredImage.alt}
-                  fill
-                  className="object-cover"
-                  sizes="(max-width: 768px) 100vw, 672px"
-                  priority
-                />
-              </div>
-            </div>
-          ) : null}
-        </Container>
-      </header>
-
       <Container className="py-10 md:py-14">
         <div className="grid grid-cols-1 gap-10 lg:grid-cols-[minmax(0,1fr)_360px] lg:gap-x-10 xl:grid-cols-[minmax(0,1fr)_380px] xl:gap-x-14">
-          <div className="min-w-0">
+          <header className="min-w-0 lg:col-start-1 lg:row-start-1">
+            <Link
+              href="/blog"
+              className="inline-flex items-center gap-2 text-sm font-medium text-ink/60 transition-colors duration-200 hover:text-gold-dark focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-gold"
+            >
+              <ArrowLeft className="h-4 w-4" aria-hidden />
+              {blogIndex.backLabel}
+            </Link>
+            <p className="mt-8 text-[11px] font-medium uppercase tracking-[0.16em] text-gold sm:text-xs sm:tracking-[0.18em]">
+              {post.category}
+            </p>
+            <h1 className="mt-3 font-heading text-3xl font-bold text-ink sm:text-4xl lg:text-[2.75rem] lg:leading-tight">
+              {post.title}
+            </h1>
+            <p className="mt-4 flex flex-wrap items-center gap-x-3 gap-y-1 text-sm text-ink/50">
+              <span>
+                {blogIndex.authorLabel}{" "}
+                <span className="font-medium text-ink/70">{post.author}</span>
+              </span>
+              <span aria-hidden className="hidden h-3 w-px bg-line sm:block" />
+              <time dateTime={post.publishedAt}>
+                {formatBlogDate(post.publishedAt)}
+              </time>
+            </p>
+            <div aria-hidden className="mt-6 h-0.5 w-12 bg-gold-gradient" />
+            {post.featuredImage ? (
+              <div className="relative mt-7 overflow-hidden rounded-[8px] border border-line bg-ivory">
+                <div className="relative aspect-[16/10]">
+                  <Image
+                    src={post.featuredImage.src}
+                    alt={post.featuredImage.alt}
+                    fill
+                    className="object-cover"
+                    sizes="(max-width: 1024px) 100vw, 720px"
+                    priority
+                  />
+                </div>
+              </div>
+            ) : null}
+          </header>
+
+          <aside
+            aria-label={blogIndex.enquiry.eyebrow}
+            className="lg:col-start-2 lg:row-span-2 lg:row-start-1"
+          >
+            <div className="lg:sticky lg:top-24">
+              <BlogEnquiryCard articleTitle={post.title} />
+            </div>
+          </aside>
+
+          <div className="min-w-0 lg:col-start-1 lg:row-start-2">
             <p className="text-base leading-relaxed text-ink/75 sm:text-lg sm:leading-8">
               <BlogText>{post.lead}</BlogText>
             </p>
@@ -162,15 +169,6 @@ export function BlogArticle({ post }: BlogArticleProps) {
               ))}
             </div>
           </div>
-
-          <aside
-            aria-label={blogIndex.enquiry.eyebrow}
-            className="lg:pt-1"
-          >
-            <div className="lg:sticky lg:top-24">
-              <BlogEnquiryCard articleTitle={post.title} />
-            </div>
-          </aside>
         </div>
       </Container>
     </article>
