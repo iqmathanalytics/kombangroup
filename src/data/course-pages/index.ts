@@ -31,6 +31,7 @@ import { itilFoundationBridgeHyderabadPage } from "@/data/course-pages/itil-foun
 import { itilFoundationHyderabadPage } from "@/data/course-pages/itil-foundation-hyderabad";
 import { itilFoundationPunePage } from "@/data/course-pages/itil-foundation-pune";
 import { itilFoundationKochiPage } from "@/data/course-pages/itil-foundation-kochi";
+import { itilFoundationBengaluruPage } from "@/data/course-pages/itil-foundation-bengaluru";
 import { prince2FoundationHyderabadPage } from "@/data/course-pages/prince2-foundation-hyderabad";
 import { itil4SpecialistCaiHyderabadPage } from "@/data/course-pages/itil-4-specialist-cai-hyderabad";
 import { itil4SpecialistPicHyderabadPage } from "@/data/course-pages/itil-4-specialist-pic-hyderabad";
@@ -71,6 +72,7 @@ const courseDetailPages: Record<string, CourseDetailContent> = {
   [itilFoundationHyderabadPage.slug]: itilFoundationHyderabadPage,
   [itilFoundationPunePage.slug]: itilFoundationPunePage,
   [itilFoundationKochiPage.slug]: itilFoundationKochiPage,
+  [itilFoundationBengaluruPage.slug]: itilFoundationBengaluruPage,
   [itilFoundationBridgeHyderabadPage.slug]: itilFoundationBridgeHyderabadPage,
   [itilAiGovernanceHyderabadPage.slug]: itilAiGovernanceHyderabadPage,
   [itil4SpecialistCaiHyderabadPage.slug]: itil4SpecialistCaiHyderabadPage,
@@ -109,6 +111,11 @@ export function listKochiCourseDetails(): CourseDetailContent[] {
   return listCityCourseDetails("-kochi");
 }
 
+/** All Bengaluru course-detail templates (slug ends with `-bengaluru`). */
+export function listBengaluruCourseDetails(): CourseDetailContent[] {
+  return listCityCourseDetails("-bengaluru");
+}
+
 function categoryLabel(page: CourseDetailContent): string {
   const crumb = page.breadcrumb.find(
     (item) => item.href === "/#exam-training" && item.label !== "Trainings",
@@ -121,6 +128,7 @@ function citySuffixFromSlug(slug: string): string | null {
   if (slug.endsWith("-hyderabad")) return "-hyderabad";
   if (slug.endsWith("-pune")) return "-pune";
   if (slug.endsWith("-kochi")) return "-kochi";
+  if (slug.endsWith("-bengaluru")) return "-bengaluru";
   return null;
 }
 

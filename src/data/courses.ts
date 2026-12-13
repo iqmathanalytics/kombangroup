@@ -529,6 +529,44 @@ export const courses: CourseContent[] = [
     },
   },
   {
+    slug: "itil-foundation-bengaluru",
+    eyebrow: "IT Service Management · Bengaluru",
+    title: "ITIL® Foundation (Version 5) Training in Bengaluru",
+    homeTeaser:
+      "Explore ITIL Foundation Version 5 training in Bengaluru with KOMBAN. Learn the syllabus, certification exam details, course fees and available training options.",
+    heroHeadline:
+      "Build practical IT Service Management skills with ITIL® Foundation (Version 5) training in Bengaluru.",
+    heroSubline:
+      "Looking for ITIL Foundation Version 5 training in Bengaluru? KOMBAN offers structured learning with PeopleCert exam preparation and flexible online, classroom or hybrid options.",
+    overview: [
+      "ITIL® Foundation (Version 5) introduces the principles and practices behind modern digital product and service management, including how AI, automation and DevOps fit into everyday service delivery.",
+      "KOMBAN offers structured ITIL Foundation learning for Bengaluru professionals who want to understand modern IT Service Management principles while preparing for the PeopleCert certification examination.",
+      "The programme covers essential ITIL concepts, the Version 5 syllabus, examination details, fees and flexible delivery options for Bengaluru professionals and organisations.",
+    ],
+    sections: [
+      {
+        title: "What You Will Learn",
+        items: [
+          "The ITIL® guiding principles and how to apply them in a modern environment",
+          "The ITIL® value system and how value is co-created through products and services",
+          "The product and service lifecycle, from planning to continual improvement",
+          "How ITIL® works alongside AI, automation, DevOps and other frameworks",
+        ],
+      },
+    ],
+    primaryCta: {
+      label: "Enquire Now",
+      href: "/?program=ITIL%C2%AE+Foundation+%28Version+5%29#contact",
+    },
+    secondaryCta: { label: "Contact Sales", href: "/#contact" },
+    knowMoreLabel: "Know More",
+    enquireLabel: "Enquire Now",
+    heroImage: {
+      src: "/images/courses/itil-foundation.jpg",
+      alt: "ITIL® Foundation (Version 5) training in Bengaluru",
+    },
+  },
+  {
     slug: "itil-foundation-2",
     eyebrow: "IT Service Management",
     title: "ITIL® Foundation Bridge (Version 5) Training & Certification",

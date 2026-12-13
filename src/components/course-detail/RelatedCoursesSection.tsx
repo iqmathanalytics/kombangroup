@@ -15,6 +15,7 @@ function cityLabelFromSlug(slug: string): string {
   if (slug.endsWith("-chennai")) return "Chennai";
   if (slug.endsWith("-pune")) return "Pune";
   if (slug.endsWith("-kochi")) return "Kochi";
+  if (slug.endsWith("-bengaluru")) return "Bengaluru";
   return "India";
 }
 

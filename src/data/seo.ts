@@ -556,6 +556,11 @@ export const trainingSeo: Record<string, SeoEntry> = {
     description:
       "Explore ITIL Foundation Version 5 training in Kochi with KOMBAN. Learn the syllabus, certification exam details, course fees and available training options.",
   },
+  "itil-foundation-bengaluru": {
+    title: "ITIL Foundation Version 5 Training in Bengaluru | KOMBAN",
+    description:
+      "Explore ITIL Foundation Version 5 training in Bengaluru with KOMBAN. Learn the syllabus, exam details, course fees and online, classroom or hybrid options.",
+  },
   "itil-foundation-2-hyderabad": {
     title: "ITIL Foundation Bridge Training in Hyderabad | KOMBAN",
     description:
