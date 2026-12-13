@@ -84,6 +84,27 @@ export function getCourseDetail(slug: string): CourseDetailContent | undefined {
   return courseDetailPages[slug];
 }
 
+const CITY_SLUG_SUFFIXES = [
+  "-chennai",
+  "-hyderabad",
+  "-pune",
+  "-kochi",
+  "-bengaluru",
+] as const;
+
+/**
+ * True when a catalog/explore slug has the new course-detail template
+ * (exact match, shared catalogSlug, or a city landing for that course).
+ */
+export function hasCourseDetailTemplate(slug: string): boolean {
+  if (courseDetailPages[slug]) return true;
+
+  return Object.values(courseDetailPages).some((page) => {
+    if (page.catalogSlug === slug) return true;
+    return CITY_SLUG_SUFFIXES.some((suffix) => page.slug === `${slug}${suffix}`);
+  });
+}
+
 /** Course-detail templates for a city slug suffix (e.g. `-chennai`, `-dubai`). */
 export function listCityCourseDetails(slugSuffix: string): CourseDetailContent[] {
   return Object.values(courseDetailPages).filter((page) =>

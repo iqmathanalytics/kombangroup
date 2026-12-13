@@ -7,6 +7,7 @@ import { Reveal } from "@/components/Reveal";
 import { ProgramCard } from "@/components/exam-training/ProgramCard";
 import { TabSwitcher } from "@/components/exam-training/TabSwitcher";
 import { content } from "@/data/content";
+import { hasCourseDetailTemplate } from "@/data/course-pages";
 
 const PANEL_ID = "training-category-panel";
 
@@ -32,6 +33,16 @@ export function ExamTraining() {
       examTraining.categories[0],
     [activeTab, examTraining.categories],
   );
+
+  const orderedPrograms = useMemo(() => {
+    if (!activeCategory) return [];
+    return [...activeCategory.programs].sort((a, b) => {
+      const aNew = a.slug ? hasCourseDetailTemplate(a.slug) : false;
+      const bNew = b.slug ? hasCourseDetailTemplate(b.slug) : false;
+      if (aNew === bNew) return 0;
+      return aNew ? -1 : 1;
+    });
+  }, [activeCategory]);
 
   if (!activeCategory) return null;
 
@@ -86,9 +97,9 @@ export function ExamTraining() {
           </div>
         </Reveal>
 
-        {activeCategory.programs.length > 0 ? (
+        {orderedPrograms.length > 0 ? (
           <div className="mt-8 grid gap-4 sm:mt-10 sm:grid-cols-2 xl:grid-cols-3">
-            {activeCategory.programs.map((program) => (
+            {orderedPrograms.map((program) => (
               <ProgramCard key={program.slug ?? program.name} program={program} />
             ))}
           </div>
