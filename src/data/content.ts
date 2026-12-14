@@ -234,7 +234,7 @@ export const content: SiteContent = {
   site: {
     name: "KOMBAN Consulting",
     brandName: "KOMBAN",
-    brandDescriptor: "India – UAE",
+    brandDescriptor: "India",
     tagline:
       "Professional training, consulting, and certification that help organisations perform, transform, and grow.",
   },
@@ -266,8 +266,8 @@ export const content: SiteContent = {
       "Client-first approach",
     ],
     image: {
-      src: "/images/hero.jpg",
-      alt: "KOMBAN Consulting professionals celebrating a successful collaboration in a branded office",
+      src: "/images/hero-classroom.jpg",
+      alt: "KOMBAN instructor leading an ITIL training session with professionals in a modern classroom",
     },
     floatingStat: {
       value: "5,000+",
@@ -304,8 +304,8 @@ export const content: SiteContent = {
       "Quality & Environmental",
     ],
     image: {
-      src: "/images/discover.jpg",
-      alt: "KOMBAN consultants leading a strategy discussion in a modern office",
+      src: "/images/about-team.jpg",
+      alt: "KOMBAN Consulting team and training participants together after a professional session",
     },
     imageCaption: "Advisory and capability, delivered as one",
     storyCta: { label: "Read our story", href: "/about" },
@@ -1051,18 +1051,12 @@ export const content: SiteContent = {
         region: "India",
         address:
           "Office No 09, Third Floor, Akshaya HQ, OMR, Kazhipattur, Chennai 603103",
-        phones: ["+91 9342202291", "+91 9962006587"],
-      },
-      {
-        region: "UAE",
-        address:
-          "Business Center, Sharjah Publishing City Free Zone, Sharjah",
-        phones: ["+971 50 7104095"],
+        phones: ["+91 9342202291", "+91 9962006587", "+971 50 7104095"],
       },
     ],
     image: {
-      src: "/images/footer.jpg",
-      alt: "KOMBAN consultant presenting advisory and capability insights to a professional team",
+      src: "/images/contact-session.jpg",
+      alt: "KOMBAN Consulting team and training participants together after a professional session",
     },
     imageCaption: "Ready when you are — India & UAE",
     imageTag: "Book a discovery call",
@@ -1112,8 +1106,7 @@ export const content: SiteContent = {
   },
 
   footer: {
-    tagline:
-      "Professional training, consulting, and certification across India and the UAE.",
+    tagline: "Your strategic partner for your learning goals.",
     blurb:
       "KOMBAN Consulting helps organisations strengthen governance, elevate capability, and certify talent that performs.",
     getStarted: { label: "Contact Sales", href: "/#contact" },
@@ -1143,7 +1136,7 @@ export const content: SiteContent = {
         icon: "instagram",
       },
     ],
-    copyright: "© 2026 KOMBAN Consulting Group FZE LLC. All rights reserved.",
+    copyright: "© 2026 Komban Consulting Private Limited. All rights reserved.",
     links: [
       { label: "Privacy Policy", href: "/privacy" },
       { label: "Terms and Conditions", href: "/terms" },

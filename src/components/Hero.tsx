@@ -88,14 +88,14 @@ export function Hero() {
           />
 
           <div className="relative overflow-hidden rounded-[8px] border border-line bg-ivory">
-            <div className="relative aspect-[16/11] w-full sm:aspect-[5/4] lg:aspect-[1/1]">
+            <div className="relative aspect-[16/11] w-full sm:aspect-[5/4] lg:aspect-[5/4]">
               <Image
                 src={hero.image.src}
                 alt={hero.image.alt}
                 fill
                 priority
                 sizes="(max-width: 1024px) 100vw, 50vw"
-                className="object-cover object-center"
+                className="object-cover object-[center_38%]"
               />
               <div
                 aria-hidden

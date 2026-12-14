@@ -436,13 +436,13 @@ export function Contact() {
               className="absolute inset-0 rounded-[8px] border border-gold/50"
             />
             <div className="relative overflow-hidden rounded-[8px] border border-line bg-white">
-              <div className="relative aspect-[4/3] w-full">
+              <div className="relative aspect-[16/10] w-full sm:aspect-[21/9]">
                 <Image
                   src={contact.image.src}
                   alt={contact.image.alt}
                   fill
                   sizes="(max-width: 1024px) 100vw, 40vw"
-                  className="object-cover"
+                  className="object-cover object-[center_40%]"
                 />
                 {/* Soft bottom fade only — keeps the photo readable */}
                 <div

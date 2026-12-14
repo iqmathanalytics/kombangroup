@@ -84,7 +84,7 @@ export function About() {
               alt={about.image.alt}
               fill
               sizes="100vw"
-              className="object-cover"
+              className="object-cover object-[center_42%]"
             />
             <div
               aria-hidden

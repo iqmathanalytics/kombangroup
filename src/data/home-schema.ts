@@ -107,7 +107,7 @@ export function getHomeJsonLd() {
         inLanguage: "en",
         primaryImageOfPage: {
           "@type": "ImageObject",
-          url: absoluteUrl("/images/hero.jpg"),
+          url: absoluteUrl("/images/hero-classroom.jpg"),
         },
       },
     ],
