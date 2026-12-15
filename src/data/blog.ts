@@ -62,6 +62,646 @@ export const blogIndex = {
 
 export const blogPosts: BlogPost[] = [
   {
+    slug: "itil-service-level-management",
+    title:
+      "ITIL Service Level Management: Definition, Process, SLAs and Examples",
+    excerpt:
+      "Understand ITIL Service Level Management, including SLA agreements, processes, KPIs, examples and best practices for improving IT service delivery.",
+    category: "IT Service Management",
+    author: "Komban Group",
+    publishedAt: "2026-12-15",
+    featuredImage: {
+      src: "/images/blog/itil-service-level-management-featured.jpg",
+      alt: "ITIL Service Level Management — SLAs, KPIs, processes and service performance monitoring",
+    },
+    lead: "The business says the HR portal keeps going down. IT says availability was 99.6% last month. Both can be right, and neither is happy. Organisations define expectations for availability, response times and service quality, yet measuring whether those expectations are met is often harder than writing them down. ITIL Service Level Management helps teams set measurable targets, monitor performance and align delivery with customer and business needs. This guide covers the practice definition, process, SLAs, KPIs and a workplace example — plus how it connects to KOMBAN's [ITIL Foundation](/trainings/itil-foundation) and [ITIL 4 Specialist: Collaborate, Assure and Improve](/trainings/itil-4-specialist-cai) programmes.",
+    sections: [
+      {
+        id: "what-is-itil-service-level-management",
+        title: "What Is ITIL Service Level Management?",
+        paragraphs: [
+          "The ITIL Service Level Management definition is straightforward: it is the practice of defining, agreeing, monitoring and managing service performance against business-based targets. As an ITIL Service Level Management practice, it sits between what customers expect and what IT can reliably deliver.",
+          "Organisations use it because vague promises create conflict. Without measurable targets, \"fast response\" means ten minutes to one person and two hours to another. Support teams over-promise to keep a customer happy. Nobody can say whether last quarter was good or bad. The Service Level Management process replaces assumptions with agreed commitments that support value creation: services that do what people need, reliably, and that feel fair to use.",
+        ],
+      },
+      {
+        id: "purpose-of-service-level-management-in-itil",
+        title: "What Is the Purpose of Service Level Management in ITIL?",
+        intro: "The main objectives of the practice include:",
+        bullets: [
+          "Establish clear service performance targets",
+          "Align service delivery with customer expectations",
+          "Improve transparency between providers and customers",
+          "Monitor agreed service levels",
+          "Identify service performance gaps",
+          "Support continual improvement",
+          "Improve stakeholder communication",
+        ],
+        closing: [
+          "Unclear commitments create operational problems. A customer expects same-day laptop replacement, while IT plans for a five-day procurement cycle. A monthly report shows \"green\" availability while users complain about slow performance every payday. Service Level Management makes those gaps visible early, before trust erodes.",
+        ],
+      },
+      {
+        id: "service-level-management-in-itil-4-and-version-5",
+        title:
+          "How Does Service Level Management Fit into ITIL 4 and ITIL Version 5?",
+        paragraphs: [
+          "Search interest covers both ITIL 4 and current Version 5 routes, so it helps to know where the practice sits in each scheme.",
+        ],
+        numbered: [
+          {
+            title: "Service Level Management in ITIL 4",
+            body: "In ITIL 4, Service Level Management is a management practice. Its purpose is to set business-based targets and ensure delivery meets them. It touches service utility, warranty and experience — whether the service does what people need, reliably, and whether it feels good to use. Practice success factors and key metrics help teams judge whether customer expectations and service performance stay aligned. There is also an ITIL 4 Practitioner: Service Level Management qualification for people who want to go deep on this practice.",
+          },
+          {
+            title: "Service Level Management in ITIL Version 5",
+            body: "ITIL Version 5 organises content differently. The practice appears within the Collaborate, Assure and Improve (CAI) Practice Manager module, alongside relationship management, supplier management and continual improvement. The focus is on SLAs, performance management, operational reliability and resilient digital services. Related Version 5 learning also emphasises how service-level performance supports stable digital products and services. The ITIL 4 Practitioner: Service Level Management qualification and the Version 5 CAI bundled module are different arrangements. Service Level Management is not a standalone Version 5 certification — confirm current PeopleCert information before choosing a route.",
+          },
+        ],
+      },
+      {
+        id: "what-is-a-service-level-agreement-in-itil",
+        title: "What Is a Service Level Agreement (SLA) in ITIL?",
+        paragraphs: [
+          "The Service Level Agreement definition is simple: an ITIL Service Level Agreement documents what the provider commits to deliver to the customer. The ITIL SLA definition covers agreed expectations for service quality and performance, plus how those commitments will be monitored and reported.",
+          "SLAs exist so both sides share a clear picture of scope, quality and accountability. An effective agreement usually includes clear service scope, defined service hours, measurable targets, roles and responsibilities, monitoring arrangements, reporting frequency, and review and escalation paths.",
+        ],
+      },
+      {
+        id: "sla-vs-slr-vs-ola-vs-underpinning-contract",
+        title: "SLA vs SLR vs OLA vs Underpinning Contract",
+        intro:
+          "These four terms are easy to mix up. Not every organisation uses all four in the same way — adapt them to your context.",
+        numbered: [
+          {
+            title: "SLR — Service Level Requirement",
+            body: "Captures required service outcomes and expectations before agreement.",
+          },
+          {
+            title: "SLA — Service Level Agreement",
+            body: "Documents agreed service commitments between provider and customer.",
+          },
+          {
+            title: "OLA — Operational Level Agreement",
+            body: "Defines internal commitments between teams that support SLA delivery.",
+          },
+          {
+            title: "UC — Underpinning Contract",
+            body: "Defines relevant commitments from an external supplier.",
+          },
+        ],
+        closing: [
+          "Here is how they fit together. Say an SLA promises a four-hour restoration target for payroll. The internal database team has an OLA to respond to escalations within thirty minutes, and the hosting vendor's contract covers hardware replacement. If those three do not line up, the SLA is a promise nobody can keep.",
+        ],
+      },
+      {
+        id: "itil-service-level-management-process",
+        title: "ITIL Service Level Management Process: Step-by-Step",
+        paragraphs: [
+          "ITIL does not mandate one rigid universal sequence. The workflow below is a practical operational path for implementing Service Level Management at work.",
+        ],
+        numbered: [
+          {
+            title: "Step 1 – Understand customer and business requirements",
+            body: "Identify stakeholder expectations, required service outcomes and business priorities by talking to the people who use and sponsor the service.",
+          },
+          {
+            title: "Step 2 – Define service level requirements",
+            body: "Translate expectations into measurable requirements for availability, support hours, response times and service performance.",
+          },
+          {
+            title: "Step 3 – Develop and negotiate SLAs",
+            body: "Agree realistic targets with customers based on business needs, technical capabilities and available resources.",
+          },
+          {
+            title: "Step 4 – Align internal teams and suppliers",
+            body: "Establish appropriate OLAs and underpinning contracts so internal teams and external suppliers can support customer-facing commitments.",
+          },
+          {
+            title: "Step 5 – Monitor and measure service performance",
+            body: "Use ITSM tools, dashboards and agreed measurement methods to track delivery against targets.",
+          },
+          {
+            title: "Step 6 – Report and review service performance",
+            body: "Review results with customers and internal stakeholders. Communicate performance, trends and service-level breaches.",
+          },
+          {
+            title: "Step 7 – Identify improvement opportunities",
+            body: "Use performance information and customer feedback to update targets and improve service quality.",
+          },
+        ],
+      },
+      {
+        id: "itil-service-level-management-example",
+        title: "ITIL Service Level Management Example",
+        paragraphs: [
+          "Consider an internal HR platform used for payroll information, leave requests and employee records. The service provider can establish clear expectations with illustrative targets such as the ones below. These figures are examples only — not official ITIL requirements.",
+        ],
+        numbered: [
+          {
+            title: "Service availability",
+            body: "Illustrative requirement: 99.5% monthly availability in agreed hours. Measured by monitoring reports.",
+          },
+          {
+            title: "Support hours",
+            body: "Illustrative requirement: 8am to 8pm on working days. Measured against the service desk schedule.",
+          },
+          {
+            title: "Incident response",
+            body: "Illustrative requirement: 30 minutes for high-priority incidents. Measured by ticket timestamps.",
+          },
+          {
+            title: "Service restoration",
+            body: "Illustrative requirement: four hours for high-priority restoration. Measured from incident records.",
+          },
+          {
+            title: "Service reporting",
+            body: "Illustrative requirement: monthly performance review. Shared through an SLA dashboard.",
+          },
+          {
+            title: "User satisfaction",
+            body: "Illustrative requirement: average score of 4 out of 5. Measured through customer surveys.",
+          },
+        ],
+        closing: [
+          "When a breach happens — for example a payroll outage that runs past four hours — the Service Level Manager flags it, tells the customer early, works with support teams on cause and recovery, and brings it to the next review. Honest communication matters more than a spotless record.",
+        ],
+      },
+      {
+        id: "service-level-management-vs-service-request-management",
+        title:
+          "ITIL Service Level Management vs Service Request Management",
+        intro: "They are neighbours, not twins:",
+        numbered: [
+          {
+            title: "Service Level Management",
+            body: "Defines and manages service performance targets. Focuses on agreed service quality, monitors service-level performance and supports service commitments.",
+          },
+          {
+            title: "Service Request Management",
+            body: "Handles predefined, user-initiated service requests. Focuses on completing agreed requests, tracks fulfilment and supports user service needs.",
+          },
+        ],
+        closing: [
+          "Together they work like this: an SLA might say that 90% of standard access requests are fulfilled within two working days (illustrative). Request management does the fulfilment; Service Level Management checks whether the target is being met.",
+        ],
+      },
+      {
+        id: "customer-engagement-and-service-level-management",
+        title:
+          "How Does Customer Engagement Contribute to Service Level Management?",
+        paragraphs: [
+          "How does customer engagement contribute to the Service Level Management practice? At every stage. It helps teams understand needs, identify business priorities, negotiate realistic expectations, gather feedback on performance, review SLA outcomes and agree improvement actions.",
+          "Most of all, engagement exposes gaps between technical performance and customer experience. A service can hit 99.9% uptime and still frustrate people if it crawls every payday morning. Targets should reflect outcomes customers care about, not only what is easy to measure.",
+        ],
+      },
+      {
+        id: "itil-service-level-management-kpis-and-metrics",
+        title: "ITIL Service Level Management KPIs and Metrics",
+        paragraphs: [
+          "No KPI is mandatory for every implementation. Choose metrics that fit your services and measurement capability.",
+        ],
+        numbered: [
+          {
+            title: "SLA achievement rate",
+            body: "The percentage of measured service commitments achieved during a defined period. Suggested formula: SLA Achievement Rate = (Number of SLA commitments met ÷ Total SLA commitments measured) × 100. Define what you are counting before you apply the formula, or the percentage means little.",
+          },
+          {
+            title: "SLA breach rate",
+            body: "The percentage of measured commitments that fail to meet agreed targets.",
+          },
+          {
+            title: "Service availability",
+            body: "Uptime measured against agreed service hours and agreed exclusions.",
+          },
+          {
+            title: "First response time",
+            body: "Time taken to provide the first meaningful response to a service incident or request.",
+          },
+          {
+            title: "Mean time to restore service",
+            body: "How long it takes to restore a disrupted service. This is not the same as the time required to repair an individual technical component.",
+          },
+          {
+            title: "Customer satisfaction",
+            body: "Feedback that supplements technical service-level measurements and shows how the service felt to users.",
+          },
+        ],
+        closing: [
+          "For each metric, decide the purpose, data source and measurement frequency before you report it. Trends usually matter more than a single period result.",
+        ],
+      },
+      {
+        id: "service-level-management-best-practices",
+        title: "Service Level Management Best Practices",
+        bullets: [
+          "Set measurable and realistic service targets — start with one service, not the whole catalogue",
+          "Understand customer needs before negotiating SLAs",
+          "Keep SLAs understandable, short and relevant",
+          "Align internal team agreements with customer commitments",
+          "Monitor performance consistently",
+          "Review trends rather than isolated breaches",
+          "Include customer feedback in service reviews",
+          "Update agreements as business requirements change",
+          "Use automation for monitoring and reporting where appropriate",
+          "Connect service-level findings to continual improvement activities",
+        ],
+      },
+      {
+        id: "common-service-level-management-challenges",
+        title: "Common Service Level Management Challenges and Solutions",
+        numbered: [
+          {
+            title: "Unrealistic service targets",
+            body: "Agree targets using both business requirements and technical capabilities.",
+          },
+          {
+            title: "Frequent SLA breaches",
+            body: "Analyse trends and investigate underlying causes rather than treating each breach in isolation.",
+          },
+          {
+            title: "Unclear responsibilities",
+            body: "Establish roles and supporting agreements so ownership is visible.",
+          },
+          {
+            title: "Inaccurate performance reporting",
+            body: "Use reliable monitoring and measurement sources, and define counting rules clearly.",
+          },
+          {
+            title: "Supplier dependency",
+            body: "Align external supplier commitments with customer SLAs.",
+          },
+          {
+            title: "Limited customer engagement",
+            body: "Conduct regular service performance reviews with the people who use the service.",
+          },
+          {
+            title: "Focus only on technical metrics",
+            body: "Include meaningful user-experience measures alongside availability and speed.",
+          },
+        ],
+      },
+      {
+        id: "service-level-management-and-other-itil-practices",
+        title: "Service Level Management and Other ITIL Practices",
+        paragraphs: [
+          "Service Level Management does not work alone. It draws on Service Catalogue Management for a clear view of offered services; Incident Management and Problem Management for response, restoration and recurring-cause insight; Change Enablement for controlled change that protects agreed levels; Supplier Management and Relationship Management for external and stakeholder alignment; Continual Improvement for turning findings into action; and Monitoring and Event Management for the signals that feed measurement.",
+          "In the current Version 5 scheme, related learning sits with collaboration, assurance and improvement themes — confirm PeopleCert's latest module names when planning study. These practices supply the information and capability needed to meet service-level commitments.",
+        ],
+      },
+      {
+        id: "service-level-management-roles-and-responsibilities",
+        title: "Service Level Management Roles and Responsibilities",
+        paragraphs: [
+          "Role names and responsibility allocation vary between organisations. Typical responsibilities include the following.",
+        ],
+        numbered: [
+          {
+            title: "Service Level Manager",
+            body: "Coordinates service-level requirements, negotiations, reporting and reviews. Service Level Manager responsibilities centre on keeping agreements honest, visible and useful.",
+          },
+          {
+            title: "Service Owner",
+            body: "Oversees the performance and business outcomes of a particular service.",
+          },
+          {
+            title: "Service desk and IT operations teams",
+            body: "Support operational delivery and help meet agreed response and restoration targets.",
+          },
+          {
+            title: "Supplier and relationship managers",
+            body: "Help align external suppliers and stakeholder expectations with service commitments.",
+          },
+        ],
+      },
+      {
+        id: "faq-itil-service-level-management",
+        title: "Frequently Asked Questions About ITIL Service Level Management",
+        numbered: [
+          {
+            title: "What is ITIL Service Level Management?",
+            body: "It is the practice of defining, agreeing, monitoring and managing service performance against business-based targets.",
+          },
+          {
+            title: "What is the purpose of Service Level Management in ITIL?",
+            body: "To set clear targets, align delivery with customer expectations, make performance visible, spot gaps and support continual improvement.",
+          },
+          {
+            title: "What is the ITIL Service Level Management process?",
+            body: "A practical workflow covers understanding requirements, defining SLRs, negotiating SLAs, aligning teams and suppliers, monitoring, reviewing and improving. ITIL does not mandate one rigid linear sequence.",
+          },
+          {
+            title: "What is the difference between an SLA and Service Level Management?",
+            body: "The SLA is the agreement. Service Level Management is the ongoing practice of setting, monitoring and improving what that agreement promises.",
+          },
+          {
+            title: "What is the difference between SLA, OLA, SLR and Underpinning Contract?",
+            body: "An SLR captures required outcomes before agreement. An SLA documents commitments to the customer. An OLA covers internal team commitments. An underpinning contract covers relevant external supplier commitments.",
+          },
+          {
+            title: "What are the important KPIs in ITIL Service Level Management?",
+            body: "Common metrics include SLA achievement rate, breach rate, availability, first response time, mean time to restore service and customer satisfaction. None is mandatory for every organisation.",
+          },
+          {
+            title: "How does customer engagement contribute to Service Level Management?",
+            body: "It shapes needs, priorities, realistic targets, feedback, reviews and improvements, and highlights gaps between technical results and user experience.",
+          },
+          {
+            title: "What is the difference between Service Level Management and Service Request Management?",
+            body: "Service Level Management manages performance targets. Service Request Management fulfils predefined user requests. An SLA can set fulfilment targets that request management then delivers against.",
+          },
+          {
+            title: "What is the difference between ITIL 4 and ITIL Version 5 Service Level Management?",
+            body: "In ITIL 4 it is a management practice with a dedicated Practitioner option. In Version 5 it sits within the CAI Practice Manager module alongside related practices. Confirm current PeopleCert details before choosing a path.",
+          },
+          {
+            title: "Is Service Level Management included in ITIL Version 5?",
+            body: "Yes, within the Collaborate, Assure and Improve (CAI) Practice Manager module, not as a standalone Version 5 certification.",
+          },
+          {
+            title: "Is there a separate ITIL Service Level Management certification?",
+            body: "ITIL 4 offers a Practitioner qualification for it. In Version 5 the practice is covered within the CAI module. Check PeopleCert for the latest qualification arrangements.",
+          },
+          {
+            title: "What is an example of Service Level Management in ITIL?",
+            body: "An internal HR application with agreed availability, support hours, response and restoration targets, monthly reporting and satisfaction measures is a typical workplace example. Targets should be illustrative and local, not treated as official ITIL rules.",
+          },
+          {
+            title: "What are the best practices for managing SLAs?",
+            body: "Keep targets realistic and measurable, engage customers, align internal and supplier agreements, monitor consistently, review trends and update agreements as the business changes.",
+          },
+          {
+            title: "What does a Service Level Manager do?",
+            body: "Coordinates requirements, negotiations, reporting and reviews so service commitments stay clear, measurable and useful to both provider and customer.",
+          },
+        ],
+      },
+      {
+        id: "conclusion-why-itil-service-level-management-matters",
+        title: "Conclusion – Why ITIL Service Level Management Matters",
+        paragraphs: [
+          "Effective Service Level Management helps organisations establish measurable commitments, monitor performance honestly, engage customers and drive continual improvement. That is more valuable than a certificate that never leaves a drawer.",
+          "If you want to build these skills with guided practice, start with [ITIL Foundation](/trainings/itil-foundation) for the core language of service management, or explore [ITIL 4 Specialist: Collaborate, Assure and Improve](/trainings/itil-4-specialist-cai) for deeper coverage of Service Level Management alongside relationship, supplier and continual improvement practices.",
+        ],
+      },
+    ],
+  },
+  {
+    slug: "prince2-certification-cost-india",
+    title:
+      "PRINCE2 Certification Cost in India: Training Fees and Exam Charges",
+    excerpt:
+      "Explore PRINCE2 certification costs in India, including Foundation and Practitioner exam fees, training charges, exam vouchers and course packages.",
+    category: "Project Management",
+    author: "Komban Group",
+    publishedAt: "2026-12-15",
+    featuredImage: {
+      src: "/images/blog/prince2-certification-cost-india-featured.jpg",
+      alt: "PRINCE2 certification cost in India — training fees, exam charges and packages",
+    },
+    lead: "Looking up PRINCE2 certification cost in India can feel confusing, because no two quotes look the same. That is because the cost has three parts: the training, the exam and the package that bundles them. This guide explains each part so you know exactly what you are paying for, and how KOMBAN's [PRINCE2 Foundation](/trainings/prince2-foundation) and [PRINCE2 Practitioner](/trainings/prince2-practitioner) programmes fit into that picture.",
+    sections: [
+      {
+        id: "how-much-does-prince2-certification-cost-in-india",
+        title: "How Much Does PRINCE2 Certification Cost in India?",
+        paragraphs: [
+          "There is no single official figure for PRINCE2 certification cost in India. PeopleCert, which runs the exams, sets its own terms by region and bundle, and Accredited Training Organisations decide their own course fees. So the total depends on the level you choose, how you train and what the package includes.",
+          "When you compare quotes, split them into the same parts: Foundation and Practitioner exams, Foundation and Practitioner training, exam vouchers, learning materials, and any resit charges if you fail.",
+        ],
+        bullets: [
+          "Foundation examination and Practitioner examination",
+          "Foundation training and Practitioner training",
+          "Examination vouchers",
+          "Learning materials",
+          "Additional examination or resit charges, where applicable",
+        ],
+        closing: [
+          "KOMBAN's current India catalogue lists a PRINCE2 Foundation package at ₹24,999 (list price ₹30,000) and a PRINCE2 Practitioner package at ₹44,999, both noted as including the exam voucher. Confirm the latest fee, tax and voucher inclusions before you enrol, because published prices can change.",
+        ],
+      },
+      {
+        id: "prince2-foundation-certification-cost-in-india",
+        title: "PRINCE2 Foundation Certification Cost in India",
+        paragraphs: [
+          "The Foundation-level cost usually combines the examination voucher and the training arrangement you choose. Some candidates buy only the voucher and study independently; others prefer an instructor-led package that includes teaching, materials and exam support.",
+        ],
+        numbered: [
+          {
+            title: "PRINCE2 Foundation examination fee",
+            body: "The Foundation exam fee is the voucher you redeem with PeopleCert. You can buy it on its own or inside a training bundle. Vouchers are often valid for about a year, so check the terms before purchase. PeopleCert prices vouchers by region and bundle, so confirm the current figure with your provider or PeopleCert rather than relying on outdated quotes.",
+          },
+          {
+            title: "PRINCE2 Foundation training fees",
+            body: "Training fees depend on how long the course runs (usually two to three days), whether a live trainer leads it, what materials you get, and how much exam support is included. A cheap course that leaves the voucher out can end up costing more than a clearer package that includes it.",
+          },
+          {
+            title: "What is included in a PRINCE2 Foundation package?",
+            body: "A typical Foundation package covers trainer-led sessions, courseware, practice questions and mock exams, and sometimes the voucher itself. Ask exactly which of those are in the price. KOMBAN's Foundation catalogue fee is listed with an exam voucher inclusion — confirm what is in your batch quote before booking.",
+          },
+        ],
+      },
+      {
+        id: "prince2-practitioner-certification-cost-in-india",
+        title: "PRINCE2 Practitioner Certification Cost in India",
+        paragraphs: [
+          "Practitioner pricing follows a similar structure, but eligibility matters. You need an accepted prior qualification, such as PRINCE2 Foundation, an earlier PRINCE2 Foundation or Practitioner, PMQ, PPQ or PMP, before your result is released.",
+        ],
+        numbered: [
+          {
+            title: "PRINCE2 Practitioner examination fee",
+            body: "The Practitioner exam fee is also a PeopleCert voucher, bought separately or bundled. Confirm the current regional price and whether Take2 or other retake options are available at the time of purchase.",
+          },
+          {
+            title: "PRINCE2 Practitioner training cost",
+            body: "Practitioner training usually covers a shorter course, often around two days, because it assumes you already know the basics. It focuses on applying and tailoring the method to a project scenario. Good packages include scenario practice, mock papers and guidance on using the official manual in the open-book exam.",
+          },
+          {
+            title: "What is included in a PRINCE2 Practitioner package?",
+            body: "Look for training materials, examination preparation support and clear voucher inclusions. KOMBAN's Practitioner catalogue fee is listed with an exam voucher inclusion; ask for the current all-in price and tax treatment for your preferred delivery mode.",
+          },
+        ],
+      },
+      {
+        id: "prince2-foundation-vs-practitioner-cost-comparison",
+        title: "PRINCE2 Foundation vs Practitioner: Cost Comparison",
+        intro:
+          "Use this comparison as a checklist when you request quotes. Do not treat any single published figure as permanent without confirmation.",
+        numbered: [
+          {
+            title: "Course fee",
+            body: "Foundation: KOMBAN India catalogue ₹24,999 (list ₹30,000), confirm current quote. Practitioner: KOMBAN India catalogue ₹44,999, confirm current quote.",
+          },
+          {
+            title: "Exam voucher",
+            body: "Foundation and Practitioner vouchers are priced by PeopleCert or bundled inside a training package. Confirm whether your quote already includes the voucher.",
+          },
+          {
+            title: "Learning materials",
+            body: "Check whether courseware, the official manual or eBook, practice papers and mock exams are included for each level.",
+          },
+          {
+            title: "Training format",
+            body: "Both levels are commonly offered as classroom, live online or eLearning. Format can change the fee.",
+          },
+          {
+            title: "Eligibility",
+            body: "Foundation has no prior PRINCE2 requirement. Practitioner needs an accepted prior qualification before the result is released.",
+          },
+          {
+            title: "Total package",
+            body: "Ask for the all-in price covering training, materials, voucher and applicable taxes for the level you want.",
+          },
+        ],
+      },
+      {
+        id: "what-affects-prince2-certification-cost",
+        title: "What Affects PRINCE2 Certification Cost?",
+        intro: "Several choices change the final investment:",
+        bullets: [
+          "Examination voucher selection — included in the package, or bought separately",
+          "Official learning materials — some packages add the official manual or eBook",
+          "Self-study versus instructor-led training — trainer time is often the biggest price driver",
+          "Classroom versus virtual training — venue costs can change the fee",
+          "Training provider and course inclusions — support and reputation vary",
+          "Taxes and currency — GST in India, and exchange rates if the voucher is priced abroad",
+          "Retake or resit arrangements — PeopleCert offers a Take2 retake option that has to be bought alongside the voucher",
+        ],
+      },
+      {
+        id: "prince2-exam-format-and-fees",
+        title: "PRINCE2 Exam Format and Fees",
+        paragraphs: [
+          "Check these details against PeopleCert's current exam pages before you book, since formats can change.",
+        ],
+        numbered: [
+          {
+            title: "Foundation",
+            body: "60 multiple-choice questions, 60 minutes, closed-book, 60% passing score (36 of 60).",
+          },
+          {
+            title: "Practitioner",
+            body: "70 objective-test questions, 150 minutes, open-book with the official manual, 60% passing score (42 of 70).",
+          },
+        ],
+        closing: [
+          "Exam fees are separate from training unless your package says otherwise. Confirm voucher price, validity and any retake option before payment.",
+        ],
+      },
+      {
+        id: "what-is-included-in-a-prince2-training-package",
+        title: "What Is Included in a PRINCE2 Training Package?",
+        paragraphs: [
+          "The pieces people confuse most are these. The exam voucher is the right to sit the exam. The official eBook or learning kit is study material. Instructor-led training and interactive eLearning are the teaching. Practice papers, mock exams and booking help are extras that make exam day less stressful.",
+          "Also keep two things apart: a bundle sold by PeopleCert is not the same as a package from a training provider. The first is mostly exam and materials. The second adds teaching, and its price reflects that.",
+        ],
+        bullets: [
+          "Examination voucher",
+          "Official eBook or Learning Resource Kit",
+          "Instructor-led training",
+          "Interactive eLearning",
+          "Practice papers and mock examinations",
+          "Examination booking assistance",
+        ],
+      },
+      {
+        id: "prince2-certification-cost-compared-with-self-study",
+        title: "How Much Does PRINCE2 Certification Cost Compared with Self-Study?",
+        paragraphs: [
+          "Self-study is allowed, and it can work if you are disciplined and already comfortable with project terms. You still need a voucher. eLearning gives flexibility and a steady pace, but you carry the motivation. Instructor-led training costs more, yet it gives you a trainer to ask questions, scenario practice and a fixed schedule.",
+          "None of these is always cheaper or better. The right one depends on your experience, your time and how you learn.",
+        ],
+      },
+      {
+        id: "is-prince2-certification-worth-the-cost",
+        title: "Is PRINCE2 Certification Worth the Cost?",
+        paragraphs: [
+          "It depends on what you want from it. PRINCE2 gives you a structured way to run projects: clear roles, stages and controls. Foundation suits freshers and anyone new to the method. Practitioner suits people who manage or support projects and need to apply it.",
+          "It is a recognised credential, but no certificate guarantees a raise, promotion or job. Look at the roles you want and ask whether they value PRINCE2.",
+        ],
+      },
+      {
+        id: "how-to-choose-the-right-prince2-training-provider-in-india",
+        title: "How to Choose the Right PRINCE2 Training Provider in India",
+        intro: "Ask the same questions of every provider on your shortlist:",
+        bullets: [
+          "Is it a PeopleCert Accredited Training Organisation?",
+          "What is the trainer's real project experience?",
+          "Does the course cover the current syllabus?",
+          "Is the exam voucher included, and what about resits?",
+          "Which materials and mock exams do you get?",
+          "Can you attend live online or in a classroom?",
+          "What help is there after the course?",
+          "Is the fee broken down clearly, with GST stated?",
+        ],
+        closing: [
+          "Put KOMBAN through the same checklist and compare the answers with anyone else on your shortlist. KOMBAN delivers instructor-led [PRINCE2 Foundation](/trainings/prince2-foundation) and [PRINCE2 Practitioner](/trainings/prince2-practitioner) programmes with clear package guidance and PeopleCert examination support.",
+        ],
+      },
+      {
+        id: "faq-prince2-certification-cost",
+        title: "Frequently Asked Questions About PRINCE2 Certification Cost",
+        numbered: [
+          {
+            title: "How much does PRINCE2 certification cost in India?",
+            body: "It varies by level, provider and inclusions. Ask for an all-in quote that covers training, materials and the exam. KOMBAN currently lists Foundation at ₹24,999 and Practitioner at ₹44,999 in India — confirm before enrolment.",
+          },
+          {
+            title: "What is the PRINCE2 Foundation exam fee?",
+            body: "PeopleCert prices it by region and bundle. Confirm the current figure with your provider or PeopleCert.",
+          },
+          {
+            title: "What is the PRINCE2 Practitioner exam fee?",
+            body: "It also varies by region and bundle, and requires an accepted prior qualification before the result is released.",
+          },
+          {
+            title: "Is the PRINCE2 examination included in the training fee?",
+            body: "Sometimes. Always ask whether the voucher is included and what taxes apply.",
+          },
+          {
+            title: "What is included in a PRINCE2 certification package?",
+            body: "Usually training, materials, practice papers and possibly the voucher. Request a written inclusion list.",
+          },
+          {
+            title: "Is PRINCE2 certification available through self-study?",
+            body: "Yes, though you still need an exam voucher and should verify current exam rules.",
+          },
+          {
+            title: "What is the difference between PRINCE2 Foundation and Practitioner?",
+            body: "Foundation tests understanding of the method. Practitioner tests applying and tailoring it to a project scenario.",
+          },
+          {
+            title: "Does the PRINCE2 examination have a separate voucher cost?",
+            body: "It can, unless the voucher is already bundled in your training package.",
+          },
+          {
+            title: "Are PRINCE2 training fees and examination fees the same?",
+            body: "No. One pays for teaching and support; the other pays for the right to sit the exam.",
+          },
+          {
+            title: "How much does PRINCE2 online training cost?",
+            body: "It depends on provider and format. Compare live online quotes with classroom and eLearning options using the same inclusion checklist.",
+          },
+          {
+            title: "Do PRINCE2 certifications require renewal?",
+            body: "Yes. PeopleCert certifications are renewed every three years, through CPD or an eligible exam. Confirm the current renewal rules before relying on any older certificate.",
+          },
+          {
+            title: "How can I enrol in PRINCE2 training with KOMBAN?",
+            body: "Send an enquiry through the site, tell us whether you are starting with Foundation or already hold it, and ask for current fees, package inclusions and upcoming batches.",
+          },
+        ],
+      },
+      {
+        id: "enquire-about-prince2-training-with-komban",
+        title: "Enquire About PRINCE2 Training with KOMBAN",
+        paragraphs: [
+          "KOMBAN runs [PRINCE2 Foundation](/trainings/prince2-foundation) and [PRINCE2 Practitioner](/trainings/prince2-practitioner) programmes. Fees, inclusions and batch dates change, so the safest move is to ask.",
+          "Send an enquiry, tell us whether you are starting with Foundation or already hold it, and we will share the current fees, what is in the package and upcoming batches.",
+        ],
+      },
+    ],
+  },
+  {
     slug: "preparing-for-the-itil-exam-and-itil-based-roles",
     title: "Preparing for the ITIL Exam and ITIL-Based Roles",
     excerpt:

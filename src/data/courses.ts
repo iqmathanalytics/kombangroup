@@ -571,14 +571,13 @@ export const courses: CourseContent[] = [
     eyebrow: "IT Service Management",
     title: "ITIL® Foundation Bridge (Version 5) Training & Certification",
     homeTeaser:
-      "Upgrade from ITIL 4 to ITIL Foundation Version 5 with KOMBAN’s Bridge course. Focused transition training, PeopleCert exam support and flexible classroom, virtual or hybrid options.",
+      "Upgrade from ITIL 4 with KOMBAN's ITIL Foundation Bridge (Version 5) course. Check eligibility, exam details, fees and PeopleCert support.",
     heroHeadline: "Upgrade your ITIL 4 knowledge and earn the ITIL Foundation (Version 5) certification.",
     heroSubline:
       "Focused transition training for eligible ITIL 4-certified professionals — covering Version 5 updates without repeating the full Foundation syllabus.",
     overview: [
-      "Already hold an ITIL 4 certification and want to update your knowledge to the latest ITIL framework? The ITIL Foundation Bridge (Version 5) course provides a focused transition pathway for eligible ITIL 4-certified professionals.",
-      "Instead of repeating the complete Foundation syllabus, the Bridge course focuses on key updates, revised terminology and enhanced concepts introduced in ITIL Version 5.",
-      "KOMBAN Consulting provides structured, instructor-led Bridge training to help eligible candidates prepare for the PeopleCert examination and achieve ITIL Foundation (Version 5) certification.",
+      "Already hold an eligible ITIL 4 certification and looking for an ITIL 5 Bridge course? The ITIL Foundation Bridge (Version 5) provides a focused transition pathway for professionals who want to update their Foundation-level knowledge and understand the latest changes in the ITIL framework without repeating the complete Foundation syllabus.",
+      "KOMBAN Consulting offers instructor-led ITIL Foundation Bridge training, helping eligible professionals understand updated terminology, digital product and service management, value creation and modern AI-enabled environments while preparing for the PeopleCert Bridge examination.",
     ],
     sections: [
       {

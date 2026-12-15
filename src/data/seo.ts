@@ -179,7 +179,7 @@ export const trainingSeo: Record<string, SeoEntry> = {
   "itil-foundation-2": {
     title: "ITIL Foundation Bridge (Version 5) Training & Certification | KOMBAN",
     description:
-      "Upgrade from ITIL 4 to ITIL Foundation Version 5 with KOMBAN’s Bridge course. Focused transition training, PeopleCert exam support and flexible classroom, virtual or hybrid options.",
+      "Upgrade from ITIL 4 with KOMBAN's ITIL Foundation Bridge (Version 5) course. Check eligibility, exam details, fees and PeopleCert support.",
   },
   "itil-foundation-2-chennai": {
     title: "ITIL Foundation Bridge Training in Chennai | KOMBAN",
@@ -589,6 +589,16 @@ export const blogIndexSeo: SeoEntry = {
 };
 
 export const blogPostSeo: Record<string, SeoEntry> = {
+  "itil-service-level-management": {
+    title: "ITIL Service Level Management: Process, SLAs & KPIs | KOMBAN",
+    description:
+      "Understand ITIL Service Level Management, including SLA agreements, processes, KPIs, examples and best practices for improving IT service delivery.",
+  },
+  "prince2-certification-cost-india": {
+    title: "PRINCE2 Certification Cost in India: Exam & Training Fees | KOMBAN",
+    description:
+      "Explore PRINCE2 certification costs in India, including Foundation and Practitioner exam fees, training charges, exam vouchers and course packages.",
+  },
   "preparing-for-the-itil-exam-and-itil-based-roles": {
     title: "Preparing for the ITIL Exam and ITIL-Based Roles | KOMBAN",
     description:

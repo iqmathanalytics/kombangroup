@@ -129,6 +129,13 @@ const nextConfig: NextConfig = {
         permanent: true,
       },
       // Retired / removed pages — send indexed traffic home
+      { source: "/itildits.html", destination: "/", permanent: true },
+      {
+        source: "/certified-third-party-security-manager.html",
+        destination: "/",
+        permanent: true,
+      },
+      { source: "/itilrelationship.html", destination: "/", permanent: true },
       {
         source: "/google-professional-data-engineer.html",
         destination: "/",
