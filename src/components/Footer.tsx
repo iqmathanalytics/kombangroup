@@ -122,7 +122,7 @@ export function Footer({ showDisclaimer = true }: FooterProps) {
                     {location.phones.map((phone) => (
                       <li key={phone}>
                         <a
-                          href={`tel:${phone.replace(/\s/g, "")}`}
+                          href={`tel:${phone.replace(/[^\d+]/g, "")}`}
                           className="inline-flex items-center gap-2 text-sm text-gray-300 transition-colors duration-200 hover:text-gold focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-gold"
                         >
                           <Phone size={16} className="text-gold" aria-hidden />

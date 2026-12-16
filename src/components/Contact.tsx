@@ -417,7 +417,7 @@ export function Contact() {
                     {location.phones.map((phone) => (
                       <li key={phone}>
                         <a
-                          href={`tel:${phone.replace(/\s/g, "")}`}
+                          href={`tel:${phone.replace(/[^\d+]/g, "")}`}
                           className="text-sm font-medium text-gold-light transition-colors duration-200 hover:text-gold focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-gold"
                         >
                           {phone}

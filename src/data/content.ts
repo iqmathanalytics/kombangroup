@@ -1051,11 +1051,15 @@ export const content: SiteContent = {
         region: "India",
         address:
           "Office No 09, Third Floor, Akshaya HQ, OMR, Kazhipattur, Chennai 603103",
-        phones: ["+91 9342202291", "+91 9962006587", "+971 50 7104095"],
+        phones: [
+          "+91 9342202291",
+          "+91 9962006587",
+          "+971 50 7104095 (UAE)",
+        ],
       },
     ],
     image: {
-      src: "/images/contact-session.jpg",
+      src: "/images/contact-session-team.jpg",
       alt: "KOMBAN Consulting team and training participants together after a professional session",
     },
     imageCaption: "Ready when you are — India & UAE",

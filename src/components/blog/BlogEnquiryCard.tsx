@@ -348,7 +348,7 @@ export function BlogEnquiryCard({ articleTitle }: BlogEnquiryCardProps) {
           {phones.slice(0, 1).map((phone) => (
             <a
               key={phone}
-              href={`tel:${phone.replace(/\s/g, "")}`}
+              href={`tel:${phone.replace(/[^\d+]/g, "")}`}
               className="inline-flex items-center gap-1.5 rounded-[4px] text-ink/80 transition-colors hover:text-gold-dark focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-gold"
             >
               <Phone aria-hidden className="h-3.5 w-3.5 text-gold" />
