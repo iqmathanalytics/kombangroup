@@ -74,8 +74,28 @@ const nextConfig: NextConfig = {
         permanent: true,
       },
       {
+        source: "/prince2agilepractitioner.html",
+        destination: "/trainings/prince2-agile-practitioner",
+        permanent: true,
+      },
+      {
         source: "/prince2practitioner.html",
         destination: "/trainings/prince2-practitioner",
+        permanent: true,
+      },
+      {
+        source: "/Deep-learning.html",
+        destination: "/trainings/deep-learning",
+        permanent: true,
+      },
+      {
+        source: "/deep-learning.html",
+        destination: "/trainings/deep-learning",
+        permanent: true,
+      },
+      {
+        source: "/certified-ai-security-officer.html",
+        destination: "/trainings/certified-ai-security-officer-caiso",
         permanent: true,
       },
       {

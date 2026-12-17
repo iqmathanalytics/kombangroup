@@ -561,15 +561,30 @@ export const trainingSeo: Record<string, SeoEntry> = {
     description:
       "Explore ITIL Foundation Version 5 training in Bengaluru with KOMBAN. Learn the syllabus, exam details, course fees and online, classroom or hybrid options.",
   },
+  "itil-ai-governance-v5-bengaluru": {
+    title: "ITIL AI Governance Training in Bengaluru | KOMBAN",
+    description:
+      "Join ITIL AI Governance (Version 5) training in Bengaluru with KOMBAN. Learn responsible AI governance, risk management and prepare for the PeopleCert exam.",
+  },
+  "itil-ai-governance-v5-pune": {
+    title: "ITIL AI Governance Training in Pune | Version 5 – KOMBAN",
+    description:
+      "Join ITIL AI Governance (Version 5) training in Pune with KOMBAN. Learn responsible AI governance, risk management and prepare for the PeopleCert certification exam.",
+  },
+  "itil-ai-governance-v5-kochi": {
+    title: "ITIL AI Governance Training in Kochi | KOMBAN",
+    description:
+      "Join ITIL AI Governance (Version 5) training in Kochi with KOMBAN. Learn responsible AI governance, risk management and prepare for the PeopleCert exam.",
+  },
   "itil-foundation-2-hyderabad": {
     title: "ITIL Foundation Bridge Training in Hyderabad | KOMBAN",
     description:
       "ITIL Foundation Bridge Course (Version 5) training in Hyderabad with live instructor-led sessions, PeopleCert exam voucher included, syllabus coverage, learner reviews and exam preparation.",
   },
   "itil-ai-governance-v5-hyderabad": {
-    title: "ITIL AI Governance Training in Hyderabad | KOMBAN",
+    title: "ITIL AI Governance (Version 5) Training in Hyderabad | KOMBAN",
     description:
-      "ITIL AI Governance training in Hyderabad with live instructor-led sessions, PeopleCert exam voucher included, syllabus coverage, learner reviews and exam preparation.",
+      "ITIL® AI Governance (Version 5) training in Hyderabad with live instructor-led sessions, PeopleCert exam voucher included, AI governance models, syllabus coverage and exam preparation.",
   },
   "itil-4-specialist-cai-hyderabad": {
     title: "ITIL® 4 Specialist: Collaborate, Assure and Improve Training in Hyderabad | KOMBAN",

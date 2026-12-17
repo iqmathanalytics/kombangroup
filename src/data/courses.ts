@@ -921,23 +921,24 @@ export const courses: CourseContent[] = [
   {
     slug: "itil-ai-governance-v5-hyderabad",
     eyebrow: "IT Service Management · Hyderabad",
-    title: "ITIL® AI Governance Training in Hyderabad",
+    title: "ITIL® AI Governance (Version 5) Training in Hyderabad",
     homeTeaser:
-      "ITIL® AI Governance training in Hyderabad with live instructor-led sessions, PeopleCert exam voucher included, and classroom, online or hybrid delivery. Learn responsible AI governance with KOMBAN.",
-    heroHeadline: "Master responsible AI governance to build trust and unlock business value",
+      "ITIL® AI Governance (Version 5) training in Hyderabad with live instructor-led sessions, PeopleCert exam voucher included, and online, onsite corporate or hybrid delivery. Learn responsible AI governance with KOMBAN.",
+    heroHeadline:
+      "Develop the knowledge to govern artificial intelligence responsibly and support trustworthy AI adoption",
     heroSubline:
-      "Exam-ready ITIL® AI Governance training in Hyderabad that equips you to assess AI opportunities and risks and establish effective governance controls.",
+      "Exam-ready ITIL® AI Governance training in Hyderabad covering AI governance principles, organisational readiness, risk management and PeopleCert certification preparation.",
     overview: [
-      "Looking for ITIL® AI Governance training in Hyderabad? KOMBAN offers structured learning for professionals who want to govern artificial intelligence responsibly across products, services, and operations.",
-      "The programme covers AI fundamentals, governance principles, organisational readiness, risk management, and proportionate governance controls.",
+      "Looking for ITIL AI Governance training in Hyderabad? KOMBAN Consulting provides structured, instructor-led ITIL® AI Governance (Version 5) training for professionals who want to understand how organisations can adopt, manage and scale artificial intelligence responsibly.",
+      "The programme covers AI governance principles, the ITIL AI Capability Model, the AI Governance Improvement Model, organisational readiness, risk management, accountability and proportionate governance controls.",
     ],
     sections: [
       {
         title: "What You Will Learn",
         items: [
-          "The core concepts of ITIL®, AI fundamentals, and AI governance in modern organisational environments",
-          "The principles of good AI governance, including accountability, transparency, trust, and responsible use",
-          "How to apply the ITIL® AI Capability Model and AI Governance Improvement Model",
+          "AI fundamentals and responsible AI governance principles",
+          "How to apply the ITIL AI Capability Model and AI Governance Improvement Model",
+          "AI risk management, accountability, transparency and regulatory considerations",
         ],
       },
     ],
@@ -950,7 +951,115 @@ export const courses: CourseContent[] = [
     enquireLabel: "Enquire Now",
     heroImage: {
       src: "/images/courses/itil-ai-governance-v5.jpg",
-      alt: "ITIL® AI Governance training in Hyderabad",
+      alt: "ITIL® AI Governance (Version 5) training in Hyderabad",
+    },
+  },
+  {
+    slug: "itil-ai-governance-v5-bengaluru",
+    eyebrow: "IT Service Management · Bengaluru",
+    title: "ITIL® AI Governance (Version 5) Training in Bengaluru",
+    homeTeaser:
+      "ITIL® AI Governance (Version 5) training in Bengaluru with live instructor-led sessions, PeopleCert exam voucher included, and online, onsite corporate or hybrid delivery. Learn responsible AI governance with KOMBAN.",
+    heroHeadline:
+      "Learn responsible AI governance, risk management and prepare for the PeopleCert exam",
+    heroSubline:
+      "Looking for ITIL AI Governance training in Bengaluru? KOMBAN offers instructor-led training covering AI fundamentals, governance models and organisational readiness.",
+    overview: [
+      "Looking for ITIL AI Governance training in Bengaluru? KOMBAN offers instructor-led training for professionals who want to understand how organisations can govern artificial intelligence responsibly across digital products, services, operations and business processes.",
+      "The programme covers AI fundamentals, responsible AI governance, organisational readiness, risk management and the ITIL AI Capability Model and AI Governance Improvement Model.",
+    ],
+    sections: [
+      {
+        title: "What You Will Learn",
+        items: [
+          "AI fundamentals and responsible AI governance principles",
+          "How to apply the ITIL AI Capability Model and AI Governance Improvement Model",
+          "AI risk management, accountability, transparency and regulatory considerations",
+        ],
+      },
+    ],
+    primaryCta: {
+      label: "Enquire Now",
+      href: "/?program=ITIL%C2%AE+AI+Governance#contact",
+    },
+    secondaryCta: { label: "Contact Sales", href: "/#contact" },
+    knowMoreLabel: "Know More",
+    enquireLabel: "Enquire Now",
+    heroImage: {
+      src: "/images/courses/itil-ai-governance-v5.jpg",
+      alt: "ITIL® AI Governance (Version 5) training in Bengaluru",
+    },
+  },
+  {
+    slug: "itil-ai-governance-v5-pune",
+    eyebrow: "IT Service Management · Pune",
+    title: "ITIL® AI Governance (Version 5) Training in Pune",
+    homeTeaser:
+      "ITIL® AI Governance (Version 5) training in Pune with live instructor-led sessions, PeopleCert exam voucher included, and online, onsite corporate or hybrid delivery. Learn responsible AI governance with KOMBAN.",
+    heroHeadline:
+      "Learn responsible AI governance, risk management and prepare for the PeopleCert certification exam",
+    heroSubline:
+      "Looking for ITIL AI Governance training in Pune? KOMBAN offers instructor-led training covering AI fundamentals, governance models and organisational readiness.",
+    overview: [
+      "Looking for ITIL AI Governance training in Pune? KOMBAN offers instructor-led training for professionals who want to understand how organisations can govern artificial intelligence responsibly across digital products, services, operations and business processes.",
+      "The programme covers AI fundamentals, responsible AI governance, organisational readiness, risk management and the ITIL AI Capability Model and AI Governance Improvement Model.",
+    ],
+    sections: [
+      {
+        title: "What You Will Learn",
+        items: [
+          "AI fundamentals and responsible AI governance principles",
+          "How to apply the ITIL AI Capability Model and AI Governance Improvement Model",
+          "AI risk management, accountability, transparency and regulatory considerations",
+        ],
+      },
+    ],
+    primaryCta: {
+      label: "Enquire Now",
+      href: "/?program=ITIL%C2%AE+AI+Governance#contact",
+    },
+    secondaryCta: { label: "Contact Sales", href: "/#contact" },
+    knowMoreLabel: "Know More",
+    enquireLabel: "Enquire Now",
+    heroImage: {
+      src: "/images/courses/itil-ai-governance-v5.jpg",
+      alt: "ITIL® AI Governance (Version 5) training in Pune",
+    },
+  },
+  {
+    slug: "itil-ai-governance-v5-kochi",
+    eyebrow: "IT Service Management · Kochi",
+    title: "ITIL® AI Governance (Version 5) Training in Kochi",
+    homeTeaser:
+      "ITIL® AI Governance (Version 5) training in Kochi with live instructor-led sessions, PeopleCert exam voucher included, and online, onsite corporate or hybrid delivery. Learn responsible AI governance with KOMBAN.",
+    heroHeadline:
+      "Learn responsible AI governance, risk management and prepare for the PeopleCert exam",
+    heroSubline:
+      "Looking for ITIL AI Governance training in Kochi? KOMBAN offers instructor-led training covering AI fundamentals, governance models and organisational readiness.",
+    overview: [
+      "Looking for ITIL AI Governance training in Kochi? KOMBAN offers instructor-led training for professionals who want to understand how organisations can govern artificial intelligence responsibly across digital products, services, operations and business processes.",
+      "The programme covers AI fundamentals, responsible AI governance, organisational readiness, risk management and the ITIL AI Capability Model and AI Governance Improvement Model.",
+    ],
+    sections: [
+      {
+        title: "What You Will Learn",
+        items: [
+          "AI fundamentals and responsible AI governance principles",
+          "How to apply the ITIL AI Capability Model and AI Governance Improvement Model",
+          "AI risk management, accountability, transparency and regulatory considerations",
+        ],
+      },
+    ],
+    primaryCta: {
+      label: "Enquire Now",
+      href: "/?program=ITIL%C2%AE+AI+Governance#contact",
+    },
+    secondaryCta: { label: "Contact Sales", href: "/#contact" },
+    knowMoreLabel: "Know More",
+    enquireLabel: "Enquire Now",
+    heroImage: {
+      src: "/images/courses/itil-ai-governance-v5.jpg",
+      alt: "ITIL® AI Governance (Version 5) training in Kochi",
     },
   },
   {

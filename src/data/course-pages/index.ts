@@ -26,7 +26,10 @@ import { professionalScrumMasterIPsmIChennaiPage } from "@/data/course-pages/pro
 import { professionalScrumMasterAdvancedPsmAChennaiPage } from "@/data/course-pages/professional-scrum-master-advanced-psm-a-chennai";
 import { professionalScrumProductOwnerAdvancedPspoAChennaiPage } from "@/data/course-pages/professional-scrum-product-owner-advanced-pspo-a-chennai";
 import { professionalScrumProductOwnerIPspoIChennaiPage } from "@/data/course-pages/professional-scrum-product-owner-i-pspo-i-chennai";
+import { itilAiGovernanceBengaluruPage } from "@/data/course-pages/itil-ai-governance-bengaluru";
 import { itilAiGovernanceHyderabadPage } from "@/data/course-pages/itil-ai-governance-hyderabad";
+import { itilAiGovernanceKochiPage } from "@/data/course-pages/itil-ai-governance-kochi";
+import { itilAiGovernancePunePage } from "@/data/course-pages/itil-ai-governance-pune";
 import { itilFoundationBridgeHyderabadPage } from "@/data/course-pages/itil-foundation-2-hyderabad";
 import { itilFoundationHyderabadPage } from "@/data/course-pages/itil-foundation-hyderabad";
 import { itilFoundationPunePage } from "@/data/course-pages/itil-foundation-pune";
@@ -74,7 +77,10 @@ const courseDetailPages: Record<string, CourseDetailContent> = {
   [itilFoundationKochiPage.slug]: itilFoundationKochiPage,
   [itilFoundationBengaluruPage.slug]: itilFoundationBengaluruPage,
   [itilFoundationBridgeHyderabadPage.slug]: itilFoundationBridgeHyderabadPage,
+  [itilAiGovernanceBengaluruPage.slug]: itilAiGovernanceBengaluruPage,
   [itilAiGovernanceHyderabadPage.slug]: itilAiGovernanceHyderabadPage,
+  [itilAiGovernancePunePage.slug]: itilAiGovernancePunePage,
+  [itilAiGovernanceKochiPage.slug]: itilAiGovernanceKochiPage,
   [itil4SpecialistCaiHyderabadPage.slug]: itil4SpecialistCaiHyderabadPage,
   [itil4SpecialistPicHyderabadPage.slug]: itil4SpecialistPicHyderabadPage,
   [prince2PractitionerHyderabadPage.slug]: prince2PractitionerHyderabadPage,

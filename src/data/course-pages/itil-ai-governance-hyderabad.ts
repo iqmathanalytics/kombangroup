@@ -3,7 +3,7 @@ import type { CourseDetailContent } from "@/data/course-pages/types";
 export const itilAiGovernanceHyderabadPage: CourseDetailContent = {
   slug: "itil-ai-governance-v5-hyderabad",
   catalogSlug: "itil-ai-governance-v5",
-  registerTitle: "ITIL® AI Governance",
+  registerTitle: "ITIL® AI Governance (Version 5)",
   breadcrumb: [
     { label: "Home", href: "/" },
     { label: "Trainings", href: "/#exam-training" },
@@ -19,6 +19,7 @@ export const itilAiGovernanceHyderabadPage: CourseDetailContent = {
     { id: "audience", label: "Who should attend" },
     { id: "reviews", label: "Reviews" },
     { id: "eligibility", label: "Eligibility" },
+    { id: "location", label: "Location" },
     { id: "delivery", label: "Delivery" },
     { id: "exam", label: "Exam" },
     { id: "fees", label: "Fees" },
@@ -27,12 +28,13 @@ export const itilAiGovernanceHyderabadPage: CourseDetailContent = {
   ],
   hero: {
     eyebrow: "IT Service Management · Certification Training",
-    title: "ITIL® AI Governance Training in Hyderabad",
-    headline: "Master responsible AI governance to build trust and unlock business value",
-    lead: "Exam-ready training that equips you with the knowledge to assess AI opportunities and risks, establish effective governance controls, and support responsible AI adoption.",
+    title: "ITIL® AI Governance (Version 5) Training in Hyderabad",
+    headline:
+      "Develop the knowledge to govern artificial intelligence responsibly and support trustworthy AI adoption",
+    lead: "Exam-ready instructor-led training covering AI governance principles, organisational readiness, the ITIL AI Capability Model, risk management and PeopleCert certification preparation.",
     facts: [
       { icon: "clock", label: "2 days · 16 hours" },
-      { icon: "monitor", label: "Online · Classroom · Hybrid" },
+      { icon: "monitor", label: "Online · Onsite · Hybrid" },
       { icon: "ticket", label: "PeopleCert exam voucher included" },
       { icon: "user-check", label: "No prerequisites" },
     ],
@@ -41,19 +43,48 @@ export const itilAiGovernanceHyderabadPage: CourseDetailContent = {
   },
   overview: {
     eyebrow: "Overview",
-    title: "ITIL® AI Governance Training in Hyderabad",
+    title: "ITIL® AI Governance (Version 5) Training in Hyderabad",
     highlight:
-      "Looking for ITIL® AI Governance training in Hyderabad? KOMBAN offers structured learning for professionals who want to govern artificial intelligence responsibly across products, services, and operations while preparing for the PeopleCert certification examination.",
+      "Looking for ITIL AI Governance training in Hyderabad? KOMBAN Consulting provides structured, instructor-led ITIL® AI Governance (Version 5) training for professionals who want to understand how organisations can adopt, manage and scale artificial intelligence responsibly.",
     paragraphs: [
-      "ITIL® AI Governance is an extension module within the ITIL® Version 5 qualification scheme. It focuses on establishing, implementing, and continually improving governance practices that help organisations adopt and scale artificial intelligence responsibly across their products, services, operations, and decision-making processes.",
-      "The certification explores AI fundamentals, governance principles, organisational readiness, AI capability assessment, risk management, and the development of proportionate governance controls. It also examines how the ITIL® AI Capability Model and ITIL® AI Governance Improvement Model help organisations evaluate current arrangements, address emerging risks, and establish effective oversight.",
-      "Whether you are an IT leader, AI specialist, risk professional, or business manager, this course provides practical guidance for enabling trustworthy AI adoption while protecting organisational and stakeholder interests. At KOMBAN Consulting, we run ITIL® AI Governance batches online and offline in Hyderabad.",
+      "ITIL AI Governance is an extension module within the ITIL Version 5 qualification scheme. It focuses on AI governance principles, organisational readiness, AI capability assessment, risk management, accountability and proportionate governance controls.",
+      "The certification also introduces two important models: the ITIL AI Capability Model and the ITIL AI Governance Improvement Model. These help organisations evaluate their existing AI capabilities, identify governance gaps, establish appropriate oversight and continually improve responsible AI practices.",
+      "KOMBAN's ITIL AI Governance course in Hyderabad is suitable for IT leaders, AI specialists, governance and risk professionals, business managers and technology professionals involved in AI adoption and organisational decision-making.",
+    ],
+  },
+  location: {
+    eyebrow: "Location",
+    title: "ITIL AI Governance Training for Professionals in Hyderabad",
+    lead: "KOMBAN Consulting provides ITIL® AI Governance (Version 5) training for professionals and organisations based in Hyderabad who want to build responsible AI governance knowledge and prepare for the PeopleCert examination.",
+    options: [
+      {
+        icon: "monitor",
+        title: "Instructor-led online training",
+        body: "Professionals in Hyderabad can join live instructor-led ITIL AI Governance sessions remotely after registration.",
+      },
+      {
+        icon: "building",
+        title: "Onsite corporate training",
+        body: "Organisations can enquire about dedicated ITIL AI Governance training at their premises in Hyderabad, subject to trainer availability and agreed arrangements.",
+      },
+      {
+        icon: "shuffle",
+        title: "Hybrid arrangements",
+        body: "A combination of online and onsite learning can be discussed depending on the organisation's requirements and batch availability.",
+      },
+    ],
+    paragraphs: [
+      "Contact KOMBAN to confirm the next available Hyderabad training batch, delivery mode and registration details before enrolment.",
+    ],
+    notes: [
+      "Course duration: 2 days (16 hours)",
+      "Training format: Online, onsite corporate and hybrid arrangements, subject to confirmation.",
     ],
   },
   whatIs: {
     eyebrow: "The certification",
-    title: "What Is ITIL® AI Governance Certification?",
-    lead: "ITIL AI Governance Certification helps individuals understand how organisations can use Artificial Intelligence in a responsible, safe, and controlled way.",
+    title: "What Is ITIL AI Governance (Version 5) Certification?",
+    lead: "ITIL AI Governance (Version 5) is an extension certification within the ITIL Version 5 qualification scheme. It helps professionals understand how organisations can establish effective governance practices for adopting and scaling artificial intelligence responsibly.",
     acronym: [
       { key: "I", rest: "nformation" },
       { key: "T", rest: "echnology" },
@@ -65,84 +96,84 @@ export const itilAiGovernanceHyderabadPage: CourseDetailContent = {
     cards: [
       {
         icon: "workflow",
-        title: "The focus",
-        body: "It provides a structured approach to managing AI-related activities while ensuring they meet business needs, ethical standards, and regulatory requirements.",
+        title: "Why it matters",
+        body: "As organisations introduce AI into products, services, operations and decision-making, they need governance arrangements that manage opportunities, risks, accountability and stakeholder expectations.",
       },
       {
         icon: "badge-check",
-        title: "The certification",
-        body: "Candidates learn how AI works within an organisation and how its use can be properly managed across governance, risk, accountability, transparency, data protection, and responsible AI practices.",
+        title: "What you cover",
+        body: "AI fundamentals and governance principles, responsible adoption, organisational readiness, accountability and human oversight, risk assessment, regulatory requirements and continual improvement.",
       },
       {
         icon: "compass",
-        title: "In simple terms",
-        body: "You learn how to identify AI benefits and risks, apply human oversight, manage AI-related challenges, and introduce AI into business processes while maintaining trust, security, and accountability.",
+        title: "Standalone extension",
+        body: "Unlike core ITIL designation pathways, ITIL AI Governance is a standalone extension module. It does not require ITIL Foundation or another ITIL designation as a prerequisite.",
       },
     ],
   },
   learn: {
     eyebrow: "Learning outcomes",
-    title: "What Will You Learn in ITIL® AI Governance Training?",
-    lead: "The major knowledge areas that help you govern AI adoption with confidence.",
+    title: "What Will You Learn in ITIL AI Governance Training?",
+    lead: "The programme develops practical understanding of how organisations govern AI adoption across operational and business environments.",
     items: [
       {
         tag: "Fundamentals",
-        body: "The core concepts of ITIL®, AI fundamentals, and AI governance in modern organisational environments",
+        body: "Understand the fundamental concepts of ITIL, artificial intelligence and AI governance and how they apply to modern organisational environments.",
       },
       {
         tag: "Opportunities & risks",
-        body: "The benefits, opportunities, limitations, and risks associated with adopting artificial intelligence",
+        body: "Explore the business opportunities, potential limitations and risks associated with adopting artificial intelligence, and how organisations balance innovation with responsible use.",
       },
       {
-        tag: "Business impact",
-        body: "How AI influences digital products, services, operations, workflows, and organisational decision-making",
+        tag: "Products & services",
+        body: "Understand how AI influences digital products, services, operations, business workflows and organisational decision-making.",
       },
       {
-        tag: "Principles",
-        body: "The principles of good AI governance, including accountability, transparency, trust, and responsible use",
+        tag: "Responsible governance",
+        body: "Learn the importance of accountability, transparency, trust, human oversight and ethical safeguards when adopting AI technologies.",
       },
       {
-        tag: "Maturity",
-        body: "How to assess AI governance maturity and identify gaps in existing policies, controls, and organisational practices",
+        tag: "Readiness & maturity",
+        body: "Assess existing AI governance practices, identify capability gaps and evaluate an organisation's readiness for responsible AI adoption.",
       },
       {
-        tag: "Capability model",
-        body: "How to apply the ITIL® AI Capability Model to evaluate AI capabilities and determine appropriate governance requirements",
+        tag: "AI Capability Model",
+        body: "Learn how to use the ITIL AI Capability Model to evaluate AI capabilities, assess organisational requirements and determine appropriate governance controls.",
       },
       {
-        tag: "Improvement model",
-        body: "How to use the ITIL® AI Governance Improvement Model to assess current arrangements, plan improvements, and monitor effectiveness",
+        tag: "Improvement Model",
+        body: "Understand how the ITIL AI Governance Improvement Model helps organisations evaluate existing arrangements, identify improvements and monitor governance effectiveness.",
       },
       {
-        tag: "Controls",
-        body: "How to establish appropriate AI governance controls, responsibilities, oversight mechanisms, and escalation procedures",
+        tag: "Controls & accountability",
+        body: "Explore how organisations establish governance policies, roles, responsibilities, oversight mechanisms, decision boundaries and escalation procedures.",
       },
       {
-        tag: "Compliance",
-        body: "How regulatory requirements and other governance frameworks influence AI policies, risk management, and compliance",
+        tag: "Regulations & compliance",
+        body: "Understand how regulatory requirements and governance frameworks influence AI policies, risk management, organisational responsibilities and compliance.",
       },
       {
         tag: "Integration",
-        body: "How to integrate AI governance with existing organisational governance structures and risk management practices",
+        body: "Explore how AI governance can be integrated with existing organisational governance structures, risk management practices and other management frameworks.",
       },
       {
         tag: "Continual improvement",
-        body: "How to monitor AI governance performance and continually improve controls as technologies, risks, and business requirements evolve",
+        body: "Learn how organisations monitor governance performance, evaluate control effectiveness and improve AI governance as technologies, risks and business requirements change.",
       },
     ],
   },
   syllabus: {
     eyebrow: "Curriculum",
-    title: "ITIL® AI Governance Course Syllabus",
-    lead: "Topics covered across the two-day programme.",
+    title: "ITIL AI Governance Course Syllabus",
+    lead: "The KOMBAN instructor-led programme covers the following learning modules over two days. Validate the agenda against the latest official PeopleCert Learning Resource Kit before relying on it for examination planning.",
     moduleLabel: "Module",
     topics: [
       "Introduction to ITIL, AI Governance and AI Fundamentals",
       "Key AI Governance Concepts and Terminology",
       "AI Benefits, Opportunities and Risks",
-      "AI in Organizational Products, Services and Operations",
+      "AI in Organisational Products, Services and Operations",
       "Principles of Responsible AI Governance",
-      "AI Governance Maturity and Organizational Readiness",
+      "AI Governance Maturity and Organisational Readiness",
       "ITIL AI Capability Model",
       "ITIL AI Governance Improvement Model",
       "AI Governance Lifecycle and Implementation",
@@ -150,42 +181,63 @@ export const itilAiGovernanceHyderabadPage: CourseDetailContent = {
       "AI Regulations, Compliance and Governance Requirements",
       "Integrating AI Governance with Other Frameworks",
       "Practical AI Governance Scenarios and Case Studies",
-      "Revision, Mock Examination and Exam Preparation",
+      "Revision, Practice Questions and Examination Preparation",
     ],
   },
   audience: {
     eyebrow: "Audience",
-    title: "Who Should Attend ITIL® AI Governance Training?",
-    lead: "Useful for leaders and specialists responsible for trustworthy AI adoption.",
+    title: "Who Should Attend ITIL AI Governance Training in Hyderabad?",
+    lead: "Suitable for professionals involved in AI adoption, organisational governance, technology management and risk oversight.",
     items: [
-      { icon: "building", label: "IT directors and digital transformation leaders" },
-      { icon: "shield-check", label: "AI governance specialists and responsible AI professionals" },
-      { icon: "list-checks", label: "Governance, risk, and compliance (GRC) professionals" },
-      { icon: "network", label: "AI, data science, automation, and technology specialists" },
-      { icon: "briefcase", label: "Digital product managers and product owners" },
-      { icon: "headset", label: "IT service managers and service delivery professionals" },
-      { icon: "users", label: "Business leaders responsible for AI adoption and strategy" },
-      { icon: "badge-check", label: "Information security, privacy, and risk management professionals" },
-      { icon: "gauge", label: "Operations managers overseeing AI-enabled workflows" },
-      { icon: "route", label: "Consultants advising on AI governance and digital transformation" },
-      { icon: "target", label: "Professionals implementing responsible AI practices" },
+      {
+        icon: "building",
+        label: "IT directors and digital transformation leaders",
+      },
+      {
+        icon: "shield-check",
+        label: "AI governance and responsible AI specialists",
+      },
+      {
+        icon: "list-checks",
+        label: "Governance, risk and compliance professionals",
+      },
+      {
+        icon: "network",
+        label: "AI, data science and technology professionals",
+      },
+      {
+        icon: "badge-check",
+        label: "Information security and privacy professionals",
+      },
+      {
+        icon: "briefcase",
+        label: "Digital product managers and product owners",
+      },
+      {
+        icon: "headset",
+        label: "IT service managers and operations professionals",
+      },
+      {
+        icon: "users",
+        label: "Business leaders and consultants guiding AI adoption",
+      },
     ],
   },
   eligibility: {
     eyebrow: "Eligibility",
-    title: "ITIL® AI Governance Eligibility and Prerequisites",
-    body: "There is no specific degree or educational qualification required to take the ITIL® AI Governance certification. Previous IT experience is not mandatory. Beginners, freshers, and working professionals can take this certification, and there is no prior certification prerequisite.",
+    title: "ITIL AI Governance Eligibility and Prerequisites",
+    body: "ITIL AI Governance (Version 5) does not have a mandatory prior ITIL certification requirement. PeopleCert does not require candidates to hold ITIL Foundation or another ITIL qualification before taking this extension certification. There is no specific degree requirement. PeopleCert also permits self-study; instructor-led training is an optional preparation route for candidates who want structured guidance.",
     facts: [
-      "No specific degree or educational qualification required",
-      "Previous IT experience is not mandatory",
-      "Open to beginners, freshers, and working professionals",
-      "No prior certification prerequisite",
+      "No mandatory previous ITIL certification",
+      "No specific degree requirement",
+      "Suitable for AI governance, IT, risk, compliance and digital transformation professionals",
+      "Open to beginners interested in responsible AI governance",
     ],
   },
   delivery: {
     eyebrow: "Duration & delivery",
-    title: "ITIL® AI Governance Training Duration and Delivery Options",
-    lead: "The ITIL® AI Governance programme is an extensive 2-day (16-hour) training programme. You can select an online or offline batch as per your convenience.",
+    title: "ITIL AI Governance Training Duration and Delivery Options in Hyderabad",
+    lead: "KOMBAN provides a two-day instructor-led ITIL AI Governance programme covering 16 hours of structured learning. Professionals and organisations in Hyderabad can enquire about the following delivery arrangements.",
     stats: [
       { value: 2, unit: "Days" },
       { value: 16, unit: "Hours" },
@@ -193,112 +245,126 @@ export const itilAiGovernanceHyderabadPage: CourseDetailContent = {
     options: [
       {
         icon: "monitor",
-        title: "Instructor-Led Online Training",
-        body: "For online training, you are given access to our live meeting links once you enrol for the training.",
+        title: "Instructor-led online ITIL AI Governance training",
+        body: "Join live instructor-led ITIL AI Governance sessions remotely from Hyderabad. Participants receive access to the scheduled training sessions after registration.",
       },
       {
-        icon: "map-pin",
-        title: "Classroom Training in Hyderabad",
-        body: "Offline training takes place at our office premises in OMR, Kazhipattur, or at the client's office premises on request.",
+        icon: "building",
+        title: "Onsite corporate training in Hyderabad",
+        body: "Organisations can enquire about dedicated ITIL AI Governance training at their premises in Hyderabad, subject to trainer availability and agreed arrangements.",
+        ctaLabel: "Enquire about corporate training",
       },
       {
         icon: "shuffle",
-        title: "Hybrid Training",
-        body: "A hybrid option is also available, combining online and offline sessions depending on the request and demand from the client.",
+        title: "Hybrid ITIL AI Governance training",
+        body: "A combination of online and onsite learning can be discussed depending on the organisation's requirements and batch availability.",
         ctaLabel: "Enquire about hybrid training",
       },
+    ],
+    notes: [
+      "Course duration: 2 days (16 hours)",
+      "Contact KOMBAN to confirm the upcoming training schedule and available delivery arrangements.",
     ],
   },
   exam: {
     eyebrow: "Examination",
-    title: "ITIL® AI Governance Exam Details",
+    title: "ITIL AI Governance Examination Details",
+    lead: "The PeopleCert ITIL AI Governance (Version 5) examination assesses candidates' understanding of responsible AI governance, governance models, organisational readiness and risk management.",
     stats: [
       { value: 40, label: "Multiple-choice questions" },
       { value: 90, suffix: " min", label: "Examination duration" },
       { value: 70, suffix: "%", label: "Passing score (28 of 40)" },
     ],
-    tableCaption: "ITIL® AI Governance examination information",
+    tableCaption: "ITIL AI Governance examination information",
     columns: ["Exam detail", "Information"],
     rows: [
-      { label: "Certification", value: "ITIL AI Governance" },
+      { label: "Certification", value: "ITIL AI Governance (Version 5)" },
       { label: "Examination provider", value: "PeopleCert" },
-      { label: "Examination format", value: "Multiple-choice questions" },
+      { label: "Question format", value: "Multiple-choice" },
       { label: "Number of questions", value: "40" },
       { label: "Examination duration", value: "90 minutes" },
-      { label: "Passing score", value: "28 out of 40 (70%)" },
-      { label: "Open-book or closed-book", value: "Closed-book" },
+      { label: "Passing score", value: "70% (28 out of 40)" },
+      { label: "Examination type", value: "Open-book" },
       {
         label: "Prerequisite",
-        value: "No previous ITIL qualification required for ITIL AI Governance",
+        value: "No previous ITIL certification required",
       },
     ],
     notes: [
       {
         icon: "ticket",
         title: "Exam voucher included",
-        body: "The programme cost includes both the training and the exam voucher.",
+        body: "The current KOMBAN course offering includes the PeopleCert ITIL AI Governance examination voucher. Confirm voucher details during registration.",
+      },
+      {
+        icon: "list-checks",
+        title: "How to prepare",
+        body: "Focus on responsible AI governance principles, the ITIL AI Capability Model, the AI Governance Improvement Model, organisational readiness, accountability and transparency, and practice examination-style questions using official PeopleCert learning resources.",
       },
       {
         icon: "shield-check",
-        title: "Valid for 3 years",
-        body: "ITIL® AI Governance certification is valid for 3 years, and you can renew it by taking the exam.",
+        title: "Certification renewal",
+        body: "PeopleCert certifications follow a three-year renewal cycle. Eligible options include CPD through PeopleCert Plus, completing another certification in the same ITIL product suite, or retaking the same certification. Confirm current PeopleCert renewal rules before relying on any older certificate.",
       },
     ],
   },
   fees: {
     eyebrow: "Investment",
-    title: "ITIL® AI Governance Course Fees in Hyderabad",
+    title: "ITIL AI Governance Course Fees in Hyderabad",
     priceLabel: "Course fee",
-    taxNote: "+ taxes",
-    priceFallback: "Contact us for the current course fee",
+    taxNote: "+ applicable taxes",
+    priceFallback: "₹40,000 + applicable taxes — contact us to confirm",
     includesLabel: "Included in the fee",
     includes: [
-      "2-day (16-hour) instructor-led training",
-      "PeopleCert ITIL® AI Governance exam voucher",
-      "Online, classroom or hybrid delivery",
+      "Two days of instructor-led training (16 hours)",
+      "ITIL AI Governance learning modules",
+      "AI governance models and practical concepts",
+      "Examination preparation",
+      "PeopleCert examination voucher",
+      "Enrolment and examination-related assistance",
     ],
     ctaLabel: "Register now",
   },
   why: {
     eyebrow: "Why KOMBAN",
-    title: "Why Choose KOMBAN for ITIL® AI Governance Training?",
+    title: "Why Choose KOMBAN for ITIL AI Governance Training?",
     items: [
       {
         icon: "award",
-        title: "Globally recognised",
-        body: "Earn an AI governance certification through PeopleCert's official ITIL® certification scheme.",
+        title: "Structured instructor-led training",
+        body: "Follow an organised programme covering the key concepts, models and practices involved in ITIL AI Governance.",
       },
       {
         icon: "workflow",
-        title: "Future-focused",
-        body: "Develop practical knowledge for governing AI adoption in rapidly evolving digital environments.",
+        title: "Practical AI governance knowledge",
+        body: "Understand how organisations evaluate AI opportunities, assess risks and establish appropriate governance controls.",
       },
       {
         icon: "shield-check",
-        title: "Risk-aware",
-        body: "Learn how to identify AI-related risks and establish proportionate governance controls.",
+        title: "Focus on responsible AI adoption",
+        body: "Develop an understanding of transparency, accountability, trust, human oversight and proportionate governance.",
       },
       {
-        icon: "badge-check",
-        title: "Trust and accountability",
-        body: "Strengthen your understanding of transparency, ethical safeguards, oversight, and responsible decision-making.",
+        icon: "list-checks",
+        title: "Examination preparation support",
+        body: "Strengthen your understanding through revision, practice questions and guidance from the training team.",
       },
       {
-        icon: "briefcase",
-        title: "Business-aligned",
-        body: "Understand how to balance AI innovation with organisational objectives, regulatory expectations, and stakeholder needs.",
+        icon: "shuffle",
+        title: "Flexible training arrangements",
+        body: "Explore online, onsite corporate and hybrid learning options based on batch availability.",
       },
       {
-        icon: "route",
-        title: "Flexible learning pathway",
-        body: "Pursue this standalone extension certification without a mandatory prerequisite or full ITIL® designation pathway.",
+        icon: "ticket",
+        title: "Certification guidance",
+        body: "Receive assistance with examination arrangements, course registration and certification information.",
       },
     ],
   },
   schedule: {
     eyebrow: "Batches",
-    title: "Upcoming ITIL® AI Governance Training Schedule",
-    lead: "View upcoming batches and reserve your place.",
+    title: "Upcoming ITIL AI Governance Training Batches in Hyderabad",
+    lead: "KOMBAN offers training batches based on its published training calendar and confirmed availability. Check the Global Training Calendar and contact our team before publishing or relying on specific batch dates.",
     columns: {
       batch: "Batch",
       start: "Start date",
@@ -312,62 +378,132 @@ export const itilAiGovernanceHyderabadPage: CourseDetailContent = {
     closedLabel: "Closed",
     loadingLabel: "Loading upcoming batches…",
     emptyMessage:
-      "New batches are being scheduled. Register your interest and we will share the next available dates.",
-    calendarLink: { label: "View full training calendar", href: "/training-calendar" },
+      "New batches are being scheduled. Enquire about next commencement date, timings, online or onsite delivery, corporate arrangements and registration availability.",
+    calendarLink: {
+      label: "View full training calendar",
+      href: "/training-calendar",
+    },
     timezoneNote: "Times shown in IST (Asia/Kolkata).",
   },
   features: {
     eyebrow: "At a glance",
-    title: "ITIL® AI Governance Key Features",
+    title: "ITIL AI Governance Course Highlights",
     items: [
-      { icon: "clock", title: "Course duration", body: "2 days (16 hours)" },
-      { icon: "monitor", title: "Learning mode", body: "Online, classroom or hybrid" },
-      { icon: "headset", title: "Instructor-led", body: "Live sessions with an instructor" },
-      { icon: "book-open", title: "Course syllabus", body: "14 modules, from fundamentals to exam prep" },
-      { icon: "list-checks", title: "Exam preparation", body: "Focused preparation for the PeopleCert exam" },
-      { icon: "ticket", title: "Exam voucher", body: "Included in the course fee" },
-      { icon: "route", title: "Learning pathway", body: "Standalone ITIL® Version 5 extension module" },
-      { icon: "users", title: "Enquiry support", body: "Talk to our team in Hyderabad" },
+      {
+        icon: "award",
+        title: "PeopleCert certification",
+        body: "ITIL AI Governance (Version 5) certification preparation",
+      },
+      { icon: "clock", title: "Course duration", body: "2 days · 16 hours" },
+      {
+        icon: "shield-check",
+        title: "Responsible AI practices",
+        body: "AI governance principles, risk, accountability and transparency",
+      },
+      {
+        icon: "workflow",
+        title: "Governance models",
+        body: "ITIL AI Capability Model and AI Governance Improvement Model",
+      },
+      {
+        icon: "ticket",
+        title: "Exam voucher",
+        body: "PeopleCert examination preparation and voucher support",
+      },
+      {
+        icon: "monitor",
+        title: "Flexible delivery",
+        body: "Online, onsite corporate and hybrid arrangements, subject to availability",
+      },
+      {
+        icon: "route",
+        title: "Learning pathway",
+        body: "Standalone ITIL Version 5 extension module",
+      },
+      {
+        icon: "users",
+        title: "Hyderabad support",
+        body: "Talk to our team about batches and enrolment",
+      },
     ],
   },
   faq: {
     eyebrow: "FAQ",
-    title: "Frequently Asked Questions About ITIL® AI Governance Training in Hyderabad",
+    title:
+      "Frequently Asked Questions About ITIL AI Governance Training in Hyderabad",
     items: [
+      {
+        question: "What is ITIL AI Governance (Version 5)?",
+        answer:
+          "ITIL AI Governance (Version 5) is an extension certification within the ITIL qualification scheme. It focuses on helping organisations govern AI responsibly through oversight, accountability, risk management, transparency and continual improvement.",
+      },
+      {
+        question: "Is ITIL AI Governance training available in Hyderabad?",
+        answer:
+          "Yes. KOMBAN provides instructor-led ITIL AI Governance training for professionals in Hyderabad through online sessions and onsite corporate arrangements at client premises, subject to availability.",
+      },
       {
         question: "How much does ITIL AI Governance training cost in Hyderabad?",
         answer:
-          "KOMBAN Consulting, Hyderabad provides ITIL® AI Governance training at ₹40,000 + taxes.",
+          "The current listed KOMBAN course fee is ₹40,000 plus applicable taxes. The offering includes instructor-led training and the PeopleCert examination voucher. Contact the training team to confirm current pricing.",
       },
       {
         question: "Is ITIL AI Governance suitable for beginners?",
-        answer: "Yes, it is completely suitable for freshers and entry-level professionals.",
+        answer:
+          "Yes. There is no mandatory previous ITIL certification or specific academic qualification required. Professionals from IT, technology, risk, compliance, management and other business functions can consider the programme.",
       },
       {
         question: "What is the duration of ITIL AI Governance training?",
-        answer: "It is a 2-day (16-hour) training programme.",
+        answer:
+          "KOMBAN's instructor-led programme is conducted over two days, covering 16 hours of training.",
       },
       {
-        question: "Is the ITIL AI Governance examination included in the course fee?",
-        answer: "Yes, the programme cost includes both the training and the exam voucher.",
+        question: "What is the ITIL AI Governance examination format?",
+        answer:
+          "The PeopleCert examination consists of 40 multiple-choice questions. Candidates have 90 minutes to complete the open-book examination and need at least 70%, equivalent to 28 correct answers, to pass.",
       },
       {
-        question: "What is the passing score for the ITIL AI Governance exam?",
-        answer: "The pass percentage is 70% (28 correct answers out of 40 questions).",
+        question: "Is the PeopleCert examination included in the course fee?",
+        answer:
+          "Yes. The current KOMBAN course offering includes the PeopleCert ITIL AI Governance examination voucher. Confirm the inclusion during registration.",
+      },
+      {
+        question:
+          "Do I need ITIL Foundation certification before taking ITIL AI Governance?",
+        answer:
+          "No. ITIL AI Governance (Version 5) is a standalone extension module and does not require a previous ITIL Foundation qualification.",
+      },
+      {
+        question: "What is the difference between ITIL AI Governance and AI Unlocked?",
+        answer:
+          "AI Unlocked introduces foundational AI governance concepts through a short PeopleCert eLearning course. ITIL AI Governance (Version 5) goes further by developing practical knowledge of governance models, organisational readiness, risk profiles, proportionate controls, oversight and continual improvement.",
       },
       {
         question: "Can I attend ITIL AI Governance training online from Hyderabad?",
-        answer: "Yes, KOMBAN Consulting, Hyderabad provides both online and offline training.",
+        answer:
+          "Yes. KOMBAN provides live instructor-led online training for participants in Hyderabad. Upcoming batch details and registration arrangements can be confirmed with the training team.",
+      },
+      {
+        question:
+          "Where can I attend ITIL AI Governance classroom training in Hyderabad?",
+        answer:
+          "KOMBAN can discuss onsite corporate training at a client's premises in Hyderabad, subject to availability. Contact the team to confirm the venue and training arrangement. Online training is also available.",
       },
       {
         question: "Does ITIL AI Governance certification expire?",
         answer:
-          "ITIL® AI Governance certification is valid for 3 years, and you can renew it after 3 years by taking the exam.",
+          "PeopleCert certifications follow a three-year renewal cycle. Eligible renewal options include earning 20 CPD points per year over three consecutive years through PeopleCert Plus, completing another certification within the same ITIL product suite, or retaking the same certification.",
       },
       {
-        question: "Where can I attend ITIL AI Governance classroom training in Hyderabad?",
+        question:
+          "Is ITIL AI Governance part of the ITIL Managing Professional or Strategic Leader designation?",
         answer:
-          "KOMBAN Consulting provides 2-day offline training at our office in Akshaya HQ, Kazhipattur, Hyderabad.",
+          "No. ITIL AI Governance (Version 5) is a standalone extension module and is not linked to the ITIL Practice Manager, Managing Professional or Strategic Leader designations.",
+      },
+      {
+        question: "How can I register for ITIL AI Governance training in Hyderabad?",
+        answer:
+          "You can submit an enquiry through the KOMBAN website or contact the training team at +91 9342202291. The team can assist with course fees, training arrangements, batch schedules and examination voucher details.",
       },
     ],
   },
@@ -382,22 +518,26 @@ export const itilAiGovernanceHyderabadPage: CourseDetailContent = {
   },
   cta: {
     eyebrow: "Start your certification journey",
-    title: "Looking for ITIL® AI Governance Training in Hyderabad?",
-    lead: "Get certified in just 2 days with live instructor-led training and the PeopleCert exam voucher included.",
-    points: ["2 days · 16 hours", "Exam voucher included", "Online, classroom or hybrid"],
+    title: "Enrol in ITIL AI Governance Training in Hyderabad with KOMBAN",
+    lead: "Develop practical knowledge of responsible AI governance with ITIL AI Governance (Version 5) training. Understand the ITIL AI Capability Model, governance improvement approaches, AI-related risks, accountability and organisational oversight — and prepare for the PeopleCert examination through structured instructor-led training.",
+    points: [
+      "2 days · 16 hours",
+      "₹40,000 + applicable taxes (confirm before enrolment)",
+      "Online, onsite corporate and hybrid · PeopleCert exam",
+    ],
     registerLabel: "Register now",
     callLabel: "Call now",
     phone: "+91 9342202291",
   },
   enquiry: {
     eyebrow: "Register your interest",
-    title: "ITIL® AI Governance",
-    priceNote: "+ taxes · Incl. exam voucher",
+    title: "ITIL® AI Governance (Version 5)",
+    priceNote: "+ applicable taxes · Incl. exam voucher",
     originalPriceLabel: "Original price",
     saveLabel: "Save",
     nextBatchLabel: "Next batch",
     modeLabel: "Preferred mode",
-    modes: ["Online", "Classroom (Hyderabad)", "Hybrid"],
+    modes: ["Online", "Onsite corporate (Hyderabad)", "Hybrid"],
     batchLabel: "Batch",
     batchUnsure: "Not sure yet",
     personaLabel: "Enquiring as",
