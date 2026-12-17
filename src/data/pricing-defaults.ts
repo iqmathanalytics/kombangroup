@@ -315,7 +315,6 @@ export const defaultCoursePricing: CoursePricing[] = [
   {
     courseSlug: "itil-foundation-2",
     india: 18000,
-    indiaOriginal: 18000,
     regionPrices: {
       "region-1": 449,
       "region-2": 349,
@@ -341,7 +340,6 @@ export const defaultCoursePricing: CoursePricing[] = [
   {
     courseSlug: "itil-strategy-v5",
     india: 48000,
-    indiaOriginal: 48000,
     regionPrices: {
       "region-1": 999,
       "region-2": 799,
@@ -443,7 +441,6 @@ export const defaultCoursePricing: CoursePricing[] = [
   {
     courseSlug: "certified-scrum-master-csm",
     india: 16000,
-    indiaOriginal: 16000,
     regionPrices: {
       "region-1": 749,
       "region-2": 599,

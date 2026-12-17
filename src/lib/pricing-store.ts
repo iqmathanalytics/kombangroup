@@ -174,8 +174,13 @@ function normalizeCourseRow(raw: unknown): CoursePricing | null {
       : undefined;
 
   const indiaOriginalRaw = Number(candidate.indiaOriginal);
+  // Keep a list price only when it is strictly higher than the selling price.
+  // Equal or lower values are treated as "no discount" so legacy/seed data
+  // cannot block an otherwise valid admin save.
   const indiaOriginal =
-    Number.isFinite(indiaOriginalRaw) && indiaOriginalRaw > 0
+    Number.isFinite(indiaOriginalRaw) &&
+    indiaOriginalRaw > 0 &&
+    indiaOriginalRaw > india
       ? indiaOriginalRaw
       : undefined;
 
@@ -210,14 +215,22 @@ export function validateCoursePricing(
         error: `Duplicate course slug: ${normalized.courseSlug}`,
       };
     }
+    // Reject only when the admin explicitly set a list price below selling.
+    // Equal / blank originals are normalized away above and must not fail save.
+    const rawOriginal = Number(
+      row && typeof row === "object"
+        ? (row as Record<string, unknown>).indiaOriginal
+        : undefined,
+    );
     if (
-      normalized.indiaOriginal != null &&
+      Number.isFinite(rawOriginal) &&
+      rawOriginal > 0 &&
       normalized.india > 0 &&
-      normalized.indiaOriginal <= normalized.india
+      rawOriginal < normalized.india
     ) {
       return {
         ok: false,
-        error: `${normalized.courseSlug}: original India price must be higher than the selling price (or leave original blank).`,
+        error: `${normalized.courseSlug}: original India price must be higher than the selling price (or leave original blank / 0).`,
       };
     }
     seen.add(normalized.courseSlug);
@@ -252,23 +265,31 @@ export async function savePricingRegions(
   memoryRegions = structuredClone(regions);
 }
 
+function sanitizeCoursePricing(row: CoursePricing): CoursePricing {
+  if (row.indiaOriginal == null || row.indiaOriginal > row.india) {
+    return row;
+  }
+  const { indiaOriginal: _unused, ...rest } = row;
+  return rest;
+}
+
 function mergeCoursePricing(stored: CoursePricing[]): CoursePricing[] {
   const bySlug = new Map(stored.map((row) => [row.courseSlug, row]));
   const merged = seedCourses().map((seed) => {
     const existing = bySlug.get(seed.courseSlug);
-    if (!existing) return seed;
-    return {
+    if (!existing) return sanitizeCoursePricing(seed);
+    return sanitizeCoursePricing({
       ...seed,
       ...existing,
       regionPrices: {
         ...seed.regionPrices,
         ...existing.regionPrices,
       },
-    };
+    });
   });
   for (const row of stored) {
     if (!merged.some((m) => m.courseSlug === row.courseSlug)) {
-      merged.push(row);
+      merged.push(sanitizeCoursePricing(row));
     }
   }
   return merged;

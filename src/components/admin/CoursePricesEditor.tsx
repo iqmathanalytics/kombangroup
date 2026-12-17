@@ -39,9 +39,18 @@ function CurrencyAmountInput({
         type="number"
         min={0}
         step="1"
+        inputMode="numeric"
         className={`${fieldClass} pl-7 pr-12`}
-        value={value}
-        onChange={(event) => onChange(Number(event.target.value) || 0)}
+        value={Number.isFinite(value) ? value : 0}
+        onChange={(event) => {
+          const raw = event.target.value;
+          if (raw === "") {
+            onChange(0);
+            return;
+          }
+          const next = Number(raw);
+          if (Number.isFinite(next) && next >= 0) onChange(next);
+        }}
         aria-label={`Amount in ${currency}`}
       />
       <span className="pointer-events-none absolute right-2.5 top-1/2 -translate-y-1/2 text-[11px] font-medium uppercase tracking-wide text-ink/40">
@@ -215,6 +224,19 @@ export function CoursePricesEditor({ courseOptions }: CoursePricesEditorProps) {
     setError("");
     setMessage("");
     try {
+      const invalidOriginal = rows.find((row) => {
+        const original = row.indiaOriginal ?? 0;
+        return original > 0 && row.india > 0 && original < row.india;
+      });
+      if (invalidOriginal) {
+        const title =
+          titleBySlug[invalidOriginal.courseSlug] ??
+          invalidOriginal.courseSlug;
+        throw new Error(
+          `${title}: original India price must be higher than the selling price (or leave original blank / 0).`,
+        );
+      }
+
       const payload = rows
         .filter(
           (row) =>
@@ -226,9 +248,11 @@ export function CoursePricesEditor({ courseOptions }: CoursePricesEditorProps) {
         )
         .map((row) => {
           const indiaOriginal = row.indiaOriginal ?? 0;
+          // Equal-to-selling originals are not discounts — drop them on save.
           return {
             ...row,
-            indiaOriginal: indiaOriginal > 0 ? indiaOriginal : undefined,
+            indiaOriginal:
+              indiaOriginal > row.india ? indiaOriginal : undefined,
             note: row.note?.trim() || undefined,
           };
         });
