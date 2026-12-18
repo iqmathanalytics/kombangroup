@@ -1,14 +1,14 @@
 import { NextResponse } from "next/server";
 import type { NextRequest } from "next/server";
-import { wwwCanonicalTrainingSlugs } from "@/lib/site";
 
 const WWW_HOST = "www.kombangroup.com";
 const APEX_HOST = "kombangroup.com";
 
 /**
- * Force HTTPS in production only.
- * For selected AI Governance city landings, also force apex → www so the
- * browser URL matches the www canonical.
+ * Production host hygiene for every page:
+ * - Force HTTPS
+ * - Force apex → www so the browser URL matches the www canonical
+ *
  * Skip on localhost / next dev so local HTTP works without ERR_SSL_PROTOCOL_ERROR.
  */
 export function middleware(request: NextRequest) {
@@ -27,22 +27,13 @@ export function middleware(request: NextRequest) {
     request.headers.get("x-forwarded-proto") ??
     request.nextUrl.protocol.replace(":", "");
   const needsHttps = proto === "http";
-
-  const pathname = request.nextUrl.pathname;
-  const trainingMatch = pathname.match(/^\/trainings\/([^/]+)\/?$/);
-  const needsWww =
-    hostname === APEX_HOST &&
-    Boolean(
-      trainingMatch && wwwCanonicalTrainingSlugs.has(trainingMatch[1] ?? ""),
-    );
+  const needsWww = hostname === APEX_HOST;
 
   if (needsHttps || needsWww) {
     const target = request.nextUrl.clone();
     target.protocol = "https:";
-    if (needsWww) {
-      target.hostname = WWW_HOST;
-      target.port = "";
-    }
+    target.hostname = WWW_HOST;
+    target.port = "";
     return NextResponse.redirect(target, 301);
   }
 
