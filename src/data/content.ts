@@ -254,8 +254,9 @@ export const content: SiteContent = {
 
   hero: {
     eyebrow: "Professional Training · Consulting · Certification",
-    headline: "Empowering Businesses to Perform, Transform & Grow",
-    headlineAccent: "Perform, Transform & Grow",
+    headline:
+      "Empowering businesses and individuals to perform, transform and grow",
+    headlineAccent: "perform, transform and grow",
     subline:
       "From boardroom advisory to exam-ready certification pathways, we help organisations and professionals strengthen governance, sharpen skills, and compete with confidence in a global marketplace.",
     primaryCta: { label: "Explore Trainings", href: "/#exam-training" },
@@ -304,8 +305,8 @@ export const content: SiteContent = {
       "Quality & Environmental",
     ],
     image: {
-      src: "/images/about-team.jpg",
-      alt: "KOMBAN Consulting team and training participants together after a professional session",
+      src: "/images/about-team-call.jpg",
+      alt: "KOMBAN Consulting team collaborating live on a professional video call",
     },
     imageCaption: "Advisory and capability, delivered as one",
     storyCta: { label: "Read our story", href: "/about" },
@@ -1059,7 +1060,7 @@ export const content: SiteContent = {
       },
     ],
     image: {
-      src: "/images/contact-session-team.jpg",
+      src: "/images/about-team.jpg",
       alt: "KOMBAN Consulting team and training participants together after a professional session",
     },
     imageCaption: "Ready when you are — India & UAE",

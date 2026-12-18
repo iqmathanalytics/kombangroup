@@ -25,7 +25,7 @@ function entry(
 }
 
 /**
- * Public sitemap for https://www.kombangroup.com/sitemap.xml
+ * Public sitemap for https://kombangroup.com/sitemap.xml
  *
  * Built from live site routes. Query-string enquire links (`/?program=…`)
  * from crawl exports are intentionally omitted — they duplicate the homepage
