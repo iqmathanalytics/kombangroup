@@ -112,14 +112,14 @@ export const serviceSeo: Record<string, SeoEntry> = {
 
 export const trainingSeo: Record<string, SeoEntry> = {
   "prince2-practitioner": {
-    title: "PRINCE2 Practitioner Certification Training | KOMBAN",
+    title: "PRINCE2 Practitioner Certification Training (Version 7) | KOMBAN",
     description:
-      "Build practical project management skills with PRINCE2 Practitioner training. Learn to tailor the method, manage governance and apply practices to projects.",
+      "Learn to apply and tailor the PRINCE2 Project Management methodology through PRINCE2 Practitioner certification training at KOMBAN. Prepare for the PeopleCert exam.",
   },
   "prince2-foundation": {
-    title: "PRINCE2 Foundation Certification Training | KOMBAN",
+    title: "PRINCE2 Foundation Certification Training (Version 7) | KOMBAN",
     description:
-      "Prepare for PRINCE2 Foundation certification with structured project management training, syllabus coverage, exam preparation and guidance on course options.",
+      "Build a strong understanding of structured project management with PRINCE2 Foundation certification training at KOMBAN and prepare for the PeopleCert Foundation examination.",
   },
   "prince2-foundation-chennai": {
     title: "PRINCE2 Foundation Training in Chennai | KOMBAN",
@@ -540,6 +540,21 @@ export const trainingSeo: Record<string, SeoEntry> = {
     title: "PRINCE2 Practitioner Training in Hyderabad | KOMBAN",
     description:
       "PRINCE2 Practitioner training in Hyderabad with live instructor-led sessions, exam support included, syllabus coverage, learner reviews and exam preparation.",
+  },
+  "prince2-practitioner-bengaluru": {
+    title: "PRINCE2 Practitioner Training in Bengaluru | KOMBAN",
+    description:
+      "Get PRINCE2 Practitioner training in Bengaluru with KOMBAN. Learn to apply PRINCE2 Version 7, manage project risks and prepare for the PeopleCert exam.",
+  },
+  "prince2-practitioner-pune": {
+    title: "PRINCE2 Practitioner Training in Pune | KOMBAN",
+    description:
+      "Prepare for PRINCE2 Practitioner certification with KOMBAN's 2-day training in Pune. Learn to apply PRINCE2 Version 7 and prepare for the PeopleCert exam.",
+  },
+  "prince2-practitioner-kochi": {
+    title: "PRINCE2 Practitioner Training in Kochi | KOMBAN",
+    description:
+      "Prepare for the PRINCE2 Practitioner exam with 2-day training in Kochi. Learn project governance, risk management and how to tailor PRINCE2 Version 7.",
   },
   "itil-foundation-hyderabad": {
     title: "ITIL Foundation Training in Hyderabad – Version 5 | KOMBAN",

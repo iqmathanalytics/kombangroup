@@ -3,6 +3,7 @@ import { itilFoundationBridgeChennaiPage } from "@/data/course-pages/itil-founda
 import { itilFoundationBridgePage } from "@/data/course-pages/itil-foundation-2";
 import { itilFoundationPage } from "@/data/course-pages/itil-foundation";
 import { itilFoundationChennaiPage } from "@/data/course-pages/itil-foundation-chennai";
+import { prince2FoundationPage } from "@/data/course-pages/prince2-foundation";
 import { prince2FoundationChennaiPage } from "@/data/course-pages/prince2-foundation-chennai";
 import { certifiedAiGovernanceOfficerCaigoChennaiPage } from "@/data/course-pages/certified-ai-governance-officer-caigo-chennai";
 import { certifiedAiRiskOfficerCairoChennaiPage } from "@/data/course-pages/certified-ai-risk-officer-cairo-chennai";
@@ -21,6 +22,7 @@ import { itilStrategyV5ChennaiPage } from "@/data/course-pages/itil-strategy-v5-
 import { itilStrategyV5Page } from "@/data/course-pages/itil-strategy-v5";
 import { itilTransformationV5ChennaiPage } from "@/data/course-pages/itil-transformation-v5-chennai";
 import { prince2AgileFoundationChennaiPage } from "@/data/course-pages/prince2-agile-foundation-chennai";
+import { prince2PractitionerPage } from "@/data/course-pages/prince2-practitioner";
 import { prince2PractitionerChennaiPage } from "@/data/course-pages/prince2-practitioner-chennai";
 import { professionalScrumMasterIPsmIChennaiPage } from "@/data/course-pages/professional-scrum-master-i-psm-i-chennai";
 import { professionalScrumMasterAdvancedPsmAChennaiPage } from "@/data/course-pages/professional-scrum-master-advanced-psm-a-chennai";
@@ -39,10 +41,14 @@ import { prince2FoundationHyderabadPage } from "@/data/course-pages/prince2-foun
 import { itil4SpecialistCaiHyderabadPage } from "@/data/course-pages/itil-4-specialist-cai-hyderabad";
 import { itil4SpecialistPicHyderabadPage } from "@/data/course-pages/itil-4-specialist-pic-hyderabad";
 import { prince2PractitionerHyderabadPage } from "@/data/course-pages/prince2-practitioner-hyderabad";
+import { prince2PractitionerBengaluruPage } from "@/data/course-pages/prince2-practitioner-bengaluru";
+import { prince2PractitionerPunePage } from "@/data/course-pages/prince2-practitioner-pune";
+import { prince2PractitionerKochiPage } from "@/data/course-pages/prince2-practitioner-kochi";
 import type { CourseDetailContent } from "@/data/course-pages/types";
 
 /** Courses that use the full detail template. Others keep the standard landing. */
 const courseDetailPages: Record<string, CourseDetailContent> = {
+  [prince2FoundationPage.slug]: prince2FoundationPage,
   [prince2FoundationChennaiPage.slug]: prince2FoundationChennaiPage,
   [itilFoundationPage.slug]: itilFoundationPage,
   [itilFoundationChennaiPage.slug]: itilFoundationChennaiPage,
@@ -66,6 +72,7 @@ const courseDetailPages: Record<string, CourseDetailContent> = {
   [itilStrategyV5ChennaiPage.slug]: itilStrategyV5ChennaiPage,
   [itilTransformationV5ChennaiPage.slug]: itilTransformationV5ChennaiPage,
   [prince2AgileFoundationChennaiPage.slug]: prince2AgileFoundationChennaiPage,
+  [prince2PractitionerPage.slug]: prince2PractitionerPage,
   [prince2PractitionerChennaiPage.slug]: prince2PractitionerChennaiPage,
   [professionalScrumMasterIPsmIChennaiPage.slug]: professionalScrumMasterIPsmIChennaiPage,
   [professionalScrumMasterAdvancedPsmAChennaiPage.slug]: professionalScrumMasterAdvancedPsmAChennaiPage,
@@ -84,6 +91,9 @@ const courseDetailPages: Record<string, CourseDetailContent> = {
   [itil4SpecialistCaiHyderabadPage.slug]: itil4SpecialistCaiHyderabadPage,
   [itil4SpecialistPicHyderabadPage.slug]: itil4SpecialistPicHyderabadPage,
   [prince2PractitionerHyderabadPage.slug]: prince2PractitionerHyderabadPage,
+  [prince2PractitionerBengaluruPage.slug]: prince2PractitionerBengaluruPage,
+  [prince2PractitionerPunePage.slug]: prince2PractitionerPunePage,
+  [prince2PractitionerKochiPage.slug]: prince2PractitionerKochiPage,
 };
 
 export function getCourseDetail(slug: string): CourseDetailContent | undefined {

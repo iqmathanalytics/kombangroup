@@ -36,10 +36,12 @@ export const courses: CourseContent[] = [
   {
     slug: "prince2-foundation",
     eyebrow: "Project Management",
-    title: "PRINCE2® Foundation",
-    homeTeaser: "PRINCE2® Foundation introduces the core principles of structured project management, focusing on business justification, defined roles and responsibilities, effective planning, risk management, quality, and controlled project delivery. It provides a common language and practical understanding of how projects are organised, managed, and delivered successfully across different industries.",
-    heroHeadline: "Build a strong foundation in structured project management",
-    heroSubline: "Exam-ready training that takes you from project management fundamentals to official PeopleCert certification, equipping you with the knowledge to understand and contribute to successful projects.",
+    title: "PRINCE2 Foundation Certification Training (Version 7)",
+    homeTeaser:
+      "Build a strong understanding of structured project management with PRINCE2 Foundation certification training at KOMBAN. Learn how to plan, organise, monitor and manage projects using the PRINCE2 Project Management methodology.",
+    heroHeadline: "Build a strong understanding of structured project management",
+    heroSubline:
+      "The PRINCE2 Project Management Foundation (Version 7) certification introduces the seven principles, seven practices and seven processes that provide a structured approach to successful project delivery.",
     overview: ["PRINCE2® Foundation is the entry-level certification in the PRINCE2® Project Management framework. It introduces a structured, process-based approach to managing projects, helping professionals understand how projects are planned, organised, monitored, and delivered in line with business objectives.","The certification covers the PRINCE2® principles, practices, and processes, along with the importance of people, communication, sustainability, and digital and data management in modern projects. Whether you are starting your project management career or looking to formalise your existing knowledge, this course provides a practical foundation for working effectively within a structured project environment."],
     sections: [{"title":"What You Will Learn","items":["The seven PRINCE2® principles and how they guide effective project management","The PRINCE2® practices covering business case, organisation, plans, quality, risk, issues, and progress","The seven PRINCE2® processes, from starting up a project to closing a project","Project governance, roles, responsibilities, and stakeholder relationships","How to plan, monitor, and control project activities, resources, risks, and quality","The importance of people, communication, sustainability, and digital and data management","How PRINCE2® can be tailored to suit different project sizes, complexities, and business environments"]},{"title":"Why Take This Certification","items":["Globally recognised: Earn a project management credential awarded through PeopleCert's official certification scheme.","Structured approach: Understand a consistent methodology for planning, managing, and delivering projects.","Career-ready: Build foundational knowledge relevant to project coordination, project support, business analysis, and project management roles.","Practical knowledge: Learn how project governance, risk management, planning, and progress control support successful outcomes.","Gateway to more: Establish the foundation for progressing to PRINCE2® Practitioner and further project management development."]},{"title":"Who Should Attend","items":["Professionals starting a career in project management","Aspiring project managers and project coordinators","Project support officers and PMO team members","Business analysts and change management professionals","Team leaders and professionals involved in project delivery","Functional managers and operational professionals working on projects","Professionals seeking a structured understanding of project management"]},{"title":"How KOMBAN Prepares You","items":["Structured, exam-focused sessions led by experienced trainers","Clear explanations of PRINCE2® principles, practices, and processes","Real-world project scenarios and practical case discussions","Practice questions and mock exams to build exam confidence","Guidance on exam preparation and certification requirements","Post-course guidance on progressing to PRINCE2® Practitioner"]}],
     primaryCta: {"label":"Enquire Now","href":"/?program=PRINCE2%C2%AE+Foundation#contact"},
@@ -124,10 +126,12 @@ export const courses: CourseContent[] = [
   {
     slug: "prince2-practitioner",
     eyebrow: "Project Management",
-    title: "PRINCE2® Practitioner",
-    homeTeaser: "PRINCE2® Practitioner develops the skills needed to apply and tailor the PRINCE2® project management method to real-world project environments. It focuses on practical decision-making, project governance, risk and quality management, stakeholder engagement, and adapting project practices and processes to meet specific business needs.",
-    heroHeadline: "Apply proven project management methods to deliver successful outcomes",
-    heroSubline: "Exam-ready training that builds on your project management knowledge and prepares you to apply and tailor the PRINCE2® method to real-world project scenarios, with the skills to manage projects with greater confidence and control.",
+    title: "PRINCE2 Practitioner Certification Training (Version 7)",
+    homeTeaser:
+      "Learn to apply and tailor the PRINCE2 Project Management methodology through PRINCE2 Practitioner certification training at KOMBAN. Develop practical project management skills, understand project governance and learn to apply PRINCE2 principles, practices and processes to different project environments.",
+    heroHeadline: "Learn to apply and tailor the PRINCE2 Project Management methodology",
+    heroSubline:
+      "This advanced-level training is designed for professionals who want to strengthen their ability to manage projects, lead teams, control project performance and make informed decisions using a structured project management methodology.",
     overview: ["PRINCE2® Practitioner is an advanced application-level certification that focuses on using the PRINCE2® Project Management framework in practical project environments. It enables professionals to move beyond understanding the methodology and develop the ability to apply and tailor its principles, practices, and processes to different project contexts.","The certification emphasises scenario-based decision-making, effective project leadership, stakeholder collaboration, risk management, planning, and performance monitoring. It also addresses the importance of people, sustainability, and digital and data management in delivering successful projects. For professionals looking to strengthen their project management capabilities, this course provides a pathway to applying structured project management methods in line with organisational objectives."],
     sections: [{"title":"What You Will Learn","items":["How to apply the seven PRINCE2® principles to real-world project situations","How to adapt PRINCE2® practices to suit project objectives, risks, complexity, and organisational requirements","How to apply and tailor PRINCE2® processes throughout the project lifecycle","How to evaluate business justification, project plans, quality requirements, risks, issues, and progress","How to define and apply project roles, responsibilities, governance, and escalation procedures","How to manage people, communication, stakeholder relationships, and collaboration for effective project delivery","How to incorporate sustainability, digital tools, and data management into project decision-making","How to analyse project scenarios and select appropriate actions in line with PRINCE2® guidance"]},{"title":"Why Take This Certification","items":["Globally recognised: Earn an advanced PRINCE2® project management credential through PeopleCert's official certification scheme.","Application-focused: Develop the ability to apply and tailor a structured project management methodology to different situations.","Career advancement: Strengthen your professional profile for project management and project leadership opportunities.","Improved project control: Build skills in managing risks, quality, resources, changes, and project performance.","Practical decision-making: Learn to assess project scenarios, respond to challenges, and make informed management decisions.","Professional progression: Build on your Foundation-level knowledge and strengthen your project management expertise."]},{"title":"Who Should Attend","items":["Certified PRINCE2® Foundation professionals seeking to advance their skills","Project managers responsible for planning and delivering projects","Project leads and team managers overseeing project activities","PMO professionals and project support managers","Business analysts and project consultants","Project board members and professionals involved in project governance","Change managers and functional managers responsible for project outcomes","Professionals seeking to apply structured project management methods in complex environments"]},{"title":"How KOMBAN Prepares You","items":["Structured, exam-focused sessions led by experienced trainers","Scenario-based exercises to develop practical application skills","Real-world case studies covering project planning, governance, risk, and delivery","Practice questions and mock exams aligned with the Practitioner exam format","Guidance on applying and tailoring PRINCE2® principles, practices, and processes","Support with exam preparation, eligibility requirements, and certification planning"]}],
     primaryCta: {"label":"Enquire Now","href":"/?program=PRINCE2%C2%AE+Practitioner#contact"},
@@ -201,6 +205,110 @@ export const courses: CourseContent[] = [
     heroImage: {
       src: "/images/courses/prince2-practitioner.jpg",
       alt: "PRINCE2® Practitioner training in Hyderabad",
+    },
+  },
+  {
+    slug: "prince2-practitioner-bengaluru",
+    eyebrow: "Project Management · Bengaluru",
+    title: "PRINCE2 Practitioner Certification Training in Bengaluru",
+    homeTeaser:
+      "Get PRINCE2 Practitioner training in Bengaluru with KOMBAN. Learn to apply PRINCE2 Version 7, manage project risks and prepare for the PeopleCert exam.",
+    heroHeadline:
+      "Advance your project management capabilities with PRINCE2 Practitioner training in Bengaluru",
+    heroSubline:
+      "Advance your project management capabilities with PRINCE2 Practitioner training in Bengaluru from KOMBAN. Learn how to apply and tailor the PRINCE2 Project Management methodology to real-world projects.",
+    overview: [
+      "Advance your project management capabilities with PRINCE2 Practitioner training in Bengaluru from KOMBAN. Learn how to apply and tailor the PRINCE2 Project Management methodology to real-world projects, manage project risks, establish effective governance and make informed decisions throughout the project lifecycle.",
+    ],
+    sections: [
+      {
+        title: "What You Will Learn",
+        items: [
+          "Apply the seven PRINCE2 principles",
+          "Apply and tailor PRINCE2 practices",
+          "Apply PRINCE2 processes throughout the project lifecycle",
+        ],
+      },
+    ],
+    primaryCta: {
+      label: "Enquire Now",
+      href: "/?program=PRINCE2%C2%AE+Practitioner#contact",
+    },
+    secondaryCta: { label: "Contact Sales", href: "/#contact" },
+    knowMoreLabel: "Know More",
+    enquireLabel: "Enquire Now",
+    heroImage: {
+      src: "/images/courses/prince2-practitioner.jpg",
+      alt: "PRINCE2 Practitioner training in Bengaluru",
+    },
+  },
+  {
+    slug: "prince2-practitioner-pune",
+    eyebrow: "Project Management · Pune",
+    title: "PRINCE2 Practitioner Certification Training in Pune",
+    homeTeaser:
+      "Prepare for PRINCE2 Practitioner certification with KOMBAN's 2-day training in Pune. Learn to apply PRINCE2 Version 7 and prepare for the PeopleCert exam.",
+    heroHeadline: "Looking for PRINCE2 Practitioner training in Pune?",
+    heroSubline:
+      "KOMBAN offers structured, instructor-led PRINCE2 Practitioner training for professionals who want to strengthen their project management capabilities.",
+    overview: [
+      "Looking for PRINCE2 Practitioner training in Pune? KOMBAN offers structured, instructor-led PRINCE2 Practitioner training for professionals who want to strengthen their project management capabilities and apply the PRINCE2 methodology in real-world project environments.",
+    ],
+    sections: [
+      {
+        title: "What You Will Learn",
+        items: [
+          "Apply the seven PRINCE2 principles to different project environments",
+          "Adapt PRINCE2 practices according to project objectives, risks, complexity, and organisational requirements",
+          "Apply and tailor PRINCE2 processes throughout the project lifecycle",
+        ],
+      },
+    ],
+    primaryCta: {
+      label: "Enquire Now",
+      href: "/?program=PRINCE2%C2%AE+Practitioner#contact",
+    },
+    secondaryCta: { label: "Contact Sales", href: "/#contact" },
+    knowMoreLabel: "Know More",
+    enquireLabel: "Enquire Now",
+    heroImage: {
+      src: "/images/courses/prince2-practitioner.jpg",
+      alt: "PRINCE2 Practitioner training in Pune",
+    },
+  },
+  {
+    slug: "prince2-practitioner-kochi",
+    eyebrow: "Project Management · Kochi",
+    title: "PRINCE2 Practitioner Certification Training in Kochi",
+    homeTeaser:
+      "Prepare for the PRINCE2 Practitioner exam with 2-day training in Kochi. Learn project governance, risk management and how to tailor PRINCE2 Version 7.",
+    heroHeadline:
+      "Develop practical project management skills with PRINCE2 Practitioner training in Kochi",
+    heroSubline:
+      "Develop practical project management skills with PRINCE2 Practitioner training in Kochi from KOMBAN.",
+    overview: [
+      "Develop practical project management skills with PRINCE2 Practitioner training in Kochi from KOMBAN. Learn how to apply and tailor the PRINCE2 Project Management methodology to real-world projects, manage project risks, establish effective governance and make informed decisions throughout the project lifecycle.",
+    ],
+    sections: [
+      {
+        title: "What You Will Learn",
+        items: [
+          "Apply the seven PRINCE2 principles",
+          "Apply and tailor PRINCE2 practices",
+          "Apply PRINCE2 processes throughout the project lifecycle",
+        ],
+      },
+    ],
+    primaryCta: {
+      label: "Enquire Now",
+      href: "/?program=PRINCE2%C2%AE+Practitioner#contact",
+    },
+    secondaryCta: { label: "Contact Sales", href: "/#contact" },
+    knowMoreLabel: "Know More",
+    enquireLabel: "Enquire Now",
+    heroImage: {
+      src: "/images/courses/prince2-practitioner.jpg",
+      alt: "PRINCE2 Practitioner training in Kochi",
     },
   },
   {
