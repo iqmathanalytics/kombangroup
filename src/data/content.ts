@@ -369,6 +369,7 @@ export const content: SiteContent = {
         { name: "Navitas Life Sciences", src: "/clients/navitas.png" },
         { name: "Gynosis", src: "/clients/gynosis.png" },
         { name: "KRAMSKI", src: "/clients/kramski.png" },
+        { name: "RapidData", src: "/clients/rapiddata.png" },
       ],
     ],
   },
@@ -379,6 +380,14 @@ export const content: SiteContent = {
     description:
       "Feedback from professionals who certified with us and organisations that trusted our advisory practice.",
     items: [
+      {
+        quote:
+          "Attending the ITIL® Foundation Version 5 training with Thomas was an excellent learning experience! The sessions were engaging, well-structured, and packed with valuable insights. Thomas explained complex ITIL concepts with great clarity, using practical examples that made the learning both interesting and easy to understand.",
+        name: "Ramya",
+        role: "Technical Support Engineer",
+        company: "Salesforce",
+        program: "ITIL® Foundation Version 5",
+      },
       {
         quote:
           "The ITIL programme was precise, practical, and examination-focused. I passed Foundation on the first attempt and applied the framework language in my role immediately.",

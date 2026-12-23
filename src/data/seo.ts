@@ -619,6 +619,11 @@ export const blogIndexSeo: SeoEntry = {
 };
 
 export const blogPostSeo: Record<string, SeoEntry> = {
+  "scrum-master-roles-and-responsibilities": {
+    title: "Scrum Master Roles and Responsibilities: Duties & Skills | KOMBAN",
+    description:
+      "Learn Scrum Master roles and responsibilities, daily duties, essential skills and practical examples. Understand how Scrum Masters improve team effectiveness.",
+  },
   "itil-service-level-management": {
     title: "ITIL Service Level Management: Process, SLAs & KPIs | KOMBAN",
     description:

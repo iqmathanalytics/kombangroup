@@ -62,6 +62,366 @@ export const blogIndex = {
 
 export const blogPosts: BlogPost[] = [
   {
+    slug: "scrum-master-roles-and-responsibilities",
+    title: "Scrum Master Roles and Responsibilities: A Complete Guide",
+    excerpt:
+      "Learn Scrum Master roles and responsibilities, daily duties, essential skills and practical examples. Understand how Scrum Masters improve team effectiveness.",
+    category: "Agile",
+    author: "Komban Group",
+    publishedAt: "2026-12-23",
+    featuredImage: {
+      src: "/images/blog/scrum-master-roles-and-responsibilities-featured.jpg",
+      alt: "Scrum team collaborating around a table during a facilitated working session",
+    },
+    lead: "Imagine a software development team that attends meetings every day, completes tasks and works hard to meet deadlines. However, the team still struggles to deliver valuable results. Developers face unresolved blockers, communication with stakeholders is weak, and priorities keep changing. The problem may not be a lack of effort. It may be the way the team works together. This is where a Scrum Master plays an important role. A Scrum Master helps a Scrum Team understand and apply the Scrum framework, improve collaboration and become more effective. Rather than assigning tasks or managing employees, the Scrum Master supports self-management, removes impediments and helps the team focus on delivering valuable product outcomes. This guide covers the Scrum Master role, its responsibilities, daily activities and how it contributes to an effective Agile environment, including how KOMBAN's [Professional Scrum Master I (PSM I)](/trainings/professional-scrum-master-i-psm-i) and [Certified ScrumMaster (CSM)](/trainings/certified-scrum-master-csm) programmes fit that path.",
+    sections: [
+      {
+        id: "what-is-a-scrum-master",
+        title: "What Is a Scrum Master?",
+        paragraphs: [
+          "A Scrum Master is accountable for establishing Scrum as defined in the official Scrum Guide and improving the Scrum Team's effectiveness.",
+          "The Scrum Guide describes the Scrum Master as a true leader who serves the Scrum Team and the wider organisation.",
+          "In practical terms, a Scrum Master helps team members understand Scrum theory, values, events and practices. They also coach the team to become self-managing, facilitate collaboration and help remove obstacles that affect progress.",
+          "A Scrum Master is not simply a meeting organiser or project administrator. The role involves helping people understand how to work effectively within the Scrum framework.",
+          "The Scrum Team has three accountabilities:",
+        ],
+        bullets: [
+          "Scrum Master: Accountable for establishing Scrum and improving Scrum Team effectiveness.",
+          "Product Owner: Accountable for maximising product value and effective Product Backlog management.",
+          "Developers: Accountable for creating a usable Increment during each Sprint.",
+        ],
+        closing: [
+          "These accountabilities work together to help the Scrum Team achieve its Product Goal.",
+        ],
+      },
+      {
+        id: "main-scrum-master-roles-and-responsibilities",
+        title: "What Are the Main Scrum Master Roles and Responsibilities?",
+        paragraphs: [
+          "Scrum Master responsibilities extend beyond conducting meetings. They involve coaching people, supporting the Product Owner, improving team practices and helping the organisation adopt Scrum effectively.",
+          "According to the Scrum Guide, the Scrum Master's responsibilities can be understood through three areas: serving the Scrum Team, serving the Product Owner and serving the organisation.",
+        ],
+        numbered: [
+          {
+            title: "Establishing Scrum Within the Team",
+            body: "One of the primary responsibilities of a Scrum Master is helping everyone understand Scrum and how to apply it correctly. This includes explaining Scrum theory, values and principles; helping the team understand Scrum accountabilities; clarifying the purpose of Scrum events; encouraging transparency, inspection and adaptation; and identifying misunderstandings about Scrum practices. For example, a team might treat the Daily Scrum as a daily status meeting for a manager. The Scrum Master helps the Developers understand that its purpose is to inspect progress towards the Sprint Goal and adapt their plan.",
+          },
+          {
+            title: "Improving Scrum Team Effectiveness",
+            body: "A Scrum Master helps the team continuously improve its ability to deliver valuable work. This involves identifying ineffective practices, encouraging collaboration and helping team members become more self-managing. Examples include helping the team improve communication, encouraging cross-functional collaboration, supporting continuous improvement, helping the team identify recurring workflow problems, and encouraging a focus on quality and valuable Increments. The Scrum Master does not dictate how Developers complete their work. Instead, they help the team improve its own ways of working within Scrum.",
+          },
+          {
+            title: "Coaching and Supporting the Scrum Team",
+            body: "Coaching is an important part of the Scrum Master role. A Scrum Master helps team members develop their understanding of Scrum and improve their ability to solve problems independently. For example, when team members depend on a manager to resolve every disagreement, the Scrum Master can coach them to communicate directly, understand different perspectives and find solutions together. The objective is to help the team become more confident and self-managing rather than dependent on the Scrum Master.",
+          },
+          {
+            title: "Removing Impediments",
+            body: "An impediment is anything that prevents or slows the Scrum Team's progress. The Scrum Master is accountable for causing impediments to be removed. However, this does not mean they must personally solve every problem. Common examples include delays caused by dependencies on other departments, lack of access to required systems or resources, unclear communication between stakeholders, repeated interruptions during a Sprint, and organisational approval processes that delay progress. The Scrum Master helps make these obstacles visible, coordinates with relevant people and works towards removing the barriers.",
+          },
+          {
+            title: "Facilitating Effective Scrum Events",
+            body: "Scrum events provide opportunities for the team to inspect progress, collaborate and adapt its plans. The Scrum Master helps ensure that these events are productive, effective and conducted within their timeboxes. This does not mean the Scrum Master must lead every discussion or make every decision. Instead, they help participants understand the purpose of each event and encourage meaningful collaboration.",
+          },
+          {
+            title: "Supporting the Product Owner",
+            body: "The Scrum Master also supports the Product Owner in effective product management. Responsibilities include helping the Product Owner find effective techniques for Product Goal definition, supporting effective Product Backlog management, helping the Scrum Team understand clear and concise Product Backlog items, encouraging empirical product planning in complex environments, and facilitating stakeholder collaboration when required. For example, when stakeholders provide conflicting requests, the Scrum Master can help facilitate collaboration between the Product Owner and stakeholders. The Product Owner remains accountable for Product Backlog management and product value decisions.",
+          },
+          {
+            title: "Supporting the Organisation's Adoption of Scrum",
+            body: "Scrum Master responsibilities extend beyond the Scrum Team. They also help the wider organisation understand and adopt Scrum. This may involve training and coaching employees in Scrum, advising leaders on Scrum implementation, helping stakeholders understand empirical ways of working, identifying organisational barriers, and improving collaboration between stakeholders and Scrum Teams. For example, when departments repeatedly interrupt Developers with urgent requests, the Scrum Master can work with organisational stakeholders to address the underlying issue.",
+          },
+        ],
+      },
+      {
+        id: "who-does-what-in-a-scrum-team",
+        title: "Who Does What in a Scrum Team?",
+        paragraphs: [
+          "A common misunderstanding is that the Scrum Master manages the entire Scrum Team. This is not how Scrum is designed.",
+          "The Scrum Team consists of three accountabilities, each with a distinct focus.",
+        ],
+        bullets: [
+          "Scrum Master: Establish Scrum and improve team effectiveness. Primary focus: Scrum practices, coaching and impediment removal.",
+          "Product Owner: Maximise product value and manage the Product Backlog effectively. Primary focus: Product Goal, stakeholder needs and backlog ordering.",
+          "Developers: Create a usable Increment during each Sprint. Primary focus: Sprint Backlog, quality and delivery.",
+        ],
+        closing: [
+          "Important: The Scrum Master does not assign tasks to Developers. Developers are self-managing and decide who does what, when and how within the team.",
+          "The Product Owner determines how to maximise product value, while Developers decide how to turn selected work into a usable Increment.",
+        ],
+      },
+      {
+        id: "what-does-a-scrum-master-do-daily",
+        title: "What Does a Scrum Master Do on a Daily Basis?",
+        paragraphs: [
+          "There is no fixed daily checklist for a Scrum Master in the Scrum Guide. Daily activities vary depending on the team's context, experience and challenges.",
+          "However, common Scrum Master daily responsibilities may include the following.",
+        ],
+        numbered: [
+          {
+            title: "Identifying impediments",
+            body: "Checking whether unresolved blockers are affecting the team's progress and helping the relevant people address them.",
+          },
+          {
+            title: "Supporting collaboration",
+            body: "Helping team members communicate effectively and resolve misunderstandings.",
+          },
+          {
+            title: "Coaching team members",
+            body: "Supporting people who need help understanding Scrum practices, self-management or collaboration.",
+          },
+          {
+            title: "Supporting the Product Owner",
+            body: "Helping improve Product Backlog discussions, stakeholder communication and Product Goal clarity.",
+          },
+          {
+            title: "Observing team effectiveness",
+            body: "Identifying recurring problems in communication, workflow and team practices.",
+          },
+          {
+            title: "Supporting organisational collaboration",
+            body: "Working with managers and stakeholders to address barriers that affect the Scrum Team.",
+          },
+          {
+            title: "Preparing for upcoming Scrum events",
+            body: "Helping the team understand the purpose of upcoming events and supporting effective participation.",
+          },
+        ],
+        closing: [
+          "A Scrum Master's daily work is not limited to meetings. Much of the role involves coaching, observing team interactions and helping the team improve continuously.",
+        ],
+      },
+      {
+        id: "scrum-master-responsibilities-during-scrum-events",
+        title: "Scrum Master Responsibilities During Scrum Events",
+        paragraphs: [
+          "Scrum includes five events: the Sprint and four events that take place within it.",
+          "The Sprint is a fixed-length event of one month or less. It contains all the work and other Scrum events necessary to achieve the Sprint Goal.",
+          "The Scrum Master helps ensure these events support inspection, adaptation and collaboration.",
+        ],
+        numbered: [
+          {
+            title: "Sprint Planning",
+            body: "Sprint Planning begins the Sprint and establishes the work to be performed. The Scrum Master helps the Scrum Team understand the purpose of Sprint Planning and supports productive collaboration. The team addresses three important topics: Why is this Sprint valuable? What can be Done this Sprint? How will the chosen work get done? The entire Scrum Team collaborates during Sprint Planning. Developers select the work and create their plan.",
+          },
+          {
+            title: "Daily Scrum",
+            body: "The Daily Scrum is a 15-minute event for Developers. Its purpose is to inspect progress towards the Sprint Goal and adapt the Sprint Backlog as necessary. The Scrum Master helps Developers understand the purpose of the event and encourages effective self-management. It should not become a manager-led status meeting where every team member reports their activities.",
+          },
+          {
+            title: "Sprint Review",
+            body: "The Sprint Review provides an opportunity for the Scrum Team and stakeholders to inspect the Sprint outcome and discuss future adaptations. The Scrum Master helps encourage productive discussions and stakeholder collaboration. The focus should be on reviewing the product outcome, gathering feedback and discussing what to do next.",
+          },
+          {
+            title: "Sprint Retrospective",
+            body: "The Sprint Retrospective allows the Scrum Team to inspect how the previous Sprint went and identify ways to improve quality and effectiveness. The Scrum Master helps create an environment where people can discuss challenges openly and agree on meaningful improvements. For example, if communication delays repeatedly affect delivery, the team can identify changes to improve collaboration during the next Sprint.",
+          },
+        ],
+      },
+      {
+        id: "essential-scrum-master-skills",
+        title: "Essential Scrum Master Skills",
+        paragraphs: [
+          "An effective Scrum Master needs a combination of communication, coaching, facilitation and problem-solving skills.",
+        ],
+        numbered: [
+          {
+            title: "Communication Skills",
+            body: "Clear communication helps the Scrum Master encourage transparency, improve collaboration and address misunderstandings within the team.",
+          },
+          {
+            title: "Facilitation Skills",
+            body: "Facilitation helps people participate in discussions, explore different perspectives and reach decisions together.",
+          },
+          {
+            title: "Coaching and Mentoring",
+            body: "A Scrum Master coaches team members to improve self-management, collaboration and their understanding of Scrum.",
+          },
+          {
+            title: "Conflict Resolution",
+            body: "Disagreements can occur when team members have different opinions or priorities. A Scrum Master helps create constructive conversations and supports the team in resolving conflicts.",
+          },
+          {
+            title: "Servant Leadership",
+            body: "Servant leadership means supporting others and helping them succeed rather than relying on authority or control. The Scrum Guide describes Scrum Masters as true leaders who serve the Scrum Team and the wider organisation.",
+          },
+          {
+            title: "Problem-Solving and Systems Thinking",
+            body: "A Scrum Master should be able to recognise recurring problems and understand how organisational processes, dependencies and communication affect team effectiveness. Technical knowledge can also be useful depending on the product and team environment, although the Scrum Guide does not establish coding expertise as a prerequisite for the Scrum Master accountability.",
+          },
+        ],
+      },
+      {
+        id: "scrum-master-vs-project-manager",
+        title: "Scrum Master vs Project Manager: What Is the Difference?",
+        paragraphs: [
+          "Scrum Master and Project Manager are different responsibilities, although some organisations may combine them in particular job positions.",
+          "A Scrum Master focuses on establishing Scrum and improving Scrum Team effectiveness. A Project Manager's responsibilities depend on the organisation's project-management approach and may include project planning, budget management, resource coordination and delivery reporting.",
+        ],
+        bullets: [
+          "Main focus: Scrum Master — Scrum Team effectiveness and Scrum adoption. Project Manager — project coordination and delivery.",
+          "Planning: Scrum Master — helps the Scrum Team use Scrum events effectively. Project Manager — may manage project plans and schedules.",
+          "Task assignment: Scrum Master — does not assign work to Developers. Project Manager — may allocate or coordinate tasks, depending on the organisation.",
+          "Team management: Scrum Master — coaches and supports self-management. Project Manager — may have responsibility for managing project resources.",
+          "Impediments and risks: Scrum Master — helps remove impediments affecting the Scrum Team. Project Manager — manages project risks, issues and dependencies.",
+          "Framework: Scrum Master — works within the Scrum framework. Project Manager — may use different project-management approaches.",
+        ],
+        closing: [
+          "These are common distinctions, not universal job descriptions. The Scrum framework does not define a separate Project Manager accountability within the Scrum Team.",
+        ],
+      },
+      {
+        id: "scrum-master-vs-product-owner",
+        title: "Scrum Master vs Product Owner: What Is the Difference?",
+        paragraphs: [
+          "The Scrum Master and Product Owner work closely together, but their accountabilities are different.",
+        ],
+        bullets: [
+          "Main accountability: Scrum Master — establishing Scrum and improving Scrum Team effectiveness. Product Owner — maximising product value.",
+          "Primary focus: Scrum Master — Scrum framework and team effectiveness. Product Owner — Product Goal and Product Backlog.",
+          "Team interaction: Scrum Master — coaches and supports the Scrum Team. Product Owner — communicates product priorities and goals.",
+          "Decision-making: Scrum Master — supports effective collaboration and self-management. Product Owner — accountable for Product Backlog management and ordering.",
+          "Stakeholder collaboration: Scrum Master — facilitates collaboration when needed. Product Owner — represents product needs and manages stakeholder expectations through product decisions.",
+        ],
+        closing: [
+          "The Developers have a separate accountability: creating a usable Increment during each Sprint.",
+          "All three accountabilities work together to help the Scrum Team deliver value.",
+        ],
+      },
+      {
+        id: "common-challenges-faced-by-scrum-masters",
+        title: "Common Challenges Faced by Scrum Masters",
+        paragraphs: [
+          "Being a Scrum Master can be challenging, particularly when an organisation or team is unfamiliar with Scrum.",
+          "Here are some common challenges and practical ways to address them.",
+        ],
+        numbered: [
+          {
+            title: "The team treats Scrum as a collection of meetings.",
+            body: "Explain the purpose of each Scrum event and help the team focus on inspection, adaptation and meaningful outcomes.",
+          },
+          {
+            title: "Team members depend on managers to make every decision.",
+            body: "Coach the team to improve self-management and take greater responsibility for its own work.",
+          },
+          {
+            title: "Impediments remain unresolved.",
+            body: "Make obstacles visible, identify who can help remove them and follow up until there is progress.",
+          },
+          {
+            title: "Stakeholders frequently change priorities.",
+            body: "Support collaboration with the Product Owner and help stakeholders understand the impact of changes on the Sprint Goal.",
+          },
+          {
+            title: "Sprint Retrospectives do not produce improvements.",
+            body: "Help the team identify practical actions, agree on ownership and inspect whether those improvements make a difference in subsequent Sprints.",
+          },
+          {
+            title: "The organisation misunderstands Scrum.",
+            body: "Work with leaders and stakeholders to explain Scrum principles and improve organisational support for Scrum Teams.",
+          },
+        ],
+      },
+      {
+        id: "how-to-become-a-scrum-master",
+        title: "How to Become a Scrum Master",
+        paragraphs: [
+          "There is no single career path to becoming a Scrum Master. Professionals from project management, software development, business analysis, quality assurance and other fields may develop the skills required for the role.",
+          "Here are practical steps to get started.",
+        ],
+        numbered: [
+          {
+            title: "Understand Scrum fundamentals",
+            body: "Read the official Scrum Guide and understand Scrum theory, values, accountabilities, events and artifacts.",
+          },
+          {
+            title: "Develop communication and facilitation skills",
+            body: "Practise leading discussions, encouraging participation and helping people resolve misunderstandings.",
+          },
+          {
+            title: "Learn coaching and self-management",
+            body: "Understand how to help teams solve problems independently instead of relying on instructions from a manager.",
+          },
+          {
+            title: "Gain practical team experience",
+            body: "Participate in Agile or Scrum-based projects where possible. Observe how Scrum Teams plan work, inspect outcomes and improve their practices.",
+          },
+          {
+            title: "Consider a Scrum Master certification",
+            body: "Professional certifications can provide structured learning and help validate knowledge of Scrum. Two common certification pathways are Professional Scrum Master I (PSM I), offered by Scrum.org, and Certified ScrumMaster (CSM), offered by Scrum Alliance. Candidates can take the PSM I assessment without attending an official training course, although training is recommended. CSM candidates must complete the approved 16-hour course before taking the certification test. These are separate certifications with different training and assessment requirements.",
+          },
+        ],
+      },
+      {
+        id: "develop-your-scrum-master-skills-with-komban",
+        title: "Develop Your Scrum Master Skills with KOMBAN",
+        paragraphs: [
+          "Learning Scrum requires more than understanding its terminology. Professionals need to understand how the framework supports collaboration, self-management, product value and continuous improvement.",
+          "KOMBAN Consulting offers Scrum Master training programmes for professionals looking to develop their Scrum knowledge and prepare for certification.",
+          "Explore the following programmes: [Professional Scrum Master I (PSM I) Training](/trainings/professional-scrum-master-i-psm-i) and [Certified ScrumMaster (CSM) Training](/trainings/certified-scrum-master-csm).",
+          "Review each programme's syllabus, trainer details, delivery format and current course inclusions before enrolling.",
+        ],
+      },
+      {
+        id: "frequently-asked-questions",
+        title:
+          "Frequently Asked Questions About Scrum Master Roles and Responsibilities",
+        numbered: [
+          {
+            title: "What are the main responsibilities of a Scrum Master?",
+            body: "A Scrum Master is accountable for establishing Scrum and improving Scrum Team effectiveness. Key responsibilities include coaching the team, supporting self-management, helping remove impediments, ensuring Scrum events are productive, supporting the Product Owner and helping the organisation adopt Scrum.",
+          },
+          {
+            title: "What does a Scrum Master do on a daily basis?",
+            body: "A Scrum Master's daily activities may include coaching team members, helping remove impediments, improving communication, supporting the Product Owner and helping the team improve its practices. The Scrum Guide does not prescribe a fixed daily checklist.",
+          },
+          {
+            title: "Does a Scrum Master assign tasks to Developers?",
+            body: "No. Developers are self-managing and decide who does what, when and how. The Scrum Master supports the team but does not assign individual tasks.",
+          },
+          {
+            title: "Is a Scrum Master a Project Manager?",
+            body: "No. The two responsibilities have different focuses. A Scrum Master is accountable for establishing Scrum and improving team effectiveness, while a Project Manager may coordinate project schedules, resources, budgets and delivery activities depending on the organisation.",
+          },
+          {
+            title: "What skills should a Scrum Master have?",
+            body: "Important skills include communication, facilitation, coaching, mentoring, conflict resolution, problem-solving and systems thinking. Understanding Scrum theory and the Scrum framework is also essential.",
+          },
+          {
+            title: "Is technical knowledge required to become a Scrum Master?",
+            body: "The Scrum Guide does not require a Scrum Master to have a technical or programming background. However, understanding the team's working environment and product domain can be useful.",
+          },
+          {
+            title:
+              "What is the difference between a Scrum Master and a Product Owner?",
+            body: "The Scrum Master is accountable for establishing Scrum and improving Scrum Team effectiveness. The Product Owner is accountable for maximising product value and managing the Product Backlog effectively.",
+          },
+          {
+            title: "Does a Scrum Master need certification?",
+            body: "The Scrum Guide does not require certification to fulfil the Scrum Master accountability. However, certifications such as PSM I and CSM can provide structured learning and help demonstrate knowledge of Scrum.",
+          },
+          {
+            title: "Can a beginner become a Scrum Master?",
+            body: "Yes. There is no mandatory previous project-management or Scrum certification requirement in the Scrum Guide. Learning Scrum fundamentals, developing facilitation and coaching skills, and gaining team experience can help beginners prepare for the role.",
+          },
+          {
+            title: "Does a Scrum Master report to the Product Owner?",
+            body: "The Scrum Guide does not define a reporting relationship between the Scrum Master and Product Owner. Organisational reporting structures vary, but their accountabilities within Scrum remain distinct.",
+          },
+        ],
+      },
+      {
+        id: "final-thoughts",
+        title: "Final Thoughts",
+        paragraphs: [
+          "The Scrum Master role is not about controlling a team, assigning tasks or managing every meeting. It is about helping people understand Scrum, work together effectively and continuously improve.",
+          "From coaching team members and removing impediments to supporting the Product Owner and helping organisations adopt Scrum, the Scrum Master contributes to the effectiveness of the entire Scrum Team.",
+          "A successful Scrum Master helps create an environment where people can make decisions, collaborate and deliver valuable outcomes together.",
+          "To build a strong foundation in Scrum, start by understanding the official Scrum Guide, developing facilitation and coaching skills, and gaining practical experience with Scrum Teams.",
+        ],
+      },
+    ],
+  },
+  {
     slug: "itil-service-level-management",
     title:
       "ITIL Service Level Management: Definition, Process, SLAs and Examples",
