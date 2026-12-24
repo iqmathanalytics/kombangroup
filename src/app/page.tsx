@@ -45,11 +45,11 @@ export default function Home() {
       <main className="flex flex-1 flex-col bg-white">
         <Hero />
         <About />
+        <ExamTraining />
         <Stats />
         <Clients />
         <Testimonials />
         <Services />
-        <ExamTraining />
         <Suspense fallback={null}>
           <Contact />
         </Suspense>

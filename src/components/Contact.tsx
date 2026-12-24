@@ -404,27 +404,17 @@ export function Contact() {
             <p className="text-xs font-medium uppercase tracking-[0.18em] text-gold">
               {contact.officesLabel}
             </p>
-            <ul className="mt-6 space-y-6">
-              {contact.locations.map((location) => (
-                <li key={location.region}>
-                  <h3 className="font-heading text-lg font-semibold text-white">
-                    {location.region}
-                  </h3>
-                  <p className="mt-2 text-sm leading-relaxed text-white/65">
-                    {location.address}
-                  </p>
-                  <ul className="mt-3 space-y-1">
-                    {location.phones.map((phone) => (
-                      <li key={phone}>
-                        <a
-                          href={`tel:${phone.replace(/[^\d+]/g, "")}`}
-                          className="text-sm font-medium text-gold-light transition-colors duration-200 hover:text-gold focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-gold"
-                        >
-                          {phone}
-                        </a>
-                      </li>
-                    ))}
-                  </ul>
+            <ul className="mt-6 space-y-2">
+              {contact.locations
+                .flatMap((location) => location.phones)
+                .map((phone) => (
+                <li key={phone}>
+                  <a
+                    href={`tel:${phone.replace(/[^\d+]/g, "")}`}
+                    className="text-sm font-medium text-gold-light transition-colors duration-200 hover:text-gold focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-gold"
+                  >
+                    {phone}
+                  </a>
                 </li>
               ))}
             </ul>

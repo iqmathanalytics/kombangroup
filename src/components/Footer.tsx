@@ -10,7 +10,7 @@ type FooterProps = {
 };
 
 export function Footer({ showDisclaimer = true }: FooterProps) {
-  const { footer, site, nav, contact } = content;
+  const { footer, site, nav } = content;
 
   return (
     <footer className="mt-auto w-full bg-black text-white">
@@ -23,7 +23,7 @@ export function Footer({ showDisclaimer = true }: FooterProps) {
             <Logo variant="footer" />
             <div className="min-w-0">
               <p className="font-heading text-lg font-bold tracking-[0.04em] text-white sm:text-xl">
-                {site.brandName}
+                {site.footerBrandName}
               </p>
               <p className="mt-1 max-w-md text-sm leading-relaxed text-gray-300">
                 {footer.tagline}
@@ -96,44 +96,70 @@ export function Footer({ showDisclaimer = true }: FooterProps) {
 
           <div
             className="min-w-0 lg:col-span-3"
-            aria-labelledby="footer-offices-heading"
+            aria-labelledby="footer-corporate-heading"
           >
             <h2
-              id="footer-offices-heading"
+              id="footer-corporate-heading"
               className="font-heading text-sm font-semibold uppercase tracking-[0.14em] text-gold"
             >
-              {footer.columnTitles.offices}
+              {footer.columnTitles.corporate}
             </h2>
-            <ul className="mt-4 space-y-6">
-              {contact.locations.map((location) => (
-                <li key={location.region}>
-                  <p className="font-heading text-base font-semibold text-white">
-                    {location.region}
-                  </p>
-                  <p className="mt-2 flex gap-2 text-sm leading-relaxed text-gray-300">
-                    <MapPin
-                      size={16}
-                      className="mt-0.5 shrink-0 text-gold"
-                      aria-hidden
-                    />
-                    <span>{location.address}</span>
-                  </p>
-                  <ul className="mt-2 space-y-1.5">
-                    {location.phones.map((phone) => (
-                      <li key={phone}>
-                        <a
-                          href={`tel:${phone.replace(/[^\d+]/g, "")}`}
-                          className="inline-flex items-center gap-2 text-sm text-gray-300 transition-colors duration-200 hover:text-gold focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-gold"
-                        >
-                          <Phone size={16} className="text-gold" aria-hidden />
-                          {phone}
-                        </a>
-                      </li>
-                    ))}
-                  </ul>
-                </li>
-              ))}
-            </ul>
+            <div className="mt-4 space-y-3 text-sm leading-relaxed text-gray-300">
+              <p className="font-heading text-base font-semibold text-white">
+                {footer.corporate.company}
+              </p>
+              {footer.corporate.registeredOffice ? (
+                <p className="flex gap-2">
+                  <MapPin
+                    size={16}
+                    className="mt-0.5 shrink-0 text-gold"
+                    aria-hidden
+                  />
+                  <span>
+                    <span className="block text-xs uppercase tracking-[0.12em] text-white/50">
+                      {footer.corporate.registeredOfficeLabel}
+                    </span>
+                    {footer.corporate.registeredOffice}
+                  </span>
+                </p>
+              ) : null}
+              <p>
+                <span className="block text-xs uppercase tracking-[0.12em] text-white/50">
+                  {footer.corporate.cinLabel}
+                </span>
+                {footer.corporate.cin}
+              </p>
+              <a
+                href={`mailto:${footer.email}`}
+                className="inline-flex items-start gap-2 transition-colors duration-200 hover:text-gold focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-gold"
+              >
+                <Mail size={16} className="mt-0.5 shrink-0 text-gold" aria-hidden />
+                <span>
+                  <span className="block text-xs uppercase tracking-[0.12em] text-white/50">
+                    {footer.corporate.emailLabel}
+                  </span>
+                  <span className="break-all">{footer.email}</span>
+                </span>
+              </a>
+              <div>
+                <p className="text-xs uppercase tracking-[0.12em] text-white/50">
+                  {footer.corporate.phoneLabel}
+                </p>
+                <ul className="mt-1.5 space-y-1.5">
+                  {footer.corporate.phones.map((phone) => (
+                    <li key={phone}>
+                      <a
+                        href={`tel:${phone.replace(/[^\d+]/g, "")}`}
+                        className="inline-flex items-center gap-2 transition-colors duration-200 hover:text-gold focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-gold"
+                      >
+                        <Phone size={16} className="text-gold" aria-hidden />
+                        {phone}
+                      </a>
+                    </li>
+                  ))}
+                </ul>
+              </div>
+            </div>
           </div>
 
           <div
@@ -173,6 +199,32 @@ export function Footer({ showDisclaimer = true }: FooterProps) {
               </li>
             </ul>
           </div>
+        </div>
+
+        <div className="border-b border-white/10 py-8 sm:py-10">
+          <p className="max-w-4xl text-sm leading-relaxed text-gray-300">
+            {footer.brandsIntro}
+          </p>
+          <ul className="mt-6 grid gap-6 sm:grid-cols-2">
+            {footer.brands.map((brand) => (
+              <li key={brand.name} className="min-w-0">
+                <h3 className="font-heading text-sm font-semibold text-white">
+                  {brand.name}
+                </h3>
+                <p className="mt-2 text-sm leading-relaxed text-gray-300">
+                  {brand.description}{" "}
+                  <a
+                    href={brand.href}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="text-gold-light underline decoration-gold/40 underline-offset-2 transition-colors duration-200 hover:text-gold focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-gold"
+                  >
+                    {brand.linkLabel}
+                  </a>
+                </p>
+              </li>
+            ))}
+          </ul>
         </div>
 
         {/* Consulting and Services Overview */}

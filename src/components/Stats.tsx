@@ -32,7 +32,7 @@ function StatCell({
     >
       <p
         ref={ref}
-        className="font-heading text-3xl font-bold tracking-tight text-black sm:text-4xl md:text-5xl xl:text-6xl"
+        className="font-heading text-3xl font-bold tracking-tight text-black sm:text-4xl lg:text-[2.35rem] xl:text-5xl"
       >
         {formatStatValue(value, stat.suffix)}
       </p>
@@ -71,7 +71,7 @@ export function Stats() {
           </div>
         </Reveal>
 
-        <ul className="grid grid-cols-2 gap-x-4 gap-y-6 sm:gap-x-6 sm:gap-y-8 lg:grid-cols-4 lg:gap-0">
+        <ul className="grid grid-cols-2 gap-x-4 gap-y-6 sm:gap-x-6 sm:gap-y-8 lg:grid-cols-5 lg:gap-0">
           {stats.map((stat, index) => (
             <StatCell
               key={stat.label}

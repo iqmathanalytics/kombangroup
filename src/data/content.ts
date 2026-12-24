@@ -45,8 +45,8 @@ export type CountryCode = {
 };
 
 export type ContactLocation = {
-  region: string;
-  address: string;
+  region?: string;
+  address?: string;
   phones: string[];
 };
 
@@ -58,6 +58,13 @@ export type FooterLink = {
 export type FooterOverviewGroup = {
   title: string;
   items: ServiceItem[];
+};
+
+export type FooterBrand = {
+  name: string;
+  description: string;
+  href: string;
+  linkLabel: string;
 };
 
 export type SocialLink = {
@@ -91,6 +98,7 @@ export type SiteContent = {
     name: string;
     brandName: string;
     brandDescriptor: string;
+    footerBrandName: string;
     tagline: string;
   };
   nav: NavItem[];
@@ -120,7 +128,7 @@ export type SiteContent = {
     trainingBody: string;
     closing: string;
     focusAreas: string[];
-    image: { src: string; alt: string };
+    images: { src: string; alt: string }[];
     imageCaption: string;
     storyCta: Cta;
   };
@@ -217,9 +225,21 @@ export type SiteContent = {
     backToTopLabel: string;
     columnTitles: {
       quickLinks: string;
-      offices: string;
+      corporate: string;
       legal: string;
     };
+    corporate: {
+      company: string;
+      registeredOfficeLabel: string;
+      registeredOffice: string;
+      cinLabel: string;
+      cin: string;
+      emailLabel: string;
+      phoneLabel: string;
+      phones: string[];
+    };
+    brandsIntro: string;
+    brands: FooterBrand[];
     social: SocialLink[];
     copyright: string;
     links: FooterLink[];
@@ -232,9 +252,10 @@ export type SiteContent = {
 
 export const content: SiteContent = {
   site: {
-    name: "KOMBAN Consulting",
+    name: "KOMBAN Group",
     brandName: "KOMBAN",
-    brandDescriptor: "India",
+    brandDescriptor: "Group",
+    footerBrandName: "KOMBAN Group",
     tagline:
       "Professional training, consulting, and certification that help organisations perform, transform, and grow.",
   },
@@ -304,19 +325,29 @@ export const content: SiteContent = {
       "IT Service & Business Continuity",
       "Quality & Environmental",
     ],
-    image: {
-      src: "/images/about-team-call.jpg",
-      alt: "KOMBAN Consulting team collaborating live on a professional video call",
-    },
+    images: [
+      {
+        src: "/images/about-collage-call.jpg",
+        alt: "KOMBAN Consulting team collaborating live on a professional video call",
+      },
+      {
+        src: "/images/about-collage-session.jpg",
+        alt: "Professionals gathered with the KOMBAN team after a training session",
+      },
+      {
+        src: "/images/about-collage-call-team.jpg",
+        alt: "KOMBAN Consulting team and participants together on a professional video call",
+      },
+    ],
     imageCaption: "Advisory and capability, delivered as one",
     storyCta: { label: "Read our story", href: "/about" },
   },
 
   statsSection: {
     eyebrow: "Impact",
-    title: "Numbers that reflect delivery, not decoration",
+    title: "Metrics that matter. Results that count.",
     description:
-      "A snapshot of the trainings, learners, and partnerships behind KOMBAN Consulting.",
+      "The people, learning experiences, and partnerships that shape KOMBAN Consulting’s impact.",
   },
 
   stats: [
@@ -344,6 +375,12 @@ export const content: SiteContent = {
       suffix: "+",
       label: "Certification programmes",
     },
+    {
+      value: "30+",
+      numericValue: 30,
+      suffix: "+",
+      label: "Organisations served",
+    },
   ],
 
   clients: {
@@ -360,6 +397,7 @@ export const content: SiteContent = {
         { name: "Firstock", src: "/clients/firstock.png" },
         { name: "Ducis Group", src: "/clients/ducis.png" },
         { name: "Crayon", src: "/clients/crayon.png" },
+        { name: "Dubai KHDA", src: "/clients/dubai-khda.png" },
       ],
       [
         { name: "Comcast", src: "/clients/comcast.png" },
@@ -1055,15 +1093,12 @@ export const content: SiteContent = {
     title: "Let's Talk.",
     titleAccent: "Let's Transform.",
     description:
-      "Tell us about your goals—we will recommend the right consulting engagement or certification pathway for your team.",
+      "Tell us about your goals—we'll help you find the right consulting engagement, professional certification, or learning pathway for your organisation or individual career.",
     locations: [
       {
-        region: "India",
-        address:
-          "Office No 09, Third Floor, Akshaya HQ, OMR, Kazhipattur, Chennai 603103",
         phones: [
-          "+91 9342202291",
-          "+91 9962006587",
+          "+91 9342202291 (India)",
+          "+91 9962006587 (India)",
           "+971 50 7104095 (UAE)",
         ],
       },
@@ -1082,7 +1117,7 @@ export const content: SiteContent = {
       value: code.selectValue,
       label: code.label,
     })),
-    officesLabel: "Offices",
+    officesLabel: "Contact us",
     programOptions: [
       "Training and certification",
       "Consulting services",
@@ -1122,16 +1157,63 @@ export const content: SiteContent = {
   footer: {
     tagline: "Your strategic partner for your learning goals.",
     blurb:
-      "KOMBAN Consulting helps organisations strengthen governance, elevate capability, and certify talent that performs.",
+      "KOMBAN GROUP is a diversified business brand bringing together specialised capabilities in consulting, professional training, education and eLearning through its portfolio of business brands.",
     getStarted: { label: "Contact Sales", href: "/#contact" },
     email: "support@kombangroup.com",
     emailLabel: "Email",
     backToTopLabel: "Back to top",
     columnTitles: {
       quickLinks: "Quick links",
-      offices: "Offices",
+      corporate: "Corporate Information",
       legal: "Legal",
     },
+    corporate: {
+      company: "Komban Consulting Private Limited",
+      registeredOfficeLabel: "Registered Office",
+      registeredOffice:
+        "Office No 09, Third Floor, Akshaya HQ, OMR, Kazhipattur, Chennai 603103",
+      cinLabel: "Company Identification Number",
+      cin: "U85500TN2025PTC179092",
+      emailLabel: "Email",
+      phoneLabel: "Phone / WhatsApp",
+      phones: [
+        "+91 9342202291 (India)",
+        "+91 9962006587 (India)",
+        "+971 50 7104095 (UAE)",
+      ],
+    },
+    brandsIntro:
+      "KOMBAN GROUP is the corporate brand representing a portfolio of specialised business brands operated through its business structure.",
+    brands: [
+      {
+        name: "KOMBAN Consulting",
+        description:
+          "Delivering business and technology consulting solutions that help organisations improve performance, strengthen governance and navigate transformation.",
+        href: "https://www.kombangroup.com",
+        linkLabel: "www.kombangroup.com",
+      },
+      {
+        name: "Technopundits Knowledge Solutions",
+        description:
+          "Empowering professionals and organisations through industry-recognised certifications, corporate training and structured professional development.",
+        href: "https://www.technopundits.in",
+        linkLabel: "www.technopundits.in",
+      },
+      {
+        name: "HeadSTART Education",
+        description:
+          "Supporting students and families through educational opportunities, academic development and guidance for international education pathways.",
+        href: "https://www.headstart-education.in",
+        linkLabel: "www.headstart-education.in",
+      },
+      {
+        name: "Cloud ConneKt",
+        description:
+          "Making learning more accessible and engaging through digital learning experiences, eLearning solutions and technology-enabled education.",
+        href: "https://www.cloudconnekt.com",
+        linkLabel: "www.cloudconnekt.com",
+      },
+    ],
     social: [
       {
         label: "LinkedIn",
@@ -1226,6 +1308,6 @@ export const content: SiteContent = {
       },
     ],
     disclaimer:
-      "Accredited ITIL and PRINCE2 is provided in partnership with Ducis Management Consulting Private Limited, accredited by PeopleCert. ITIL® is a registered trade mark of AXELOS Limited, used under permission of AXELOS Limited. The Swirl logo™ is a trade mark of AXELOS Limited, used under permission of AXELOS Limited. All rights reserved. All AXELOS®/PeopleCert trainings are accompanied with certifications. Certification is mandatory.",
+      "Accredited ITIL and PRINCE2 trainings are provided in partnership with Ducis Management Consulting Private Limited, accredited by PeopleCert. ITIL® is a registered trade mark of AXELOS Limited, used under permission of AXELOS Limited. The Swirl logo™ is a trade mark of AXELOS Limited, used under permission of AXELOS Limited. All rights reserved. All AXELOS®/PeopleCert trainings are accompanied with certifications. Purchase of examination vouchers are mandatory.",
   },
 };

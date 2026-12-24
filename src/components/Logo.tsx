@@ -28,7 +28,7 @@ export function Logo({ variant, className }: LogoProps) {
   return (
     <Image
       src="/logo.png"
-      alt="KOMBAN Consulting"
+      alt="KOMBAN Group"
       height={styles.size}
       width={styles.size}
       priority={variant === "header"}

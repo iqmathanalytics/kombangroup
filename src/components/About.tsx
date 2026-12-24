@@ -77,23 +77,39 @@ export function About() {
           </Reveal>
         </div>
 
-        <Reveal className="relative mt-8 sm:mt-10 lg:mt-12" variant="up">
-          <div className="relative aspect-[16/11] overflow-hidden border border-white/10 sm:aspect-[21/9]">
-            <Image
-              src={about.image.src}
-              alt={about.image.alt}
-              fill
-              sizes="100vw"
-              className="object-cover object-[center_42%]"
-            />
-            <div
-              aria-hidden
-              className="absolute inset-0 bg-gradient-to-t from-black/70 via-black/10 to-transparent"
-            />
-            <p className="absolute bottom-5 left-5 right-5 font-heading text-sm font-semibold text-white sm:text-base">
-              {about.imageCaption}
-            </p>
+        <Reveal className="mt-8 sm:mt-10 lg:mt-12" variant="up">
+          <div className="grid items-start gap-3 lg:grid-cols-12 lg:gap-4">
+            <div className="relative aspect-[898/363] overflow-hidden border border-white/10 lg:col-span-8">
+              <Image
+                src={about.images[0].src}
+                alt={about.images[0].alt}
+                fill
+                sizes="(max-width: 1024px) 100vw, 66vw"
+                className="object-cover object-center"
+              />
+            </div>
+            <div className="grid gap-3 sm:grid-cols-2 lg:col-span-4 lg:grid-cols-1 lg:gap-4">
+              {about.images.slice(1).map((image, index) => (
+                <div
+                  key={image.src}
+                  className={`relative overflow-hidden border border-white/10 ${
+                    index === 0 ? "aspect-[1201/567]" : "aspect-[1189/529]"
+                  }`}
+                >
+                  <Image
+                    src={image.src}
+                    alt={image.alt}
+                    fill
+                    sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 32vw"
+                    className="object-cover object-center"
+                  />
+                </div>
+              ))}
+            </div>
           </div>
+          <p className="mt-4 font-heading text-sm font-semibold text-white/80 sm:text-base">
+            {about.imageCaption}
+          </p>
         </Reveal>
       </Container>
     </section>
