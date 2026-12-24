@@ -416,14 +416,14 @@ export const defaultCoursePricing: CoursePricing[] = [
   },
   {
     courseSlug: "professional-scrum-master-i-psm-i",
-    india: 24999,
+    india: 20000,
     regionPrices: {
       "region-1": 749,
       "region-2": 599,
       "region-3": 561,
       row: 749,
     },
-    note: "Incl. exam voucher",
+    note: "Confirm assessment voucher inclusion",
     enabled: true,
   },
   {

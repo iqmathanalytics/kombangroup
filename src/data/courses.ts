@@ -1387,10 +1387,10 @@ export const courses: CourseContent[] = [
   {
     slug: "professional-scrum-master-i-psm-i",
     eyebrow: "Scrum and Agile",
-    title: "PROFESSIONAL SCRUM MASTER I (PSM I)",
-    homeTeaser: "Professional Scrum Master I (PSM I) introduces the core principles and practices of Scrum, focusing on Agile ways of working, Scrum accountabilities, events, artifacts, team collaboration, and continuous improvement. It provides a common understanding of the Scrum framework and practical guidance for professionals involved in supporting Agile teams and delivering value through iterative product development.",
-    heroHeadline: "Build a strong foundation in Agile and Scrum",
-    heroSubline: "Exam-ready training that takes you from Scrum fundamentals to Professional Scrum Master I assessment preparation, equipping you with the knowledge to understand and apply Scrum principles effectively in the workplace.",
+    title: "Professional Scrum Master I (PSM I) Training",
+    homeTeaser: "Join KOMBAN's 2-day PSM I training. Learn Scrum accountabilities, events and artifacts through practical sessions and assessment preparation. Enquire today.",
+    heroHeadline: "Build your understanding of Agile and Scrum",
+    heroSubline: "Instructor-led Professional Scrum Master I (PSM I) training covering the Scrum framework, accountabilities, events, artifacts and commitments, with preparation for the Scrum.org PSM I assessment.",
     overview: ["Professional Scrum Master I (PSM I) is a foundational certification from Scrum.org that validates your understanding of the Scrum framework and the responsibilities of a Scrum Master. It introduces the principles of empiricism, transparency, inspection, and adaptation, helping professionals understand how Scrum supports effective teamwork and continuous value delivery.","The course covers Scrum accountabilities, events, artifacts, and commitments, along with the Scrum values that guide successful implementation. Whether you are beginning your Agile journey or looking to formalise your existing Scrum knowledge, this course provides a practical foundation for working effectively in Scrum-based environments."],
     sections: [{"title":"What You Will Learn","items":["The fundamentals of Scrum, including empiricism, Scrum values, transparency, inspection, and adaptation","The accountabilities of the Scrum Master, Product Owner, and Developers","The purpose and application of Scrum events, including Sprint Planning, Daily Scrum, Sprint Review, and Sprint Retrospective","Scrum artifacts and their commitments, including the Product Backlog, Sprint Backlog, and Increment","How to support self-managing teams through collaboration, facilitation, and continuous improvement","The role of the Scrum Master in removing impediments and promoting effective team interactions","How Scrum supports product value, stakeholder engagement, and iterative delivery","How to apply Scrum concepts to practical workplace scenarios and prepare for the PSM I assessment"]},{"title":"Why Take This Certification","items":["Globally recognised: Validate your Scrum knowledge through Scrum.org's Professional Scrum certification.","Strong foundation: Develop a clear understanding of Scrum principles, accountabilities, events, and artifacts.","Career-ready: Build foundational knowledge relevant to Scrum Master, project coordination, Agile delivery, and product development roles.","Practical knowledge: Understand how Scrum encourages collaboration, adaptability, transparency, and continuous improvement.","Gateway to more: Establish a foundation for advanced Professional Scrum learning and further Agile career development."]},{"title":"Who Should Attend","items":["Professionals starting their Agile or Scrum journey","Aspiring Scrum Masters and Agile practitioners","Project managers and project coordinators","Business analysts and product team members","Software developers, testers, and quality assurance professionals","Product Owners and professionals involved in product delivery","Team leaders and managers working with cross-functional teams","Professionals seeking to validate their understanding of the Scrum framework"]},{"title":"How KOMBAN Prepares You","items":["Structured, exam-focused sessions led by experienced trainers","Clear explanations of Scrum principles, accountabilities, events, and artifacts","Real-world examples and practical Scrum scenarios","Interactive discussions on team collaboration, impediments, and continuous improvement","Practice questions and mock assessments to build exam confidence","Guidance on PSM I assessment preparation and certification requirements","Post-course guidance on progressing to advanced Scrum and Agile certifications"]}],
     primaryCta: {"label":"Enquire Now","href":"/?program=PROFESSIONAL+SCRUM+MASTER+I+%28PSM+I%29#contact"},
@@ -1405,23 +1405,23 @@ export const courses: CourseContent[] = [
   {
     slug: "professional-scrum-master-i-psm-i-chennai",
     eyebrow: "Scrum and Agile · Chennai",
-    title: "PROFESSIONAL SCRUM MASTER I (PSM I) Training in Chennai",
+    title: "Professional Scrum Master I (PSM I) Training in Chennai",
     homeTeaser:
-      "PROFESSIONAL SCRUM MASTER I (PSM I) training in Chennai with live instructor-led sessions, exam support included, and classroom, online or hybrid delivery. Build and certify with KOMBAN.",
-    heroHeadline: "Build a strong foundation in Agile and Scrum",
+      "Join KOMBAN's 2-day PSM I training in Chennai. Learn Scrum accountabilities, events and artifacts through instructor-led sessions and exam preparation.",
+    heroHeadline: "Build your understanding of Agile and Scrum",
     heroSubline:
-      "Exam-ready PROFESSIONAL SCRUM MASTER I (PSM I) training in Chennai with live instructor-led sessions and exam preparation support.",
+      "Instructor-led Professional Scrum Master I (PSM I) training in Chennai covering the Scrum framework, accountabilities, events, artifacts and assessment preparation.",
     overview: [
-      "Looking for PROFESSIONAL SCRUM MASTER I (PSM I) training in Chennai? KOMBAN offers structured learning for professionals preparing for certification with practical, exam-focused sessions.",
-      "At KOMBAN Consulting, we run online and offline batches in Chennai as per client and candidate convenience.",
+      "KOMBAN Consulting offers Professional Scrum Master I training for individuals and organisations in Chennai who want to strengthen their understanding of Scrum and prepare for the official Scrum.org assessment.",
+      "Online, classroom and hybrid delivery arrangements are available, subject to batch availability. Classroom sessions can be arranged at KOMBAN's OMR, Kazhipattur office or at client premises.",
     ],
     sections: [
       {
         title: "What You Will Learn",
         items: [
-          "Core concepts, principles, and practices covered in the PROFESSIONAL SCRUM MASTER I (PSM I) syllabus",
-          "How to apply the learning in real workplace scenarios",
-          "Focused preparation for the certification examination",
+          "Scrum theory, empiricism, values and the Scrum framework",
+          "Scrum Team accountabilities, events, artifacts and commitments",
+          "Assessment preparation for the Scrum.org PSM I assessment",
         ],
       },
     ],
@@ -1432,6 +1432,111 @@ export const courses: CourseContent[] = [
     heroImage: {
       src: "/images/courses/professional-scrum-master-i-psm-i.jpg",
       alt: "PROFESSIONAL SCRUM MASTER I (PSM I) training in Chennai",
+    },
+  },
+  {
+    slug: "professional-scrum-master-i-psm-i-bengaluru",
+    eyebrow: "Scrum and Agile · Bengaluru",
+    title: "Professional Scrum Master I (PSM I) Training in Bengaluru",
+    homeTeaser:
+      "Join KOMBAN's 2-day PSM I training in Bengaluru. Learn Scrum principles, team accountabilities and exam preparation online or at your office.",
+    heroHeadline: "Build your Scrum knowledge and prepare for the PSM I certification",
+    heroSubline:
+      "Instructor-led Professional Scrum Master I (PSM I) training in Bengaluru covering the Scrum framework, accountabilities, events, artifacts and assessment preparation.",
+    overview: [
+      "KOMBAN offers Professional Scrum Master I training for individuals and organisations in Bengaluru who want to strengthen their understanding of Scrum and prepare for the Scrum.org PSM I assessment.",
+      "Live virtual training is available, with classroom delivery at client-office premises in Bengaluru on request and hybrid delivery by arrangement.",
+    ],
+    sections: [
+      {
+        title: "What You Will Learn",
+        items: [
+          "Scrum theory, empiricism, values and the Scrum framework",
+          "Scrum Team accountabilities, events, artifacts and commitments",
+          "Assessment preparation for the Scrum.org PSM I assessment",
+        ],
+      },
+    ],
+    primaryCta: {
+      label: "Enquire Now",
+      href: "/?program=PROFESSIONAL+SCRUM+MASTER+I+%28PSM+I%29#contact",
+    },
+    secondaryCta: { label: "Contact Sales", href: "/#contact" },
+    knowMoreLabel: "Know More",
+    enquireLabel: "Enquire Now",
+    heroImage: {
+      src: "/images/courses/professional-scrum-master-i-psm-i.jpg",
+      alt: "Professional Scrum Master I (PSM I) training in Bengaluru",
+    },
+  },
+  {
+    slug: "professional-scrum-master-i-psm-i-kochi",
+    eyebrow: "Scrum and Agile · Kochi",
+    title: "Professional Scrum Master I (PSM I) Training in Kochi",
+    homeTeaser:
+      "Join KOMBAN's 2-day PSM I training in Kochi. Learn Scrum accountabilities, events and artifacts through instructor-led sessions and exam preparation.",
+    heroHeadline: "Develop your understanding of Agile and Scrum",
+    heroSubline:
+      "Instructor-led Professional Scrum Master I (PSM I) training in Kochi covering the Scrum framework, accountabilities, events, artifacts and assessment preparation.",
+    overview: [
+      "KOMBAN offers Professional Scrum Master I training for individuals and organisations in Kochi who want to strengthen their understanding of Scrum and prepare for the official Scrum.org assessment.",
+      "Online delivery is available, with classroom arrangements at client-office premises in Kochi on request and hybrid delivery by arrangement.",
+    ],
+    sections: [
+      {
+        title: "What You Will Learn",
+        items: [
+          "Scrum theory, empiricism, values and the Scrum framework",
+          "Scrum Team accountabilities, events, artifacts and commitments",
+          "Assessment preparation for the Scrum.org PSM I assessment",
+        ],
+      },
+    ],
+    primaryCta: {
+      label: "Enquire Now",
+      href: "/?program=PROFESSIONAL+SCRUM+MASTER+I+%28PSM+I%29#contact",
+    },
+    secondaryCta: { label: "Contact Sales", href: "/#contact" },
+    knowMoreLabel: "Know More",
+    enquireLabel: "Enquire Now",
+    heroImage: {
+      src: "/images/courses/professional-scrum-master-i-psm-i.jpg",
+      alt: "Professional Scrum Master I (PSM I) training in Kochi",
+    },
+  },
+  {
+    slug: "professional-scrum-master-i-psm-i-pune",
+    eyebrow: "Scrum and Agile · Pune",
+    title: "Professional Scrum Master I (PSM I) Training in Pune",
+    homeTeaser:
+      "Join KOMBAN's 2-day PSM I training in Pune. Learn Scrum accountabilities, events and artifacts through instructor-led sessions and exam preparation.",
+    heroHeadline: "Build your understanding of Agile and Scrum",
+    heroSubline:
+      "Instructor-led Professional Scrum Master I (PSM I) training in Pune covering the Scrum framework, accountabilities, events, artifacts and assessment preparation.",
+    overview: [
+      "KOMBAN offers Professional Scrum Master I training for individuals and organisations in Pune who want to develop their understanding of Scrum and prepare for the official Scrum.org assessment.",
+      "Online delivery is available, with classroom arrangements at client-office premises in Pune on request and hybrid delivery by arrangement.",
+    ],
+    sections: [
+      {
+        title: "What You Will Learn",
+        items: [
+          "Scrum theory, empiricism, values and the Scrum framework",
+          "Scrum Team accountabilities, events, artifacts and commitments",
+          "Assessment preparation for the Scrum.org PSM I assessment",
+        ],
+      },
+    ],
+    primaryCta: {
+      label: "Enquire Now",
+      href: "/?program=PROFESSIONAL+SCRUM+MASTER+I+%28PSM+I%29#contact",
+    },
+    secondaryCta: { label: "Contact Sales", href: "/#contact" },
+    knowMoreLabel: "Know More",
+    enquireLabel: "Enquire Now",
+    heroImage: {
+      src: "/images/courses/professional-scrum-master-i-psm-i.jpg",
+      alt: "Professional Scrum Master I (PSM I) training in Pune",
     },
   },
   {

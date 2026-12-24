@@ -114,6 +114,11 @@ const nextConfig: NextConfig = {
         permanent: true,
       },
       {
+        source: "/itilfoundation.html",
+        destination: "/trainings/itil-foundation",
+        permanent: true,
+      },
+      {
         source: "/Data-science.html",
         destination: "/trainings/data-science",
         permanent: true,

@@ -24,7 +24,11 @@ import { itilTransformationV5ChennaiPage } from "@/data/course-pages/itil-transf
 import { prince2AgileFoundationChennaiPage } from "@/data/course-pages/prince2-agile-foundation-chennai";
 import { prince2PractitionerPage } from "@/data/course-pages/prince2-practitioner";
 import { prince2PractitionerChennaiPage } from "@/data/course-pages/prince2-practitioner-chennai";
+import { professionalScrumMasterIPsmIPage } from "@/data/course-pages/professional-scrum-master-i-psm-i";
 import { professionalScrumMasterIPsmIChennaiPage } from "@/data/course-pages/professional-scrum-master-i-psm-i-chennai";
+import { professionalScrumMasterIPsmIBengaluruPage } from "@/data/course-pages/professional-scrum-master-i-psm-i-bengaluru";
+import { professionalScrumMasterIPsmIKochiPage } from "@/data/course-pages/professional-scrum-master-i-psm-i-kochi";
+import { professionalScrumMasterIPsmIPunePage } from "@/data/course-pages/professional-scrum-master-i-psm-i-pune";
 import { professionalScrumMasterAdvancedPsmAChennaiPage } from "@/data/course-pages/professional-scrum-master-advanced-psm-a-chennai";
 import { professionalScrumProductOwnerAdvancedPspoAChennaiPage } from "@/data/course-pages/professional-scrum-product-owner-advanced-pspo-a-chennai";
 import { professionalScrumProductOwnerIPspoIChennaiPage } from "@/data/course-pages/professional-scrum-product-owner-i-pspo-i-chennai";
@@ -74,7 +78,11 @@ const courseDetailPages: Record<string, CourseDetailContent> = {
   [prince2AgileFoundationChennaiPage.slug]: prince2AgileFoundationChennaiPage,
   [prince2PractitionerPage.slug]: prince2PractitionerPage,
   [prince2PractitionerChennaiPage.slug]: prince2PractitionerChennaiPage,
+  [professionalScrumMasterIPsmIPage.slug]: professionalScrumMasterIPsmIPage,
   [professionalScrumMasterIPsmIChennaiPage.slug]: professionalScrumMasterIPsmIChennaiPage,
+  [professionalScrumMasterIPsmIBengaluruPage.slug]: professionalScrumMasterIPsmIBengaluruPage,
+  [professionalScrumMasterIPsmIKochiPage.slug]: professionalScrumMasterIPsmIKochiPage,
+  [professionalScrumMasterIPsmIPunePage.slug]: professionalScrumMasterIPsmIPunePage,
   [professionalScrumMasterAdvancedPsmAChennaiPage.slug]: professionalScrumMasterAdvancedPsmAChennaiPage,
   [professionalScrumProductOwnerAdvancedPspoAChennaiPage.slug]: professionalScrumProductOwnerAdvancedPspoAChennaiPage,
   [professionalScrumProductOwnerIPspoIChennaiPage.slug]: professionalScrumProductOwnerIPspoIChennaiPage,

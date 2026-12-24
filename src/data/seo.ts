@@ -277,9 +277,24 @@ export const trainingSeo: Record<string, SeoEntry> = {
       "PRINCE2® Practitioner training in Chennai with live instructor-led sessions, exam support included, syllabus coverage, learner reviews and exam preparation.",
   },
   "professional-scrum-master-i-psm-i-chennai": {
-    title: "Professional Scrum Master I (PSM I) Training in Chennai | KOMBAN",
+    title: "PSM I Training in Chennai | 2-Day Course | KOMBAN",
     description:
-      "Professional Scrum Master I (PSM I) training in Chennai with live instructor-led sessions, exam support included, syllabus coverage, learner reviews and exam preparation.",
+      "Join KOMBAN's 2-day PSM I training in Chennai. Learn Scrum accountabilities, events and artifacts through instructor-led sessions and exam preparation.",
+  },
+  "professional-scrum-master-i-psm-i-bengaluru": {
+    title: "PSM I Training in Bengaluru | 2-Day Course | KOMBAN",
+    description:
+      "Join KOMBAN's 2-day PSM I training in Bengaluru. Learn Scrum principles, team accountabilities and exam preparation online or at your office.",
+  },
+  "professional-scrum-master-i-psm-i-kochi": {
+    title: "PSM I Training in Kochi | 2-Day Course | KOMBAN",
+    description:
+      "Join KOMBAN's 2-day PSM I training in Kochi. Learn Scrum accountabilities, events and artifacts through instructor-led sessions and exam preparation.",
+  },
+  "professional-scrum-master-i-psm-i-pune": {
+    title: "PSM I Training in Pune | 2-Day Course | KOMBAN",
+    description:
+      "Join KOMBAN's 2-day PSM I training in Pune. Learn Scrum accountabilities, events and artifacts through instructor-led sessions and exam preparation.",
   },
   "professional-scrum-master-advanced-psm-a-chennai": {
     title: "Professional Scrum Master – Advanced (PSM-A) Training in Chennai | KOMBAN",
@@ -497,9 +512,9 @@ export const trainingSeo: Record<string, SeoEntry> = {
       "Advance with Professional Scrum Product Owner (PSPO-A) at KOMBAN. Master product strategy, stakeholder alignment, and evidence-based decisions.",
   },
   "professional-scrum-master-i-psm-i": {
-    title: "PROFESSIONAL SCRUM MASTER I (PSM I) | KOMBAN Consulting",
+    title: "Professional Scrum Master I (PSM I) Training | KOMBAN",
     description:
-      "Learn Professional Scrum Master I (PSM I) with KOMBAN. Master Scrum accountabilities, events, artifacts, and iterative Agile delivery.",
+      "Join KOMBAN's 2-day PSM I training. Learn Scrum accountabilities, events and artifacts through practical sessions and assessment preparation. Enquire today.",
   },
   "six-sigma-black-belt-iassc": {
     title: "Six Sigma Black Belt – IASSC | KOMBAN Consulting",
